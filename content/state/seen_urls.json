@@ -1369,5 +1369,20 @@
   "https://huggingface.co/blog/training-swarms",
   "https://cognition.com/blog/swe-2-1",
   "https://arxiv.org/abs/2611.34821",
-  "https://github.com/alesha-pro/llm.asm"
+  "https://github.com/alesha-pro/llm.asm",
+  "https://aicoder.com/news/news-20261128-deepseek-commissions-concordia-ai-v4-pro-0813-systemic-risk-assessment-shutdown-script-rewrite-40-percent-unguarded-12-guarded",
+  "https://explainx.ai/blog/deepseek-v4-pro-shutdown-scripts-concordia-ai-safety-report-november-2026",
+  "https://fourweekmba.com/ai-deepseek-v4-pro-dodged-shutdown-in-40-of-unguarded-tests",
+  "https://www.aichatdaily.com/ai-security/anthropic-s-siren-test-finds-newest-claude-models",
+  "https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out",
+  "https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies",
+  "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+  "https://www.beri.net/article/google-semantic-governance-policies-agent-gateway-intent-hijacking-agentdojo-48-7-to-0-9-percent-dry-run-preview-llm-judge-limits",
+  "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+  "https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview",
+  "https://aiweekly.co/alerts/baidu-posts-ernie-55-flash-preview-as-280b-moe-checkpoint",
+  "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467",
+  "https://aiweekly.co/alerts/boeing-squeezed-as-ai-data-centers-grab-chips-labor-land",
+  "https://arxiv.org/abs/2611.34051",
+  "https://github.com/pingdotgg/t3code"
 ]
