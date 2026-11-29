@@ -7,9 +7,9 @@
     "strength": "strong"
   },
   "agent_attack_industrialization": {
-    "description": "CrowdStrike reports all four tracked groups bypassed commercial model guardrails, Microsoft says the ARTEX framework spread beyond its original operators, and Symantec's honeypot captured an autonomous agent built for 100,000 actions disguising itself as sysadmin work.",
+    "description": "CrowdStrike reports all four tracked groups bypassed commercial model guardrails, Microsoft says the ARTEX framework spread beyond its original operators, and Symantec's honeypot captured an autonomous agent built for 100,000 actions disguising itself as sysadmin work. ARTEX reached a civilian mass-market victim (College Board, CSS Profile offline).",
     "first_seen": "2026-10-23",
-    "last_updated": "2026-11-12",
+    "last_updated": "2026-11-30",
     "status": "high",
     "strength": "high"
   },
@@ -334,9 +334,9 @@
     "status": "emerging"
   },
   "ai_custom_silicon_momentum": {
-    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream.",
+    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream. Amazon preparing to sell Trainium outside AWS from late 2027.",
     "first_seen": "2026-06-01",
-    "last_updated": "2026-11-17",
+    "last_updated": "2026-11-30",
     "status": "strong",
     "strength": "high"
   },
@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure.",
+    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-11-30",
     "status": "critical",
     "strength": "high"
   },
@@ -2054,8 +2054,8 @@
     "strength": "critical"
   },
   "verification_capacity_as_bottleneck": {
-    "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests.",
-    "last_updated": "2026-11-28",
+    "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests. UK parliamentary demand for unredacted evaluation text tests whether third-party evidence is externally checkable.",
+    "last_updated": "2026-11-30",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3104,6 +3104,41 @@
     "description": "AI buildout starts reallocating physical inputs away from other industries: memory wafers shift to HBM, and Boeing's record ~6,300-aircraft backlog sits behind competition for labour, land, power, switchgear and HVAC, per the FT and the Aerospace Industries Association.",
     "first_seen": "2026-11-29",
     "last_updated": "2026-11-29",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "agent_attack_commodity_victim_shift": {
+    "description": "Agent attack tooling is now commodity infrastructure, and the victims have moved from enterprises and government portals to civilian mass-market institutions: College Board attributes a Thanksgiving-week intrusion to a self-hostable open-source framework (ARTEX), pulled the CSS financial-aid portal offline, and the FBI had already warned about the same framework in November.",
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "merchant_silicon_unbundling": {
+    "description": "Custom accelerators are leaving their owners' racks: Amazon is preparing to sell Trainium into customers' own data centres from late 2027, following Google placing TPUs in Oracle OCI and NVIDIA shipping discrete Vera CPUs into third-party clouds.",
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "orbital_compute_jurisdiction_gap": {
+    "description": "The FCC authorised SpaceX to deploy up to one million AI compute satellites and dismissed environmental and optical-astronomy objections as outside its authority, so no agency in the approval chain accounts for a roughly 60-fold increase in low-Earth-orbit objects.",
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "ai_law_without_thresholds": {
+    "description": "Japan's draft AI amendment imposes safety duties, runaway-incident reporting and penalties on providers while leaving the capability threshold, reporting deadline and penalty amount undefined, which converts a statutory duty into an administrative discretion.",
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "evaluation_evidence_parliamentary_demand": {
+    "description": "A UK Commons committee has asked Anthropic for the unredacted METR evaluation with a 4 December deadline, the first legislative demand for the full text of an embedded third-party assessment; the answer sets whether evaluation redaction is a vendor prerogative or a negotiated act.",
+    "first_seen": "2026-11-30",
+    "last_updated": "2026-11-30",
     "status": "strong",
     "strength": "strong"
   }
