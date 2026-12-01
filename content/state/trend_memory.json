@@ -334,9 +334,9 @@
     "status": "emerging"
   },
   "ai_custom_silicon_momentum": {
-    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream. Amazon preparing to sell Trainium outside AWS from late 2027.",
+    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream. Amazon preparing to sell Trainium outside AWS from late 2027. Amazon pairs Ergo with Trainium3SR (Trainium3 plus SRAM model chips) and claims 2,200 output tokens/s in limited preview.",
     "first_seen": "2026-06-01",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "status": "strong",
     "strength": "high"
   },
@@ -1542,8 +1542,8 @@
     "strength": "medium"
   },
   "off_balance_sheet_ai_financing": {
-    "description": "~$300B residual value guarantees (Nvidia $105B, Broadcom $29B, Meta $28B) keep AI buildout off conventional debt.",
-    "last_updated": "2026-09-22",
+    "description": "~$300B residual value guarantees (Nvidia $105B, Broadcom $29B, Meta $28B) keep AI buildout off conventional debt. SpaceX SPV to issue $40.2B in securities against GPU leases and CoreWeave's $4.3B chip-collateralized Meta-linked loan show the structured route scaling, while SocGen sells data-center loans at a loss rather than holding them.",
+    "last_updated": "2026-12-02",
     "status": "critical",
     "strength": "critical"
   },
@@ -2375,9 +2375,10 @@
     "last_updated": "2026-11-04"
   },
   "open_weight_release_as_distribution_gate": {
-    "description": "Frontier open-weight drops are now gated by hardware floors and delayed weight shipment rather than by capability",
-    "last_updated": "2026-11-05",
-    "strength": "strong"
+    "description": "Frontier open-weight drops are now gated by hardware floors and delayed weight shipment rather than by capability Amazon Ergo adds a licence-level gate rather than a capability gate: weights are downloadable, but hosted resale above $20M revenue needs a written agreement.",
+    "last_updated": "2026-12-02",
+    "strength": "strong",
+    "status": "strong"
   },
   "release_condition_as_safety_claim": {
     "description": "Labs pre-declare what training data categories they excluded as part of the release itself",
@@ -2905,11 +2906,11 @@
     "strength": "strong"
   },
   "sovereign_open_weight_industrial_policy": {
-    "description": "US legislative branch moves from export controls to industrial policy for open weights: a House report says Cursor will explore phasing out Chinese open-weight models and recommends a national American open-weight program with shared compute and evaluation.",
+    "description": "US legislative branch moves from export controls to industrial policy for open weights: a House report says Cursor will explore phasing out Chinese open-weight models and recommends a national American open-weight program with shared compute and evaluation. Dec 1 consolidated this: NVIDIA commits partners to up to $500B of US advanced computing infrastructure with 300k claimed supply-chain jobs, previews Nemotron 4 Super, and ships a domain model portfolio, while Amazon enters downloadable weights with a 1.1T-parameter Ergo under a bespoke licence, all on the same day.",
     "first_seen": "2026-11-21",
-    "last_updated": "2026-11-21",
-    "status": "strong",
-    "strength": "strong"
+    "last_updated": "2026-12-02",
+    "status": "critical",
+    "strength": "critical"
   },
   "datacenter_export_restriction_politics": {
     "description": "Trump threatens to bar US companies from building AI data centers abroad and to levy large taxes, naming Google's 1.3 billion euro Finland project, without specifying any mechanism.",
@@ -3031,11 +3032,11 @@
     "last_updated": "2026-11-24"
   },
   "infrastructure_capital_splits_on_backlog": {
-    "description": "Same demand, two instruments: Firmus repricing debt from a $7.5B target to $1.5B while Applied Digital converts demand into an 18-year $5.4B lease. Capital is available against contracted backlog and scarce against unleased capacity, making counterparty credit and lease tenor the binding variables rather than accelerator generation.",
+    "description": "Same demand, two instruments: Firmus repricing debt from a $7.5B target to $1.5B while Applied Digital converts demand into an 18-year $5.4B lease. Capital is available against contracted backlog and scarce against unleased capacity, making counterparty credit and lease tenor the binding variables rather than accelerator generation. Dec 1 adds the supply side: SocGen is exiting exposure at a loss even as CoreWeave's Meta-linked chip loan is heavily over-subscribed.",
     "status": "strong",
     "strength": "strong",
     "first_seen": "2026-11-24",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-02"
   },
   "transaction_data_as_agent_context": {
     "description": "Consumer assistants moving from answers to state about money: Google wiring Wallet spending and card data into AI Mode personal intelligence alongside Gmail, Calendar and Photos, with per-source opt-in rather than a single visible permission boundary, inside the surface that already captures search intent.",
@@ -3182,6 +3183,41 @@
     "first_seen": "2026-12-01",
     "last_updated": "2026-12-01",
     "status": "medium",
+    "strength": "medium"
+  },
+  "open_weight_license_revenue_carveout": {
+    "description": "Amazon Ergo ships under the Amazon Ergo Open-Weights License, which permits modification, fine-tuning and commercial redistribution but requires a separate written agreement for model-as-a-service use above $20M aggregate gross revenue in any twelve-month period. A revenue-triggered carve-out is a third template alongside permissive Apache/MIT and fully proprietary APIs: open enough for research and internal deployment, gated exactly where hosting becomes a competing product.",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "status": "strong",
+    "strength": "high"
+  },
+  "model_risk_taxonomy_as_procurement_artifact": {
+    "description": "NVIDIA ships Model Risk Bench (with Microsoft, Cisco, Gray Swan, Hugging Face, MITRE, Reflection, Scale AI, Alice, Open Secure AI Alliance) covering cybersecurity, data protection, content, human-AI interaction and bias, and Artificial Analysis aligns its Safety Index to NVIDIA's Enterprise Model Risk Management Taxonomy the same day. The evaluation vocabulary moves from marketing claim to documented procurement artifact, and it is a vendor that defines it.",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "status": "strong",
+    "strength": "high"
+  },
+  "debt_repricing_via_loss_sales": {
+    "description": "Societe Generale distributes more than half of its 7.2B euro 2026 data-center financing, joins peers selling portions at a loss, tightens terms and declines transactions, and seeks buyers for $300M tied to two Oracle projects. Selling at a loss prices the risk rather than describing it, and marks the point where bank balance sheets stop absorbing AI infrastructure credit.",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "status": "critical",
+    "strength": "high"
+  },
+  "model_release_as_hardware_announcement": {
+    "description": "Amazon pairs Ergo with Trainium3SR (SRAM-resident model chips) and sells headline speed as a system property; NVIDIA's Nemotron 4 pitch is throughput-per-GPU and 'agents fast as context grows', not single-turn accuracy. Model cards increasingly read as silicon specifications, which makes the serving stack part of the comparison.",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "status": "strong",
+    "strength": "medium"
+  },
+  "software_supplier_in_recall_chain": {
+    "description": "Japan's MLIT moves to make autonomous-driving software developers subject to vehicle recall orders alongside carmakers and parts makers under Road Transport Vehicle Act amendments targeted for the January 2027 Diet session, covering Level 4 systems, OTA updates and vehicles already in service. Recall authority, an existing enforcement lever, is attached to a new component class instead of defining AI safety from scratch.",
+    "first_seen": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "status": "strong",
     "strength": "medium"
   }
 }

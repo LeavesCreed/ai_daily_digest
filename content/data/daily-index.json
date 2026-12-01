@@ -1,7 +1,129 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T23:18:16Z",
+  "generated_at": "2026-12-02T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-02",
+      "title": "AI Daily Digest - 2026-12-02",
+      "summary": {
+        "en": "Open weights turned into industrial policy on a single day. NVIDIA used GTC Washington to preview the Nemotron 4 family and ship a broad set of domain models plus a Model Risk Bench, while Amazon entered downloadable weights for the first time with Ergo, a 1.1-trillion-parameter MoE under its own licence. NVIDIA also put a number on reshoring, saying it and partners will build up to 500 billion dollars of advanced computing infrastructure in the United States. Underneath all of it the financing layer kept cracking, with Societe Generale selling data-center loans at a loss and SpaceX and CoreWeave moving to structured, chip-collateralized deals. Japan moved liability upstream by making autonomous-driving software developers subject to vehicle recall orders.",
+        "zh": "开放权重在一天之内变成了产业政策工具。NVIDIA 在 GTC 华盛顿站预告 Nemotron 4 家族，同时一次性放出多个领域专用模型与 Model Risk Bench；Amazon 首次进入可下载权重，用自有许可发布 1.1 万亿参数的 Ergo。NVIDIA 还给回流本土化定了一个数字，称与供应链伙伴将在美国生产最多 5000 亿美元的先进计算基础设施。与此同时融资层继续开裂，法国兴业银行开始亏本出售数据中心贷款，SpaceX 与 CoreWeave 转向以芯片作抵押的结构化交易。日本把责任往上游推，拟让自动驾驶软件开发商同样受车辆召回令约束。"
+      },
+      "categories": [
+        "Models",
+        "Open Source",
+        "Industry",
+        "Infrastructure",
+        "AI Safety"
+      ],
+      "tags": [
+        "NVIDIA",
+        "Nemotron",
+        "Open Weights",
+        "Model Risk",
+        "CodonFM",
+        "GR00T",
+        "Amazon",
+        "AWS",
+        "Ergo",
+        "Trainium",
+        "MoE",
+        "Coding",
+        "SocGen",
+        "SpaceX",
+        "CoreWeave",
+        "Data Center",
+        "Debt",
+        "Financing",
+        "SPV",
+        "Manufacturing",
+        "Supply Chain",
+        "Jobs",
+        "Micron",
+        "Japan",
+        "Regulation",
+        "Autonomous Driving",
+        "Liability",
+        "Recall"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-02.md",
+        "zh": "./content/daily_zh/2026-12-02.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "NVIDIA Previews Nemotron 4 and Ships a Whole Domain Portfolio",
+          "summary": "At GTC Washington on December 1, NVIDIA announced the Nemotron 4 open model family, with Nemotron 4 Super first and expected in early 2027, followed by Ultra and Lightning...",
+          "category": "Models",
+          "tags": [
+            "NVIDIA",
+            "Nemotron",
+            "Open Weights",
+            "Model Risk",
+            "CodonFM",
+            "GR00T"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Amazon Enters Downloadable Weights With Ergo",
+          "summary": "At AWS re:Invent on December 1, Amazon released Ergo, its first serious open-weight model, aimed at coding and multi-step professional work. The Bedrock model card lists a...",
+          "category": "Open Source",
+          "tags": [
+            "Amazon",
+            "AWS",
+            "Ergo",
+            "Trainium",
+            "MoE",
+            "Coding"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "The AI Debt Trade Turns Structured as Banks Step Back",
+          "summary": "On December 1, Reuters reported that Societe Generale provided 7.2 billion euros of data-center financing in 2026, up from 5.2 billion last year, has already sold more than half...",
+          "category": "Industry",
+          "tags": [
+            "SocGen",
+            "SpaceX",
+            "CoreWeave",
+            "Data Center",
+            "Debt",
+            "Financing",
+            "SPV"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "NVIDIA Puts a Number on Reshoring at Up to 500 Billion Dollars",
+          "summary": "Also on December 1, NVIDIA said it and its supply-chain partners plan to produce up to 500 billion dollars of advanced computing infrastructure in the United States, spanning...",
+          "category": "Infrastructure",
+          "tags": [
+            "NVIDIA",
+            "Manufacturing",
+            "Supply Chain",
+            "Data Center",
+            "Jobs",
+            "Micron"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Japan Extends Recall Liability to Autonomous Driving Software",
+          "summary": "Japan's Ministry of Land, Infrastructure, Transport and Tourism announced on November 30 that it plans to make developers of autonomous driving software subject to vehicle recall...",
+          "category": "AI Safety",
+          "tags": [
+            "Japan",
+            "Regulation",
+            "Autonomous Driving",
+            "Liability",
+            "Recall"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "title": "AI Daily Digest - 2026-12-01",
