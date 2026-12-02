@@ -3219,5 +3219,47 @@
     "last_updated": "2026-12-02",
     "status": "strong",
     "strength": "medium"
+  },
+  "frontier_capability_as_distribution_leverage": {
+    "description": "The most capable, most sensitive model tier is released through a cloud partner rather than a raw API: OpenAI ships GPT-6 Cyber and previews GPT-6.2 Cyber on Amazon Bedrock under Daybreak Red/Blue, gated by dual enrollment (OpenAI Daybreak application plus AWS account approval), with up to $25M of OpenAI-funded AWS credits and per-customer caps. Model access, seat and cloud spend collapse onto one invoice while availability, data retention (bring-your-own S3 plus KMS key, or AWS-managed aws_review) and identity checks are decided by two vendors.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "supply_chain_label_as_ai_policy_instrument": {
+    "description": "Procurement and supply-chain security instruments, not content regulation, are now the lever that decides which customers a frontier lab can reach: the Pentagon's national-security supply-chain-risk designation on Anthropic took effect after talks broke down, Anthropic sued the DoD and other federal agencies and sought a TRO, and 30-plus OpenAI and Google employees including DeepMind chief scientist Jeff Dean filed an amicus brief arguing developer red lines are protected safeguards. The Pentagon CTO restated the designation while a Commerce Secretary endorsement and an earlier district-court ruling pointed the other way.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "open_biological_foundation_models": {
+    "description": "Open-weight models are moving from reading biological data to forecasting intervention response: DeepMind's CellGemma, built on Gemma 4 E4B and trained on 564M-plus cell states with roughly 20,000 dedicated human-gene tokens, predicts transcriptional shifts for small molecules, CRISPR, cytokines and patient cohorts, was validated in living thyroid cancer cells where prioritised compounds restored GPNMB CAR-T targeting, and runs on a single workstation GPU under Apache 2.0. Scores normalised against the replicate-agreement ceiling and null compounds reported alongside hits set a reporting pattern for the field.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "state_federal_ai_regulation_race": {
+    "description": "State and federal tracks are converting voluntary commitments into enforceable text on parallel clocks: California's governor said an executive order would amplify four lawmakers' AI safety bills and pre-stage agency work before passage, a new legislature is sworn in December 7, and a special session would more likely come from the governor-elect; the next day three House members published the full discussion draft of the SAFE AI Act with mandatory safety frameworks, independent qualified evaluators, incident reporting and civil penalties, framed as a federal floor that leaves states free to go further.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "unified_multimodal_embedding_commoditization": {
+    "description": "A single small encoder now covers image, 16-frame video and multilingual text retrieval: Mistral's 1.24B Clipstral, Apache 2.0 and deployable on one H100 or H200, leads open encoders below 4B parameters on image (80.2 R@1) and video (64.0) retrieval while trailing on fine-detail vision (40.3% against a 36.0% chance level) and English-only XM3600 (57.8). All numbers are vendor-run under one protocol, so the practical signal is that cross-modal search is becoming a single-GPU commodity rather than a premium pipeline.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "emerging",
+    "strength": "emerging"
+  },
+  "harness_minimalism_scales_with_model_strength": {
+    "description": "Freehand shows the bitter lesson reaching the agent shell: a harness restricted to a shell, self-edited memory and a context/cost/time meter beats the first-party harness of Codex, Claude Code and Gemini CLI in all 11 settings, by 5.1 points at 49% lower cost and 17 to 62% faster, while lower-tier models still win under their official harnesses. The implication is that hard-coded prompts, tool suites and compaction thresholds are crutches that turn into cages, so platform value in the harness layer depreciates on the frontier model cadence.",
+    "first_seen": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "status": "strong",
+    "strength": "strong"
   }
 }

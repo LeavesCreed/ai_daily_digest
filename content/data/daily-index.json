@@ -1,7 +1,120 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T07:15:00Z",
+  "generated_at": "2026-12-03T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "title": "AI Daily Digest - 2026-12-03",
+      "summary": {
+        "en": "Today's throughline is distribution and attribution. OpenAI moved its most sensitive cyber model onto AWS Bedrock, trading channel access and credits for enterprise reach; Anthropic turned a Pentagon supply-chain designation into a lawsuit the same week, with thirty-odd researchers from rival labs filing a personal-capacity brief. On the model side, Google DeepMind shipped CellGemma, an open biological foundation model on a Gemma 4 base that predicts cellular response to treatment, and Mistral compressed image, video and multilingual text retrieval into a 1.24B embedder that runs on one GPU. On governance, California's governor said he will sign an executive order to fast-track AI safety bills, while three House members released the full discussion draft of the SAFE AI Act.",
+        "zh": "今天的共同线索是分发与归属：OpenAI 把最敏感的网络安全模型搬上 AWS 的 Bedrock，用渠道加额度换企业渗透；Anthropic 则在同一周把与五角大楼的认定之争变成诉讼，三十余名对手实验室的研究员以个人身份递交法庭意见。模型侧，Google DeepMind 用 Gemma 4 底座做出可预测细胞对药物反应的开放生物学模型 CellGemma，Mistral 用一个 1.24B 的多模态嵌入器把图文视频检索压到单卡。治理侧加州州长称下周将签行政令加速 AI 安全立法，众议院三人组同日放出 SAFE AI Act 讨论稿全文。"
+      },
+      "categories": [
+        "Infrastructure",
+        "Industry",
+        "Research",
+        "AI Safety",
+        "Models"
+      ],
+      "tags": [
+        "OpenAI",
+        "AWS",
+        "Bedrock",
+        "GPT-6 Cyber",
+        "GPT-6.2 Cyber",
+        "Daybreak",
+        "Anthropic",
+        "Pentagon",
+        "Supply Chain Risk",
+        "Lawsuit",
+        "Amicus Brief",
+        "Google DeepMind",
+        "CellGemma",
+        "Gemma 4",
+        "Biology",
+        "CAR-T",
+        "Open Weights",
+        "Newsom",
+        "SAFE AI Act",
+        "Regulation",
+        "Mistral",
+        "Clipstral",
+        "Embedding",
+        "Multimodal",
+        "Retrieval"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-03.md",
+        "zh": "./content/daily_zh/2026-12-03.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "OpenAI Puts GPT-6 Cyber on Amazon Bedrock and Previews GPT-6.2 Cyber",
+          "summary": "Daybreak Red and Blue models arrive on Bedrock with $25M in credits and joint forward-deployed engineers.",
+          "category": "Infrastructure",
+          "tags": [
+            "OpenAI",
+            "AWS",
+            "Bedrock",
+            "GPT-6 Cyber",
+            "Daybreak"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "The Pentagon's Supply-Chain Label Takes Effect and Anthropic Sues",
+          "summary": "Anthropic seeks a restraining order as 30-plus rival-lab researchers file a personal-capacity brief.",
+          "category": "Industry",
+          "tags": [
+            "Anthropic",
+            "Pentagon",
+            "Supply Chain Risk",
+            "Lawsuit",
+            "Amicus Brief"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Google DeepMind Releases CellGemma",
+          "summary": "An open Gemma 4-based model predicts cellular drug response and clears validation in living cancer cells.",
+          "category": "Research",
+          "tags": [
+            "Google DeepMind",
+            "CellGemma",
+            "Gemma 4",
+            "Biology",
+            "CAR-T"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "California Plans an Executive Order as the SAFE AI Act Draft Drops",
+          "summary": "Newsom moves to pre-stage state agencies; House members publish the full discussion draft text.",
+          "category": "AI Safety",
+          "tags": [
+            "Newsom",
+            "California",
+            "SAFE AI Act",
+            "Regulation"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Mistral Open-Sources Clipstral",
+          "summary": "A 1.24B open-weight embedder puts images, video and multilingual text into one shared 1,024-dim vector space.",
+          "category": "Models",
+          "tags": [
+            "Mistral",
+            "Clipstral",
+            "Embedding",
+            "Multimodal",
+            "Retrieval"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "AI Daily Digest - 2026-12-02",
