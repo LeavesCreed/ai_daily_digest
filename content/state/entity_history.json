@@ -457,14 +457,14 @@
   },
   "Amazon": {
     "appearances": 4,
-    "count": 6,
+    "count": 7,
     "dates": [
       "2026-10-03",
       "2026-10-09",
       "2026-10-26"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-04",
     "mention_count": 6,
     "mentions": 6
   },
@@ -548,12 +548,12 @@
       "2026-11-10",
       "2026-11-19"
     ],
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-04",
     "mention_count": 31,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 7
+    "count": 8
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -599,12 +599,12 @@
   },
   "Apple": {
     "appearances": 2,
-    "count": 3,
+    "count": 4,
     "dates": [
       "2026-10-04",
       "2026-10-09"
     ],
-    "last_seen": "2026-10-09",
+    "last_seen": "2026-12-04",
     "mention_count": 5,
     "mentions": 4
   },
@@ -1001,12 +1001,12 @@
   },
   "CISA": {
     "appearances": 2,
-    "count": 2,
+    "count": 3,
     "dates": [
       "2026-09-29",
       "2026-10-21"
     ],
-    "last_seen": "2026-10-21",
+    "last_seen": "2026-12-04",
     "mention_count": 3,
     "mentions": 1
   },
@@ -1306,9 +1306,10 @@
       "2026-09-19",
       "2026-10-03"
     ],
-    "last_seen": "2026-10-03",
+    "last_seen": "2026-12-04",
     "mention_count": 1,
-    "mentions": 1
+    "mentions": 1,
+    "count": 2
   },
   "Cloudflare Kitesurf": {
     "count": 1,
@@ -1339,11 +1340,11 @@
   },
   "Cognition": {
     "appearances": 1,
-    "count": 2,
+    "count": 3,
     "dates": [
       "2026-09-26"
     ],
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-04",
     "mention_count": 1,
     "mentions": 1
   },
@@ -1381,9 +1382,9 @@
     "mention_count": 1
   },
   "Commerce Department": {
-    "count": 4,
+    "count": 5,
     "first_seen": "2026-07-06",
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-12-04",
     "mention_count": 1
   },
   "Congress": {
@@ -1518,9 +1519,9 @@
     "mentions": 1
   },
   "Cursor": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-11-21"
+    "last_seen": "2026-12-04"
   },
   "D-Wave": {
     "count": 1,
@@ -1789,9 +1790,10 @@
     "dates": [
       "2026-09-26"
     ],
-    "last_seen": "2026-09-26",
+    "last_seen": "2026-12-04",
     "mention_count": 1,
-    "mentions": 1
+    "mentions": 1,
+    "count": 2
   },
   "Digital Realty": {
     "appearances": 1,
@@ -2491,7 +2493,7 @@
   },
   "Google": {
     "appearances": 13,
-    "count": 11,
+    "count": 12,
     "dates": [
       "2026-09-21",
       "2026-09-22",
@@ -2507,7 +2509,7 @@
       "2026-11-10",
       "2026-11-19"
     ],
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-04",
     "mention_count": 16,
     "mentions": 12,
     "description": "reported TPU buyer OpenAI; TPU v8 8t/8i co-designed with Broadcom",
@@ -3769,7 +3771,7 @@
   },
   "Microsoft": {
     "appearances": 10,
-    "count": 8,
+    "count": 9,
     "dates": [
       "2026-09-20",
       "2026-09-26",
@@ -3783,7 +3785,7 @@
       "2026-10-28"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-04",
     "mention_count": 12,
     "mentions": 12,
     "note": "Withdrew as anchor tenant from Nscale Loughton after grid power slipped to the 2030s.",
@@ -3849,13 +3851,13 @@
   },
   "MiniMax": {
     "appearances": 3,
-    "count": 1,
+    "count": 2,
     "dates": [
       "2026-09-28",
       "2026-10-10",
       "2026-10-20"
     ],
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-04",
     "mention_count": 4,
     "mentions": 4
   },
@@ -4107,12 +4109,12 @@
   },
   "NSA": {
     "appearances": 3,
-    "count": 2,
+    "count": 3,
     "dates": [
       "2026-09-29",
       "2026-10-21"
     ],
-    "last_seen": "2026-10-21",
+    "last_seen": "2026-12-04",
     "mention_count": 3,
     "mentions": 1
   },
@@ -4572,10 +4574,10 @@
       "2026-10-24",
       "2026-10-25"
     ],
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-04",
     "mention_count": 30,
     "mentions": 30,
-    "count": 7,
+    "count": 8,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -4690,10 +4692,10 @@
       "2026-10-02"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-04",
     "mention_count": 1,
     "mentions": 1,
-    "count": 2
+    "count": 3
   },
   "Oracle Stargate": {
     "count": 1,
@@ -5667,12 +5669,12 @@
   },
   "SpaceX": {
     "appearances": 3,
-    "count": 8,
+    "count": 9,
     "dates": [
       "2026-10-05",
       "2026-10-08"
     ],
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-04",
     "mention_count": 3,
     "mentions": 2,
     "description": "announced two AI supercomputing campuses in Texas and Arizona, over $74B combined"
@@ -6166,9 +6168,10 @@
     "dates": [
       "2026-10-23"
     ],
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-12-04",
     "mention_count": 1,
-    "mentions": 1
+    "mentions": 1,
+    "count": 2
   },
   "TypeSafe": {
     "appearances": 1,
@@ -7877,9 +7880,9 @@
     "last_seen": "2026-11-18"
   },
   "GPT-6.2 Sol": {
-    "count": 1,
+    "count": 2,
     "description": "announced alongside Astra on Nov 17",
-    "last_seen": "2026-11-18"
+    "last_seen": "2026-12-04"
   },
   "Agents' Last Exam": {
     "count": 1,
@@ -8282,9 +8285,9 @@
     "last_seen": "2026-11-28"
   },
   "Vals AI": {
-    "count": 1,
+    "count": 2,
     "description": "",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-12-04"
   },
   "Paradigm": {
     "count": 1,
@@ -8621,5 +8624,158 @@
     "H100",
     "microsoft/FreeHand",
     "VoltAgent/awesome-design-md"
-  ]
+  ],
+  "2026-12-04": [
+    "NSA",
+    "CISA",
+    "ONCD",
+    "National Security Agency",
+    "Post-Quantum Cryptography",
+    "Cloudflare",
+    "Anthropic",
+    "Amazon",
+    "Apple",
+    "Google",
+    "Microsoft",
+    "OpenAI",
+    "Oracle",
+    "Bitcoin",
+    "RSA-3072",
+    "P-384",
+    "MiniMax",
+    "MiniMax M4",
+    "Qwen 4 Max",
+    "Vals AI",
+    "Amazon Ergo",
+    "GPT-6.2 Sol",
+    "Gemini 4 Neon",
+    "Cognition",
+    "Devin",
+    "SpaceX",
+    "Cursor",
+    "Adam Schiff",
+    "MONITOR Act",
+    "AI Assurance Office",
+    "Commerce Department",
+    "Decagon Labs",
+    "Arcus",
+    "adherence-bench",
+    "Chord",
+    "Alto",
+    "Tsinghua University",
+    "Dong-Ling Deng",
+    "L.-M. Duan",
+    "Nature Communications",
+    "magnitudedev"
+  ],
+  "ONCD": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "National Security Agency": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Post-Quantum Cryptography": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Bitcoin": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "RSA-3072": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "P-384": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "MiniMax M4": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Qwen 4 Max": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Amazon Ergo": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Gemini 4 Neon": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Adam Schiff": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "MONITOR Act": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "AI Assurance Office": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Decagon Labs": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Arcus": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "adherence-bench": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Chord": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Alto": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Dong-Ling Deng": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "L.-M. Duan": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "Nature Communications": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
+  "magnitudedev": {
+    "count": 1,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  }
 }

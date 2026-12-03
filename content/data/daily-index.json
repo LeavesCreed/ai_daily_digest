@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T07:15:00Z",
+  "generated_at": "2026-12-04T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "title": "AI Daily Digest - 2026-12-04",
+      "summary": {
+        "en": "Three threads today all come back to attribution. On the security side, the NSA issued an advisory and ONCD, NSA and CISA followed with a joint statement saying American frontier AI labs had disclosed discoveries affecting the security of some cryptography in use; eight technology giants endorsed an accelerated post-quantum migration the same day. Yet the documents name no company, cite no paper and declare no algorithm broken: the threat is characterised while the responsible parties stay unnamed. On the model side, MiniMax released M4 at 2.74 trillion parameters, the first trillion-scale model out of China since the November 19 remote-access chip rules took effect, effectively tied with Qwen 4 Max on the Vals leaderboard and priced 20% below Amazon Ergo's 1.1-trillion-parameter input rate, moving competition onto serving cost rather than parameter count. On governance, Senator Schiff's MONITOR Act would convert embedded evaluators from a vendor relationship each lab chooses into a licensing regime where Commerce assigns the monitor. Industry and measurement each contribute one more: Cognition jumped from a $48 billion to a $78 billion valuation in three months on a $1.4 billion revenue run-rate, and Decagon's adherence-bench turns whether an agent does exactly what it was told into a public, recomputable score.",
+        "zh": "今天三条主线都绕不开「归因」这件事。安全侧，NSA 发布公告、ONCD/NSA/CISA 次日发布联合声明，称美国前沿 AI 实验室已披露影响现有密码系统安全性的发现，八家科技巨头同日背书后量子迁移，但整份文件没有点名任何公司、没有引用任何论文，也没有宣布任何算法被攻破——威胁被定性了，责任主体却没有被指名。模型侧，MiniMax 发布 2.74 万亿参数的 M4，是 11 月 19 日芯片远程访问新规生效后中国首个万亿级模型，在 Vals 榜上与 Qwen 4 Max 实质打平，价格比 1.1 万亿参数的 Amazon Ergo 输入还低 20%，竞争重心落在服务成本而非参数规模。治理侧，Schiff 提出 MONITOR 法案，把「嵌入式评估方」从实验室自选的商业关系变成由商务部指派的许可制度。行业与测量层各有一条：Cognition 三个月内估值从 480 亿跃至 780 亿，收入 run-rate 破 14 亿美元；Decagon 发布 adherence-bench，把「智能体有没有精确照做」变成可公开复算的分数。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Industry"
+      ],
+      "tags": [
+        "NSA",
+        "CISA",
+        "ONCD",
+        "Cryptography",
+        "Post-Quantum",
+        "Cloudflare",
+        "Anthropic",
+        "Bitcoin",
+        "MiniMax",
+        "MoE",
+        "Multimodal",
+        "Open Weights",
+        "China",
+        "Chips",
+        "Pricing",
+        "Cognition",
+        "Devin",
+        "Funding",
+        "Coding Agents",
+        "Valuation",
+        "Schiff",
+        "MONITOR Act",
+        "Regulation",
+        "Congress",
+        "Embedded Evaluators",
+        "Commerce",
+        "Decagon",
+        "Arcus",
+        "adherence-bench",
+        "Agents",
+        "Reliability",
+        "Benchmarks"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-04.md",
+        "zh": "./content/daily_zh/2026-12-04.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "US Spy Agencies Attribute a Cryptographic Threat to Frontier AI, and Eight Tech Giants Back an Immediate Post-Quantum Migration",
+          "summary": "The NSA told national security systems to accelerate post-quantum migration after frontier AI labs disclosed discoveries affecting some cryptography in use, with eight tech giants endorsing the shift.",
+          "category": "AI Safety",
+          "tags": [
+            "NSA",
+            "CISA",
+            "ONCD",
+            "Cryptography",
+            "Post-Quantum",
+            "Cloudflare",
+            "Anthropic",
+            "Bitcoin"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "MiniMax Releases M4, the First Chinese Trillion-Parameter Model Since the November Chip Rules",
+          "summary": "MiniMax shipped M4 at 2.74 trillion parameters with 66B active, the first trillion-scale Chinese model after the November 19 remote-access chip rules, tied with Qwen 4 Max on Vals.",
+          "category": "Models",
+          "tags": [
+            "MiniMax",
+            "MoE",
+            "Multimodal",
+            "Open Weights",
+            "China",
+            "Chips",
+            "Pricing"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Cognition Raises $3 Billion at a $78 Billion Valuation, Three Months After $48 Billion",
+          "summary": "Cognition raised over $3B at a $78B valuation three months after $48B, on a revenue run-rate that grew from about $900M to more than $1.4B.",
+          "category": "Industry",
+          "tags": [
+            "Cognition",
+            "Devin",
+            "Funding",
+            "Coding Agents",
+            "Valuation"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Schiff Introduces the MONITOR Act Requiring Embedded Safety Monitors, Assigned by Commerce",
+          "summary": "Senator Schiff introduced the MONITOR Act to embed independent safety monitors in AI labs, with the Commerce Department deciding which monitor goes to which company.",
+          "category": "AI Safety",
+          "tags": [
+            "Schiff",
+            "MONITOR Act",
+            "Regulation",
+            "Congress",
+            "Embedded Evaluators",
+            "Commerce"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Decagon Ships Arcus and adherence-bench, Measuring Whether Agents Do Exactly What They Are Told",
+          "summary": "Decagon released Arcus and adherence-bench, measuring how often an agent does exactly what it was told; Arcus passes 76% against 74% for GPT-6.2 Sol and 69% for Opus 5.5.",
+          "category": "Models",
+          "tags": [
+            "Decagon",
+            "Arcus",
+            "adherence-bench",
+            "Agents",
+            "Reliability",
+            "Benchmarks"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "AI Daily Digest - 2026-12-03",

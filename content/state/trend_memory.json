@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report.",
+    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report. Schiff's MONITOR Act adds a licensing layer to the embedded-evaluator model, putting assignment of monitors in Commerce's hands rather than the labs'.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-04",
     "status": "critical",
     "strength": "high"
   },
@@ -3261,5 +3261,40 @@
     "last_updated": "2026-12-03",
     "status": "strong",
     "strength": "strong"
+  },
+  "cryptographic_threat_attributed_to_ai": {
+    "description": "The US government now attributes a live cryptographic threat to AI discovery rather than quantum hardware: the NSA told national security systems to immediately accelerate post-quantum migration, and an ONCD/NSA/CISA joint statement said frontier AI labs disclosed discoveries affecting the security of some cryptography in use, while naming no company, citing no paper and declaring no algorithm broken. Eight companies endorsed accelerated migration and Cloudflare pulled its fully-post-quantum deadline from 2029 to 2027, so a disclosure that regulators call significant but unverifiable has already changed migration schedules.",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "monitor_assignment_as_regulatory_lever": {
+    "description": "The contested question in AI oversight shifted from whether labs have independent evaluators to who assigns them: Schiff's MONITOR Act would embed independent safety monitors in labs but give a new Commerce Department AI Assurance Office the power to decide which verifier monitors which company, turning embedded evaluation from a vendor relationship each lab picks into a licensed role. If enacted, the same design closes the loophole of shopping for friendly auditors.",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "adherence_as_purchasing_metric": {
+    "description": "As capability leaderboards saturate, a new purchasing metric is emerging that measures whether an agent does exactly what it was told rather than how capable it is: Decagon released adherence-bench alongside its orchestration model Arcus, which passes 76% against 74% for GPT-6.2 Sol and 69% for Claude Opus 5.5, and the company argues role-specific post-training beats adapting a general model. The leaderboard is vendor-built, so external replication is the open question.",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "trillion_scale_competition_under_export_controls": {
+    "description": "Chinese labs keep shipping trillion-scale general models after the November 19 remote-access rules closed the sub-16nm foundry exemption: MiniMax M4 carries 2.74 trillion parameters with 66B active, ties Qwen 4 Max on Vals professional tasks at 61.65% versus 61.66%, and prices input 20% below the 1.1-trillion-parameter Amazon Ergo. Competition has moved from parameter count to serving economics, which also makes capability gaps harder to read off a leaderboard.",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "coding_agent_valuation_on_run_rate": {
+    "description": "Coding-agent valuations are being set on revenue run-rate at a pace that outruns verification: Cognition moved from $48B to $78B in three months by raising over $3B, citing run-rate growth from nearly $900M to more than $1.4B and a tripled valuation since May, with SpaceX's $60B Cursor acquisition as the reference price. Because run-rate is self-reported and the differentiation of any single agent is contested by every frontier lab, the number is a bet on the category rather than a verified measure of the company.",
+    "first_seen": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "status": "emerging",
+    "strength": "medium"
   }
 }
