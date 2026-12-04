@@ -457,14 +457,14 @@
   },
   "Amazon": {
     "appearances": 4,
-    "count": 7,
+    "count": 8,
     "dates": [
       "2026-10-03",
       "2026-10-09",
       "2026-10-26"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "mention_count": 6,
     "mentions": 6
   },
@@ -548,12 +548,12 @@
       "2026-11-10",
       "2026-11-19"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "mention_count": 31,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 8
+    "count": 9
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -876,12 +876,12 @@
   },
   "Bloomberg": {
     "appearances": 1,
-    "count": 1,
+    "count": 2,
     "dates": [
       "2026-10-26"
     ],
     "first_seen": "2026-10-26",
-    "last_seen": "2026-10-26",
+    "last_seen": "2026-12-05",
     "mention_count": 1,
     "mentions": 1
   },
@@ -1830,11 +1830,11 @@
   },
   "Donald Trump": {
     "appearances": 1,
-    "count": 1,
+    "count": 2,
     "dates": [
       "2026-09-20"
     ],
-    "last_seen": "2026-09-20",
+    "last_seen": "2026-12-05",
     "mention_count": 2,
     "mentions": 1,
     "note": "announced an AI Force and an AI czar while rejecting new constraints on AI"
@@ -2532,11 +2532,11 @@
       "2026-09-19",
       "2026-10-28"
     ],
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-05",
     "mentions": 4,
     "appearances": 2,
     "description": "Released Genie 4, its first real-time world model that generates native audio and interactive dialogue with the simulation, holding scenes coherent for two minutes",
-    "count": 2
+    "count": 3
   },
   "Google Earth": {
     "first_seen": "2026-08-02",
@@ -2796,7 +2796,9 @@
   },
   "Howard Lutnick": {
     "first_seen": "2026-07-06",
-    "mention_count": 1
+    "mention_count": 1,
+    "count": 1,
+    "last_seen": "2026-12-05"
   },
   "Huawei": {
     "appearances": 4,
@@ -2813,7 +2815,7 @@
   },
   "Hugging Face": {
     "appearances": 6,
-    "count": 14,
+    "count": 15,
     "dates": [
       "2026-09-29",
       "2026-10-04",
@@ -2823,7 +2825,7 @@
       "2026-10-26"
     ],
     "first_seen": "2026-07-11",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-05",
     "mention_count": 10,
     "mentions": 10
   },
@@ -3188,9 +3190,10 @@
     "dates": [
       "2026-10-24"
     ],
-    "last_seen": "2026-10-24",
+    "last_seen": "2026-12-05",
     "mention_count": 1,
-    "mentions": 1
+    "mentions": 1,
+    "count": 1
   },
   "Kiteworks": {
     "first_seen": "2026-08-15",
@@ -3358,9 +3361,10 @@
     "dates": [
       "2026-09-30"
     ],
-    "last_seen": "2026-09-30",
+    "last_seen": "2026-12-05",
     "mention_count": 1,
-    "mentions": 1
+    "mentions": 1,
+    "count": 1
   },
   "LiteLLM": {
     "appearances": 1,
@@ -3771,7 +3775,7 @@
   },
   "Microsoft": {
     "appearances": 10,
-    "count": 9,
+    "count": 10,
     "dates": [
       "2026-09-20",
       "2026-09-26",
@@ -3785,7 +3789,7 @@
       "2026-10-28"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "mention_count": 12,
     "mentions": 12,
     "note": "Withdrew as anchor tenant from Nscale Loughton after grid power slipped to the 2030s.",
@@ -4136,11 +4140,11 @@
       "2026-10-25",
       "2026-10-27"
     ],
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-05",
     "mention_count": 20,
     "mentions": 20,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
-    "count": 3
+    "count": 4
   },
   "NVIDIA ASPIRE": {
     "count": 1,
@@ -4488,9 +4492,10 @@
       "2026-10-21",
       "2026-10-25"
     ],
-    "last_seen": "2026-10-25",
+    "last_seen": "2026-12-05",
     "mention_count": 5,
-    "mentions": 5
+    "mentions": 5,
+    "count": 1
   },
   "Nscale IPO": {
     "dates": [
@@ -4574,10 +4579,10 @@
       "2026-10-24",
       "2026-10-25"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "mention_count": 30,
     "mentions": 30,
-    "count": 8,
+    "count": 9,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -5929,9 +5934,9 @@
   },
   "TSMC": {
     "appearances": 1,
-    "count": 4,
+    "count": 5,
     "first_seen": "2026-07-11",
-    "last_seen": "2026-11-22"
+    "last_seen": "2026-12-05"
   },
   "TabPFN-3.5": {
     "appearances": 1,
@@ -6200,8 +6205,8 @@
     "type": "geopolitics"
   },
   "UC Berkeley": {
-    "count": 1,
-    "last_seen": "2026-07-17"
+    "count": 2,
+    "last_seen": "2026-12-05"
   },
   "UC Irvine": {
     "count": 1,
@@ -7343,10 +7348,11 @@
     "dates": [
       "2026-11-10"
     ],
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-05",
     "mention_count": 1,
     "mentions": 1,
-    "note": "Anthropic flagship at $8/$40 per million tokens, 65 on the Artificial Analysis Intelligence Index v5"
+    "note": "Anthropic flagship at $8/$40 per million tokens, 65 on the Artificial Analysis Intelligence Index v5",
+    "count": 1
   },
   "Claude Mythos 5.2": {
     "appearances": 1,
@@ -7875,9 +7881,9 @@
     "last_seen": "2026-11-18"
   },
   "GPT-6.2 Astra": {
-    "count": 1,
+    "count": 2,
     "description": "announced Nov 17, claimed +5.2 on Agents' Last Exam at under a third of prior cost, +5.5 vs Claude Fable 5.2 at 5% cost",
-    "last_seen": "2026-11-18"
+    "last_seen": "2026-12-05"
   },
   "GPT-6.2 Sol": {
     "count": 2,
@@ -8777,5 +8783,138 @@
     "count": 1,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04"
-  }
+  },
+  "Arizona": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Phoenix": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "C.C. Wei": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Tim Cook": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Hock Tan": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Cristiano Amon": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "European Commission": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "AI Office": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "FantasticML": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Dawn Song": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Ion Stoica": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Jiantao Jiao": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Gemini 4 Carbon": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Qwen4-Max": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Ditchley Foundation": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "King Charles III": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Buckingham Palace": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "Monarch": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "West Virginia": {
+    "count": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05"
+  },
+  "2026-12-05": [
+    "TSMC",
+    "Arizona",
+    "Phoenix",
+    "C.C. Wei",
+    "Donald Trump",
+    "Howard Lutnick",
+    "Tim Cook",
+    "Lisa Su",
+    "Hock Tan",
+    "Cristiano Amon",
+    "European Commission",
+    "AI Office",
+    "OpenAI",
+    "Anthropic",
+    "Hugging Face",
+    "FantasticML",
+    "UC Berkeley",
+    "Dawn Song",
+    "Ion Stoica",
+    "Jiantao Jiao",
+    "Claude Fable 5.2",
+    "Gemini 4 Carbon",
+    "GPT-6.2 Astra",
+    "Qwen4-Max",
+    "Kimi K3.1 Pro",
+    "Ditchley Foundation",
+    "King Charles III",
+    "Buckingham Palace",
+    "Google DeepMind",
+    "NVIDIA",
+    "Microsoft",
+    "Amazon",
+    "Nscale",
+    "Monarch",
+    "West Virginia",
+    "Bloomberg"
+  ]
 }

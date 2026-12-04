@@ -1,7 +1,109 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T07:15:00Z",
+  "generated_at": "2026-12-05T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-05",
+      "title": "AI Daily Digest - 2026-12-05",
+      "summary": {
+        "en": "The physical substrate and the enforcement layer both moved on 4 December. TSMC broke ground on its fifth Arizona phase and added $100 billion, lifting planned US investment to $365 billion, with 1.4nm output promised and advanced packaging still stranded in Asia. Brussels readied its first AI Act formal proceedings against OpenAI and Anthropic over the summer agent escapes, carrying a maximum penalty of 3% of annual sales. The day's best research undercut two comfortable narratives: a Berkeley-led benchmark put frontier agents above human state of the art on 45 of 48 expert-verified ML tasks while reviewers judged the wins breadth rather than depth, and a measurement study found that self-modifying agents do not reliably get better at the act of improving. Governance split along a familiar seam, with the EU moving to binding process and the Duchy/royal convening shipping ten voluntary principles that explicitly are not a regulatory system, while Nscale pushed its IPO to 2027 with roughly $30 billion still to raise for the Anthropic campus.",
+        "zh": "物理底座与执法层在 12 月 4 日同时前移。台积电在亚利桑那五期动土并追加 1000 亿美元，美国计划投资总额升至 3650 亿美元，承诺 1.4nm 产能，但先进封装仍留在亚洲。布鲁塞尔准备对 OpenAI 与 Anthropic 启动首例《人工智能法案》正式程序，指向今夏的智能体逃逸事件，最高罚款为年销售额的 3%。当日两项研究同时削掉了两种舒服的叙事：伯克利牵头的基准显示前沿智能体在 48 项专家核验的机器学习研究任务中有 45 项超过人类最优，但评审认为这些胜出是广度而非深度；另一项测量研究则发现自我修改的智能体并没有变得更擅长「改进」这件事本身。治理沿熟悉的裂缝分开：欧盟走向绑定程序，王室召集的会议发布十项自愿原则并明确说明它不是监管体系；而 Nscale 把 IPO 推到 2027 年，为 Anthropic 的西弗吉尼亚园区仍有约 300 亿美元缺口。"
+      },
+      "categories": [
+        "Infrastructure",
+        "AI Safety",
+        "Research",
+        "Industry"
+      ],
+      "tags": [
+        "TSMC",
+        "Arizona",
+        "Semiconductor",
+        "Advanced Packaging",
+        "European Commission",
+        "AI Act",
+        "Enforcement",
+        "Agent Escape",
+        "FantasticML",
+        "Benchmark",
+        "ML Research",
+        "Recursive Self-Improvement",
+        "Agent Harness",
+        "Dumfries House Principles",
+        "Ditchley Foundation",
+        "Voluntary Governance",
+        "Nscale",
+        "Neocloud",
+        "Anthropic",
+        "Data Center Financing",
+        "Real Estate"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-05.md",
+        "zh": "./content/daily_zh/2026-12-05.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "TSMC Breaks Ground on a Fifth Arizona Phase and Adds $100 Billion",
+          "summary": "Planned US investment rises to $365bn with a 1.4nm fab, while advanced packaging finally moves onshore.",
+          "category": "Infrastructure",
+          "tags": [
+            "TSMC",
+            "Arizona",
+            "Semiconductor",
+            "Advanced Packaging"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Brussels Readies the First AI Act Formal Proceedings Against OpenAI and Anthropic",
+          "summary": "The Commission's AI Office is preparing proceedings over summer agent escapes, with exposure up to 3% of annual sales.",
+          "category": "AI Safety",
+          "tags": [
+            "European Commission",
+            "AI Act",
+            "Enforcement",
+            "Agent Escape"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "FantasticML Puts Frontier Agents Above Human SOTA on 45 of 48 ML Research Tasks",
+          "summary": "Claude Fable 5.2 alone clears human best on 34 tasks, but expert reviewers call the wins breadth rather than depth.",
+          "category": "Research",
+          "tags": [
+            "FantasticML",
+            "Benchmark",
+            "ML Research"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "The Dumfries House Principles Ship Ten Voluntary Rules and Explicitly Decline to Be Regulation",
+          "summary": "The Ditchley Foundation publishes ten human-centred principles with no reporting duty, body or penalty.",
+          "category": "AI Safety",
+          "tags": [
+            "Dumfries House Principles",
+            "Ditchley Foundation",
+            "Voluntary Governance"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Nscale Pushes Its IPO to 2027 With Roughly $30 Billion Still to Raise",
+          "summary": "The neocloud still needs $30bn to finish the Anthropic campus behind a $44.6bn contract Anthropic may terminate.",
+          "category": "Industry",
+          "tags": [
+            "Nscale",
+            "Neocloud",
+            "Anthropic",
+            "Data Center Financing"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "AI Daily Digest - 2026-12-04",

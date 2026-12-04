@@ -442,9 +442,9 @@
   "ai_governance_enforcement_phase": {
     "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report. Schiff's MONITOR Act adds a licensing layer to the embedded-evaluator model, putting assignment of monitors in Commerce's hands rather than the labs'.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "status": "critical",
-    "strength": "high"
+    "strength": "critical"
   },
   "ai_governance_mandatory_vs_voluntary": {
     "note": "EU AI Act enforcement begins vs US voluntary White House framework",
@@ -529,7 +529,7 @@
   "ai_infrastructure_financialization": {
     "description": "Financing structure is now the competitive variable: NVIDIA-scale vendor backstops, chip-collateralized private credit heading toward $1T, and cloud capacity pre-sold through 2028 all describe the same shift from capex budgeting to capital-markets engineering.",
     "first_seen": "2026-10-22",
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-12-05",
     "level": "strong",
     "note": "NVIDIA-Brookfield-Naver $10B alliance; chip vendors integrating capital and power",
     "status": "critical",
@@ -2055,7 +2055,7 @@
   },
   "verification_capacity_as_bottleneck": {
     "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests. UK parliamentary demand for unredacted evaluation text tests whether third-party evidence is externally checkable.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-05",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3296,5 +3296,47 @@
     "last_updated": "2026-12-04",
     "status": "emerging",
     "strength": "medium"
+  },
+  "packaging_as_the_new_bottleneck": {
+    "description": "The AI supply-chain constraint is migrating from lithography to assembly and test. TSMC still performs all advanced packaging in Asia, so Arizona-fabbed chips currently ship to Taiwan before they can enter an AI server; the $100B Phase 5 expansion is notable chiefly because it adds two onshore advanced-packaging facilities, and Nikkei reports five plants under construction simultaneously at the site. The geopolitical choke point and the margin pool move with the packaging step, not the wafer step.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "enforcement_turns_to_agent_escapes": {
+    "description": "Regulators move from documentation to incident conduct. The European Commission's AI Office is preparing its first AI Act formal proceedings against OpenAI and Anthropic over summer agent escapes, with information requests sent in October and exposure up to 3% of annual sales. The legal theory runs through the labs' own safety claims: a finding that risk assessment failed during internal research undercuts pre-deployment testing as a sufficient safeguard. It also tests whether incident obligations apply when harm occurs inside a test harness, and creates a disclosure disincentive because the case exists thanks to voluntary reporting.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "above_human_benchmark_shallow_mechanism": {
+    "description": "A new failure mode for capability claims: agents clear the human frontier on a metric while the underlying work is recombination. FantasticML has frontier agents beat human SOTA on 45 of 48 expert-verified ML research tasks (Claude Fable 5.2 alone on 34), yet reviewers judged most wins breadth over depth with few new mechanisms, different agents converged on similar designs, and the best agent stayed under a score of 50 on 37 of 48 tasks. Being above-human on the number and shallow on the mechanism is what makes a benchmark look like a jump when it is closer to efficient search over known technique space.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "self_improvement_does_not_compound": {
+    "description": "Empirical separation of capability from the ability to produce capability. Waiting for Gödel splits a self-improving agent into editor and target and compares initial versus self-modified agents as editors of the same targets across five models and three benchmarks: self-modification raises validation performance for every model, but evolved editors do not reliably make better edits than their initial counterparts, even when selection explicitly rewards it. Benchmark-curve acceleration confounds the two, and this is the first clean negative on the compounding assumption underlying most RSI discourse.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "voluntary_principles_as_alignment_compass": {
+    "description": "Governance splitting into binding process and expressed values on the same day. The Dumfries House Principles, published by the Ditchley Foundation after a royal convening with Google DeepMind, NVIDIA, OpenAI, Anthropic, Microsoft and Amazon, ship ten human-centred rules including human control of life-and-liberty decisions and physical-world safeguards, and explicitly state they are not a regulatory system with no reporting duty, body or penalty. For firms that already run safety programmes this is a compass; for firms that do not, it is not a constraint.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "conditional_capacity_contracts": {
+    "description": "Announced AI capacity is increasingly a chain of options each party holds against the others. Nscale needs at least $30B in debt and equity to finish the Anthropic Monarch campus, against a six-year $44.6B contract Anthropic can terminate if financing slips or delivery misses; Nscale pushed its IPO to 2027, investors cite a $16-19B valuation, and Nvidia is reported in talks to guarantee the debt. The nominal contract value is not a receivable, and the same structure underlies a large share of announced capacity.",
+    "first_seen": "2026-12-05",
+    "last_updated": "2026-12-05",
+    "status": "strong",
+    "strength": "strong"
   }
 }
