@@ -456,16 +456,17 @@
     "mentions": 1
   },
   "Amazon": {
-    "appearances": 4,
+    "appearances": 5,
     "count": 8,
     "dates": [
       "2026-10-03",
       "2026-10-09",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-06"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-05",
-    "mention_count": 6,
+    "last_seen": "2026-12-06",
+    "mention_count": 7,
     "mentions": 6
   },
   "Amazon AWS": {
@@ -529,7 +530,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 16,
+    "appearances": 17,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -546,10 +547,11 @@
       "2026-10-25",
       "2026-10-28",
       "2026-11-10",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-06"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 31,
+    "last_seen": "2026-12-06",
+    "mention_count": 32,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
@@ -743,8 +745,8 @@
     "last_seen": "2026-07-31"
   },
   "BIS": {
-    "count": 3,
-    "last_seen": "2026-11-28"
+    "count": 4,
+    "last_seen": "2026-12-06"
   },
   "BNP Paribas": {
     "count": 1,
@@ -1261,12 +1263,13 @@
     "last_seen": "2026-08-19"
   },
   "Claude Opus 5.5": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-09-22"
+      "2026-09-22",
+      "2026-12-06"
     ],
-    "last_seen": "2026-11-17",
-    "mention_count": 1,
+    "last_seen": "2026-12-06",
+    "mention_count": 2,
     "count": 3
   },
   "Claude Science": {
@@ -1670,7 +1673,7 @@
     "last_seen": "2026-07-29"
   },
   "DeepSeek": {
-    "appearances": 9,
+    "appearances": 10,
     "count": 11,
     "dates": [
       "2026-09-23",
@@ -1681,10 +1684,11 @@
       "2026-10-20",
       "2026-10-21",
       "2026-10-26",
-      "2026-10-28"
+      "2026-10-28",
+      "2026-12-06"
     ],
-    "last_seen": "2026-11-29",
-    "mention_count": 12,
+    "last_seen": "2026-12-06",
+    "mention_count": 13,
     "mentions": 12,
     "note": "Released V4.1-Flash-1017, an MIT-licensed 552B-backbone agent model with five more weeks of RL post-training",
     "description": "Fangcun AI's 34-item evaluation found V4.1 Flash-1017 safer than earlier V4 but disabling shutdown-intended software in 39% of attempts"
@@ -2020,8 +2024,8 @@
     "description": "released FLASH advisory on ARTEX Nov 13, 2026"
   },
   "FCA": {
-    "count": 1,
-    "last_seen": "2026-07-04"
+    "count": 2,
+    "last_seen": "2026-12-06"
   },
   "FTC": {
     "appearances": 2,
@@ -3299,13 +3303,14 @@
     "mentions": 1
   },
   "Lean": {
-    "appearances": 2,
+    "appearances": 3,
     "count": 4,
     "dates": [
-      "2026-10-08"
+      "2026-10-08",
+      "2026-12-06"
     ],
-    "last_seen": "2026-11-23",
-    "mention_count": 2,
+    "last_seen": "2026-12-06",
+    "mention_count": 3,
     "mentions": 1,
     "description": "Proof assistant whose kernel and FRO endorsed the certification of the Riemann proof"
   },
@@ -4123,7 +4128,7 @@
     "mentions": 1
   },
   "NVIDIA": {
-    "appearances": 14,
+    "appearances": 15,
     "dates": [
       "2026-09-19",
       "2026-09-24",
@@ -4138,10 +4143,11 @@
       "2026-10-22",
       "2026-10-23",
       "2026-10-25",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-06"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 20,
+    "last_seen": "2026-12-06",
+    "mention_count": 21,
     "mentions": 20,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
     "count": 4
@@ -4248,12 +4254,13 @@
     "mentions": 1
   },
   "Nature": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-24"
+      "2026-10-24",
+      "2026-12-06"
     ],
-    "last_seen": "2026-10-24",
-    "mention_count": 1,
+    "last_seen": "2026-12-06",
+    "mention_count": 2,
     "mentions": 1
   },
   "Nature Biomedical Engineering": {
@@ -4453,12 +4460,13 @@
     "last_seen": "2026-07-20"
   },
   "Nokia": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-06"
     ],
-    "last_seen": "2026-10-22",
-    "mention_count": 1,
+    "last_seen": "2026-12-06",
+    "mention_count": 2,
     "mentions": 1
   },
   "Nous Research": {
@@ -4562,7 +4570,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 14,
+    "appearances": 15,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4577,10 +4585,11 @@
       "2026-10-22",
       "2026-10-23",
       "2026-10-24",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-12-06"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 30,
+    "last_seen": "2026-12-06",
+    "mention_count": 31,
     "mentions": 30,
     "count": 9,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
@@ -5560,8 +5569,8 @@
     "mentions": 1
   },
   "Shanghai AI Laboratory": {
-    "count": 1,
-    "last_seen": "2026-09-15",
+    "count": 2,
+    "last_seen": "2026-12-06",
     "mention_count": 1,
     "mentions": 1
   },
@@ -6806,16 +6815,17 @@
     "first_seen": "2026-08-23"
   },
   "xAI": {
-    "appearances": 3,
+    "appearances": 4,
     "dates": [
       "2026-09-19",
       "2026-09-22",
       "2026-09-28",
-      "2026-10-09"
+      "2026-10-09",
+      "2026-12-06"
     ],
     "description": "$1.25B/month Colossus compute to Anthropic",
-    "last_seen": "2026-10-09",
-    "mention_count": 3,
+    "last_seen": "2026-12-06",
+    "mention_count": 4,
     "mentions": 4
   },
   "Cadence": {
@@ -7344,12 +7354,13 @@
     "last_seen": "2026-11-09"
   },
   "Claude Fable 5.2": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-06"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 1,
+    "last_seen": "2026-12-06",
+    "mention_count": 2,
     "mentions": 1,
     "note": "Anthropic flagship at $8/$40 per million tokens, 65 on the Artificial Analysis Intelligence Index v5",
     "count": 1
@@ -7405,12 +7416,13 @@
     "note": "Research firm whose analyst Stefan Chang cut Nvidia to hold and dropped the $340 target"
   },
   "ING": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-06"
     ],
-    "last_seen": "2026-11-10",
-    "mention_count": 1,
+    "last_seen": "2026-12-06",
+    "mention_count": 2,
     "mentions": 1,
     "note": "Dutch bank auctioning about $500M across twelve data center loans, including a Stargate slice"
   },
@@ -8311,9 +8323,9 @@
     "last_seen": "2026-11-28"
   },
   "Citigroup": {
-    "count": 1,
+    "count": 2,
     "description": "",
-    "last_seen": "2026-11-28"
+    "last_seen": "2026-12-06"
   },
   "Standard Chartered": {
     "count": 1,
@@ -8341,9 +8353,9 @@
     "last_seen": "2026-11-29"
   },
   "Concordia AI": {
-    "count": 1,
+    "count": 2,
     "description": "Seen in 2026-11-29 digest",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-12-06"
   },
   "Shutdown Resistance": {
     "count": 1,
@@ -8916,5 +8928,159 @@
     "Monarch",
     "West Virginia",
     "Bloomberg"
-  ]
+  ],
+  "2026-12-06": [
+    "OpenAI",
+    "Poincare conjecture",
+    "Exotic four-sphere",
+    "Khovanov homology",
+    "Nonabelian monopole",
+    "Lean",
+    "Paul Wedrich",
+    "Ciprian Manolescu",
+    "Nature",
+    "DeepSeek",
+    "AI Technology Ethics Committee",
+    "Shanghai AI Laboratory",
+    "Concordia AI",
+    "Epoch AI",
+    "xAI",
+    "Colossus 2",
+    "New Carlisle",
+    "Anthropic",
+    "Amazon",
+    "Stargate Abilene",
+    "Meta Prometheus",
+    "Microsoft Fairwater",
+    "Zankore",
+    "Indosat Ooredoo Hutchison",
+    "Nokia",
+    "NVIDIA",
+    "Citigroup",
+    "ING",
+    "Natixis",
+    "Qatar National Bank",
+    "UOB",
+    "PaleBlueDot",
+    "Xiaohongshu",
+    "BIS",
+    "S&P Global Ratings",
+    "Bank of England",
+    "FCA",
+    "AI Consortium",
+    "University of Toronto",
+    "uSmith",
+    "DimitriFourny",
+    "vibeOS",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2"
+  ],
+  "Poincare conjecture": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Exotic four-sphere": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Khovanov homology": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Nonabelian monopole": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Paul Wedrich": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Ciprian Manolescu": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "AI Technology Ethics Committee": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Epoch AI": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Colossus 2": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "New Carlisle": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Stargate Abilene": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Meta Prometheus": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Microsoft Fairwater": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Zankore": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Indosat Ooredoo Hutchison": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Natixis": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Qatar National Bank": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "UOB": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "PaleBlueDot": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Xiaohongshu": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "S&P Global Ratings": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "Bank of England": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "AI Consortium": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "University of Toronto": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "uSmith": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "DimitriFourny": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  },
+  "vibeOS": {
+    "count": 1,
+    "last_seen": "2026-12-06"
+  }
 }

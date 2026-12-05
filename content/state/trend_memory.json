@@ -50,9 +50,9 @@
     "strength": "critical"
   },
   "agent_governance_operational_gap": {
-    "description": "Policy-versus-practice gap in enterprise agent deployments: 49% of frameworks not updated for agentic risk, 41% of leaders lack visibility into deployed AI tools, 36% report material AI incidents.",
+    "description": "Policy-versus-practice gap in enterprise agent deployments: 49% of frameworks not updated for agentic risk, 41% of leaders lack visibility into deployed AI tools, 36% report material AI incidents. Reinforced 2026-12-06: BoE/FCA consortium calls for governing the deployed system rather than the model and for pre-agreed controls bound to each failure mechanism.",
     "first_seen": "2026-09-16",
-    "last_updated": "2026-09-16",
+    "last_updated": "2026-12-06",
     "status": "strong",
     "strength": "strong"
   },
@@ -1588,10 +1588,11 @@
     "strength": "strong"
   },
   "open_weight_capability_dilemma": {
-    "description": "GLM-5.3首次因能力担忧自愿延迟开源；开源与安全兼容性受质疑",
+    "description": "GLM-5.3首次因能力担忧自愿延迟开源；开源与安全兼容性受质疑 Reinforced 2026-12-06: DeepSeek formalises the trade-off into a three-tier release policy with a documented safety-margin requirement at the frontier.",
     "first_seen": "2026-08-15",
     "last_seen": "2026-08-15",
-    "status": "strong"
+    "status": "strong",
+    "last_updated": "2026-12-06"
   },
   "open_weight_commercialization_shift": {
     "description": "InclusionAI put Ling-3.1-flash weights on Hugging Face about two weeks after an API-only trial, continuing the pattern of hosted access first and checkpoints later with community quantization within hours.",
@@ -2054,8 +2055,8 @@
     "strength": "critical"
   },
   "verification_capacity_as_bottleneck": {
-    "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests. UK parliamentary demand for unredacted evaluation text tests whether third-party evidence is externally checkable.",
-    "last_updated": "2026-12-05",
+    "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests. UK parliamentary demand for unredacted evaluation text tests whether third-party evidence is externally checkable. Reinforced 2026-12-06: OpenAI's smooth 4D Poincare release again separates claim volume from checked coverage; Lean targets only the negation and was not run during preparation.",
+    "last_updated": "2026-12-06",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3338,5 +3339,47 @@
     "last_updated": "2026-12-05",
     "status": "strong",
     "strength": "strong"
+  },
+  "verification_capacity_as_binding_constraint": {
+    "description": "Frontier output volume has outrun the capacity to check it. OpenAI's six-manuscript smooth 4D Poincare release carries a Lean artifact that covers only the negation of the conjecture, uses a different argument and was not run during preparation; the repository itself flags unformalized results as possibly having issues, and no topologist had publicly checked it within a day. The October 722-manuscript set, in which dozens of Lean files proved adjacent statements, is why statement-level checking is now a binding step rather than a formality.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "open_weight_release_becomes_conditional_distribution": {
+    "description": "Openness is splitting into tiered, conditional distribution. DeepSeek's systemic-risk policy sets three tiers across four risk domains and bars open-weight release at the frontier unless a red-line analysis documents a margin of safety, with candidates evaluated with service-layer safeguards disabled because those do not ship with the weights. The UK sovereign AI scheme conditions open-weight access on running in national infrastructure. Open weights stop being a binary attribute and become a set of licence conditions.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "evaluation_must_separate_service_from_weights": {
+    "description": "Because guardrails do not travel with released weights, any credible safety claim about an open-weight model now has to be made twice: once as a hosted service and once with safeguards removed. DeepSeek makes the safeguard-disabled run mandatory for open-weight candidates, which converts the model card from a single behavioural claim into a two-sided one.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "high",
+    "strength": "high"
+  },
+  "gigawatt_threshold_crossed_in_production": {
+    "description": "Epoch AI's Dec 5 snapshot puts two operational AI campuses above 1 GW of IT power for the first time: Colossus 2 at about 1,246 MW and Anthropic-Amazon New Carlisle at about 1,037 MW, with the operational top five above 4.4 GW combined. San Diego draws about 800 MW on average, so a single training campus now exceeds a major city's load. Grid interconnection and local generation, not chips, set the pace.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "high",
+    "strength": "high"
+  },
+  "guarantor_credit_under_scrutiny_in_ai_financing": {
+    "description": "The first test of whether a chipmaker guarantee substitutes for cash flow is stalling. Nvidia's proposed six-year backstop for up to 100 MW of unsold compute on the $3.1B Zankore facility is not finalised, Zankore has not approved the lender financial model, and the remote-access rule pushed BIS licensing into syndication; S&P separately warned it may cut Nvidia's AA rating. Export controls now enter project finance as a pre-condition for credit committee approval.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "governance_object_moves_from_model_to_deployment": {
+    "description": "The Bank of England and FCA AI Consortium report shifts the object of governance from the model to the deployed system: govern the system rather than the model, test a model's account of its own reasoning rather than accepting it, tie each recurring agent failure mechanism to warning signs and pre-agreed controls, and treat complete shutdown as not always the safest response. It also proposes pooled sharing of failures and near misses because each firm only sees its own.",
+    "first_seen": "2026-12-06",
+    "last_updated": "2026-12-06",
+    "status": "high",
+    "strength": "high"
   }
 }

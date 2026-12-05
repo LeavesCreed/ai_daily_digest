@@ -1,7 +1,118 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T07:15:00Z",
+  "generated_at": "2026-12-06T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-06",
+      "title": "AI Daily Digest - 2026-12-06",
+      "summary": {
+        "en": "Six threads converged on December 4-5. OpenAI claimed an unreleased internal model disproved the smooth four-dimensional Poincare conjecture: six manuscripts plus a Lean formalization, except the formalization targets only the negation of the conjecture, uses a different argument from the papers, and the repository says Lean was not run while it was prepared. Nature has reported it; no topologist had publicly checked it, and the repository flags some unformalized results as possibly having issues. DeepSeek set its first safety-margin gate for open weights: four risk domains, three tiers, and no weight release at the frontier without a documented buffer, with open-weight candidates evaluated with service-layer safeguards disabled. Epoch AI's December 5 snapshot shows two operational AI data centers past one gigawatt of IT power, with the top five above 4.4 GW combined. A $3.1 billion Nvidia-backed loan for Indonesia's Zankore has been stuck in syndication for over a month, caught simultaneously on unsettled backstop terms, an unapproved financial model and export-licence review, while S&P warned it may cut Nvidia's AA rating. The Bank of England and FCA AI Consortium report moves the lens from single models to shared dependencies and systemic contagion, noting that complete shutdown is not always the safest response to a misbehaving autonomous system. The paper is uSmith, in which coding agents build a specialized serving engine from scratch, reaching up to 16x throughput per GPU at equal per-user speed.",
+        "zh": "六条线在 12 月 4 至 5 日交汇。OpenAI 宣称一个未发布的内部模型推翻了光滑四维庞加莱猜想：六篇手稿加一份 Lean 形式化，但形式化只论证「猜想不成立」这一否定命题，与手稿论证不同，且仓库自述准备期间并未运行 Lean；Nature 已报道，尚无拓扑学家公开复核，论文也标注部分未形式化的结果「可能有问题」。DeepSeek 首次为开源权重设定安全余量门槛：四类风险、三个等级，模型达到前沿且没有记录在案的安全缓冲就不放权重，评测须在关闭服务端护栏后进行。Epoch AI 12 月 5 日快照显示，已有两座在运 AI 数据中心越过 1 吉瓦 IT 功率，前五座合计超过 4.4 吉瓦。英伟达担保的 31 亿美元印尼 Zankore 贷款银团停滞超过一个月，同时卡在担保条款未定稿、财务模型未获批准与出口许可审查三处，标普同期警告可能下调英伟达 AA 评级。英格兰银行与 FCA 的 AI 联合体报告把视角从单个模型推到共享依赖与系统传染，并提醒对失常的自主系统「完全关停不总是最安全的响应」。论文是 μSmith：编码智能体从零搭建专用推理引擎，同等每用户速度下单 GPU 吞吐最高 16 倍。"
+      },
+      "categories": [
+        "Research",
+        "AI Safety",
+        "Infrastructure",
+        "Industry"
+      ],
+      "tags": [
+        "OpenAI",
+        "Mathematics",
+        "Topology",
+        "Lean",
+        "Formal Verification",
+        "DeepSeek",
+        "Open Weights",
+        "Release Policy",
+        "Risk Tiers",
+        "Epoch AI",
+        "Data Center",
+        "Power",
+        "xAI",
+        "Amazon",
+        "Nvidia",
+        "Export Controls",
+        "Financing",
+        "Neocloud",
+        "BIS",
+        "Bank of England",
+        "FCA",
+        "Financial Stability",
+        "Agentic AI",
+        "Systemic Risk"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-06.md",
+        "zh": "./content/daily_zh/2026-12-06.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "OpenAI Claims an Unreleased Model Disproved the Smooth 4D Poincare Conjecture",
+          "summary": "Early on December 5 UTC, OpenAI added six manuscripts dated December 4 to its public mathematics repository under the heading \"Exotic four-spheres and the smooth Poincare conjecture.\" The lead paper runs 177 pages and is signed only \"OpenAI.\" The manuscripts claim there are infinitely many smooth structures that are homeomorphic to the standard four-sphere but cannot be mapped onto one another without developing kinks, which would make the smooth four-dimensional Poincare conjecture false.",
+          "category": "Research",
+          "tags": [
+            "OpenAI",
+            "Mathematics",
+            "Topology",
+            "Lean",
+            "Formal Verification"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "DeepSeek Sets Its First Safety-Margin Gate for Open Weights",
+          "summary": "On December 3, DeepSeek published a systemic-risk policy summary that puts conditions on open-weight releases for the first time.",
+          "category": "AI Safety",
+          "tags": [
+            "DeepSeek",
+            "Open Weights",
+            "Release Policy",
+            "Risk Tiers"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Two Operational AI Data Centers Pass One Gigawatt of IT Power",
+          "summary": "Epoch AI's December 5 update to its AI data center rankings shows two operational facilities above one gigawatt of IT power for the first time.",
+          "category": "Infrastructure",
+          "tags": [
+            "Epoch AI",
+            "Data Center",
+            "Power",
+            "xAI",
+            "Amazon"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "A $3.1 Billion Nvidia-Backed Loan for Indonesia's Zankore Stalls Past a Month",
+          "summary": "Reuters and Bloomberg reported on December 3 and 4 that syndication of an up to $3.1 billion senior term loan for Indonesian neocloud Zankore has been stalled for more than a month, with sell-down to additional lenders still incomplete past an end-of-October target.",
+          "category": "Industry",
+          "tags": [
+            "Nvidia",
+            "Export Controls",
+            "Financing",
+            "Neocloud",
+            "BIS"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Bank of England and FCA AI Consortium Moves From Model Risk to System Contagion",
+          "summary": "The Bank of England and the Financial Conduct Authority published the Artificial Intelligence Consortium Report 2026 on December 3, summarising the consortium's first year of work with 26 members drawn from finance, technology and academia.",
+          "category": "AI Safety",
+          "tags": [
+            "Bank of England",
+            "FCA",
+            "Financial Stability",
+            "Agentic AI",
+            "Systemic Risk"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "AI Daily Digest - 2026-12-05",
