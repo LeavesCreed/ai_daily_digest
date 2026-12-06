@@ -1,7 +1,124 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T07:20:00Z",
+  "generated_at": "2026-12-06T23:17:18Z",
   "entries": [
+    {
+      "date": "2026-12-07",
+      "title": "AI Daily Digest - 2026-12-07",
+      "summary": {
+        "en": "Governance is being written by agencies and companies rather than legislatures. The White House put dates on its voluntary accord, requiring six firms to stand up safety teams, hire external auditors and publish control processes by 31 December. Axios reported that the NSA privately asked frontier labs to pause cryptography-relevant mathematics after they reported faster-than-expected progress. In the UK the business secretary argued against any law that would slow AI while the NCSC and a British spy chief warned of catastrophic risk. On the measurement side, a Harvard Business School working paper found only 2.9% of US consumers pay for AI with 20 to 45% annual retention, and Ai2 trained a 4B deep research agent entirely in simulation for $17.52.",
+        "zh": "规则正由机构与企业而非立法机关书写。白宫给自愿协议加上了日期，要求六家公司在 12 月 31 日前组建安全团队、聘请外部审计并公布控制流程。Axios 报道 NSA 在收到前沿实验室「密码学相关数学进展快于预期」的报告后，私下要求暂停该方向。英国商务大臣反对任何放缓 AI 的立法，而同周 NCSC 负责人与情报官员警告灾难性风险。测量侧，哈佛商学院工作论文显示仅 2.9% 美国消费者为 AI 付费、年留存 20% 至 45%；Ai2 用 17.52 美元在纯模拟环境中训出 4B 深度研究智能体。"
+      },
+      "categories": [
+        "AI Safety",
+        "Agents",
+        "Industry"
+      ],
+      "tags": [
+        "White House",
+        "Governance",
+        "Safety Audits",
+        "Frontier Model Forum",
+        "NSA",
+        "CAISI",
+        "Cryptography",
+        "Post-Quantum",
+        "Pacing",
+        "Ai2",
+        "DR Tulu 2",
+        "Deep Research",
+        "Reinforcement Learning",
+        "Simulation",
+        "Harvard Business School",
+        "Subscriptions",
+        "Unit Economics",
+        "NCSC",
+        "UK",
+        "Regulation"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-07.md",
+        "zh": "./content/daily_zh/2026-12-07.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "The White House Puts Dates on Its Voluntary AI Accord",
+          "summary": "On 6 December the White House said the six companies present at its frontier AI meeting — SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic — had agreed to concrete milestones. By 31 December 2026 each is to form an int",
+          "category": "AI Safety",
+          "tags": [
+            "White House",
+            "Governance",
+            "Safety Audits",
+            "Frontier Model Forum",
+            "OpenAI",
+            "Anthropic"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Axios: the NSA Privately Asked Labs to Pause Cryptography-Relevant Mathematics",
+          "summary": "Axios reported on 6 December that at least three frontier companies — Anthropic, OpenAI and, to a lesser degree, Google — told the NSA and the Center for AI Standards and Innovation that they were making faster-than-expe",
+          "category": "AI Safety",
+          "tags": [
+            "NSA",
+            "CAISI",
+            "Cryptography",
+            "Post-Quantum",
+            "Pacing",
+            "OpenAI",
+            "Anthropic",
+            "Google"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Ai2 Releases DR Tulu 2, a 4B Deep Research Agent Trained Entirely in Simulation",
+          "summary": "Ai2 released DR Tulu 2, a fully open 4-billion-parameter deep research agent trained with no live web access and no teacher distillation, using a new framework called DR-Anything. DR-Anything takes a document collection ",
+          "category": "Agents",
+          "tags": [
+            "Ai2",
+            "DR Tulu 2",
+            "Deep Research",
+            "Reinforcement Learning",
+            "Simulation",
+            "Open Weights",
+            "Agents"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "A Harvard Business School Paper Puts Numbers on AI Subscription Reality",
+          "summary": "Fortune reported on 6 December on a Harvard Business School working paper examining whether generative AI providers can sustain subscription businesses. As of April 2026 about 2.9% of US consumers paid for at least one m",
+          "category": "Industry",
+          "tags": [
+            "Harvard Business School",
+            "Subscriptions",
+            "Retention",
+            "Unit Economics",
+            "OpenAI",
+            "Anthropic",
+            "Enterprise"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "In the UK, the Business Secretary Argues Against Any Law That Would Slow AI",
+          "summary": "Speaking to the BBC on 7 December, Business Secretary Jonathan Reynolds said a law to slow AI development would be counterproductive and would cost the UK access to the newest models, arguing that progress in the US and ",
+          "category": "AI Safety",
+          "tags": [
+            "UK",
+            "NCSC",
+            "Regulation",
+            "Governance",
+            "Cybersecurity",
+            "DWP",
+            "Burnham"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "title": "AI Daily Digest - 2026-12-06",

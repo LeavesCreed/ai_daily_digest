@@ -732,9 +732,10 @@
     "strength": "critical"
   },
   "ai_safety_pacing_consensus": {
-    "description": "Frontier lab CEOs converging on coordinated pacing (Amodei framework, Altman endorsement) while US legislative branch splits on who enforces - Johnson defers to developers, Sacks opposes coordination waivers, Democrats push recess-period legislation. | 2026-09-15: formal divergence emerged — labs (Anthropic/OpenAI/Google) back pacing and discuss a new safety body while US federal policy rejects new regulation and China calls the appeals fear-mongering. | 2026-09-20: The pacing consensus acquired legal risk: the September 12 agreement is now the centerpiece of an antitrust class action, making any cross-lab safety coordination contingent on an antitrust waiver the federal government has shown no sign of granting.",
-    "last_updated": "2026-09-20",
-    "strength": "strong"
+    "description": "Pacing has moved from open letters into asymmetric instruments: a dated voluntary accord in the US, a private pause channel through NSA/CAISI, and in the UK a business ministry arguing against any slowdown law while NCSC and intelligence officials warn of catastrophic risk.",
+    "last_updated": "2026-12-07",
+    "strength": "high",
+    "status": "critical"
   },
   "ai_safety_political_fragmentation": {
     "description": "7 distinct political factions identified in AI safety debate, with no clear consensus on regulation path - increasing likelihood of state-level patchwork laws",
@@ -2055,9 +2056,9 @@
     "strength": "critical"
   },
   "verification_capacity_as_bottleneck": {
-    "description": "The scarce input in agentic engineering is evidence of equivalence, not generated code. Anthropic's Rust Messages API port passed about 98% of roughly 700 integration tests in April while only about 24% of production inputs matched Python behavior; turning the live API into an oracle and dispatching agents to close each divergence lifted the match rate to 99.6% by August, after months of work and over 100 weakened assertions found in ported tests. UK parliamentary demand for unredacted evaluation text tests whether third-party evidence is externally checkable. Reinforced 2026-12-06: OpenAI's smooth 4D Poincare release again separates claim volume from checked coverage; Lean targets only the negation and was not run during preparation.",
-    "last_updated": "2026-12-06",
-    "strength": "critical",
+    "description": "Verification, not generation, keeps setting the ceiling: closed-loop agents cannot explore, consumer retention is thin, and the cryptography findings cannot be externally checked because methods remain restricted.",
+    "last_updated": "2026-12-07",
+    "strength": "high",
     "status": "critical",
     "first_seen": "2026-11-28"
   },
@@ -3381,5 +3382,40 @@
     "last_updated": "2026-12-06",
     "status": "high",
     "strength": "high"
+  },
+  "voluntary_accord_with_dates": {
+    "description": "The White House converts its voluntary frontier accord into a schedule: internal safety teams, external auditors and published control processes by 31 Dec 2026, minimum standards and independent board review by 31 Jan 2027, coordinated via the Frontier Model Forum. Auditable in form, non-statutory in substance.",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "status": "critical",
+    "strength": "high"
+  },
+  "capability_discovery_triggers_private_pause": {
+    "description": "Axios reports at least three frontier labs told the NSA and CAISI they were progressing faster than expected on encryption-relevant mathematics, and the administration asked them to pause that line; the public warning was timed to that negotiation rather than to a publication. Regulation by private channel.",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "status": "critical",
+    "strength": "high"
+  },
+  "simulated_environment_as_training_artifact": {
+    "description": "Ai2's DR-Anything turns a document collection into a search simulator, cutting a research-agent training run from $4,548 in live API fees to $17.52 and rollout search wait 233x, with weights, environments and verifiers all released. The environment, not the model, becomes the published unit.",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "status": "critical",
+    "strength": "medium"
+  },
+  "consumer_subscription_thinness": {
+    "description": "Harvard Business School working paper: about 2.9% of US consumers pay for a major generative AI service and annual retention is 20-45%, against 91% median gross retention in B2B SaaS. Revenue per dollar of compute: Anthropic ~$1.77, OpenAI ~$0.70. Consumer scale cannot carry the buildout.",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "status": "high",
+    "strength": "high"
+  },
+  "closed_loop_semantic_collapse": {
+    "description": "Nature Machine Intelligence: multi-LLM closed loops contract semantically over 200-1,000 rounds while vocabulary expands; 13 interventions across decoding, prompting, agent mix, activation engineering and RL did not reliably restore diversity, consistent with intrinsic properties of autoregressive generation.",
+    "first_seen": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "status": "high",
+    "strength": "medium"
   }
 }

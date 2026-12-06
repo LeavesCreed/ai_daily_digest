@@ -550,12 +550,12 @@
       "2026-11-19",
       "2026-12-06"
     ],
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "mention_count": 32,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 9
+    "count": 10
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -2497,7 +2497,7 @@
   },
   "Google": {
     "appearances": 13,
-    "count": 12,
+    "count": 13,
     "dates": [
       "2026-09-21",
       "2026-09-22",
@@ -2513,7 +2513,7 @@
       "2026-11-10",
       "2026-11-19"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "mention_count": 16,
     "mentions": 12,
     "description": "reported TPU buyer OpenAI; TPU v8 8t/8i co-designed with Broadcom",
@@ -3704,11 +3704,11 @@
       "2026-10-27",
       "2026-11-10"
     ],
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-07",
     "mention_count": 14,
     "mentions": 12,
     "description": "raising up to $97.5B; deploying Vera Rubin, Vera CPU, Spectrum-X and BlueField-4",
-    "count": 2,
+    "count": 3,
     "note": "Released Muse Ember, its lightest model, at $0.10 per million input tokens"
   },
   "Meta (Cloud)": {
@@ -4118,12 +4118,12 @@
   },
   "NSA": {
     "appearances": 3,
-    "count": 3,
+    "count": 4,
     "dates": [
       "2026-09-29",
       "2026-10-21"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "mention_count": 3,
     "mentions": 1
   },
@@ -4146,11 +4146,11 @@
       "2026-10-27",
       "2026-12-06"
     ],
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "mention_count": 21,
     "mentions": 20,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
-    "count": 4
+    "count": 5
   },
   "NVIDIA ASPIRE": {
     "count": 1,
@@ -4300,11 +4300,11 @@
   },
   "Nature Machine Intelligence": {
     "appearances": 1,
-    "count": 1,
+    "count": 2,
     "dates": [
       "2026-10-08"
     ],
-    "last_seen": "2026-10-08",
+    "last_seen": "2026-12-07",
     "mention_count": 1,
     "mentions": 1
   },
@@ -4588,10 +4588,10 @@
       "2026-10-25",
       "2026-12-06"
     ],
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "mention_count": 31,
     "mentions": 30,
-    "count": 9,
+    "count": 10,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -5683,12 +5683,12 @@
   },
   "SpaceX": {
     "appearances": 3,
-    "count": 9,
+    "count": 10,
     "dates": [
       "2026-10-05",
       "2026-10-08"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "mention_count": 3,
     "mentions": 2,
     "description": "announced two AI supercomputing campuses in Texas and Arizona, over $74B combined"
@@ -6470,11 +6470,11 @@
   },
   "White House": {
     "appearances": 1,
-    "count": 3,
+    "count": 4,
     "dates": [
       "2026-09-30"
     ],
-    "last_seen": "2026-09-30",
+    "last_seen": "2026-12-07",
     "mention_count": 5,
     "mentions": 2
   },
@@ -9082,5 +9082,94 @@
   "vibeOS": {
     "count": 1,
     "last_seen": "2026-12-06"
+  },
+  "2026-12-07": [
+    "White House",
+    "Frontier Model Forum",
+    "SpaceX",
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "OpenAI",
+    "Anthropic",
+    "NSA",
+    "CAISI",
+    "Ai2",
+    "DR Tulu 2",
+    "DR-Anything",
+    "Harvard Business School",
+    "NCSC",
+    "Jonathan Reynolds",
+    "Richard Horne",
+    "Jaan Tallinn",
+    "DWP",
+    "Nature Machine Intelligence",
+    "James Evans",
+    "Weiyi Kong"
+  ],
+  "Frontier Model Forum": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "CAISI": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Ai2": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "DR Tulu 2": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "DR-Anything": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Harvard Business School": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "NCSC": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Jonathan Reynolds": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Richard Horne": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Jaan Tallinn": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "DWP": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "James Evans": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
+  },
+  "Weiyi Kong": {
+    "count": 1,
+    "description": "Seen in 2026-12-07 digest",
+    "last_seen": "2026-12-07"
   }
 }
