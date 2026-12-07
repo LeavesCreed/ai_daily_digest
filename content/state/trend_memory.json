@@ -334,9 +334,9 @@
     "status": "emerging"
   },
   "ai_custom_silicon_momentum": {
-    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream. Amazon preparing to sell Trainium outside AWS from late 2027. Amazon pairs Ergo with Trainium3SR (Trainium3 plus SRAM model chips) and claims 2,200 output tokens/s in limited preview.",
+    "description": "Oct 21 moved the bottleneck from silicon to framework: AWS TorchNeuron for Trainium and Google TorchTPU for TPU both shipped, with PyTorch decoupling patches going upstream. Amazon preparing to sell Trainium outside AWS from late 2027. Amazon pairs Ergo with Trainium3SR (Trainium3 plus SRAM model chips) and claims 2,200 output tokens/s in limited preview. | Update 2026-12-08: Meta's reported negotiations to lease roughly 375MW of Google TPU capacity from Crux AI plus a comparable Google Cloud package reinforce that non-NVIDIA accelerators are moving from internal cost control to third-party offtake.",
     "first_seen": "2026-06-01",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-08",
     "status": "strong",
     "strength": "high"
   },
@@ -527,9 +527,9 @@
     "status": "strong"
   },
   "ai_infrastructure_financialization": {
-    "description": "Financing structure is now the competitive variable: NVIDIA-scale vendor backstops, chip-collateralized private credit heading toward $1T, and cloud capacity pre-sold through 2028 all describe the same shift from capex budgeting to capital-markets engineering.",
+    "description": "Financing structure is now the competitive variable: NVIDIA-scale vendor backstops, chip-collateralized private credit heading toward $1T, and cloud capacity pre-sold through 2028 all describe the same shift from capex budgeting to capital-markets engineering. | Update 2026-12-08: Crux AI asked banks to raise a $2.2B chip-related loan to $2.9B on stronger-than-expected demand, while CoreWeave priced a $3.0B equity and warrant offering; both show AI compute capacity being financed through layered capital structures.",
     "first_seen": "2026-10-22",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-08",
     "level": "strong",
     "note": "NVIDIA-Brookfield-Naver $10B alliance; chip vendors integrating capital and power",
     "status": "critical",
@@ -3417,5 +3417,40 @@
     "last_updated": "2026-12-07",
     "status": "high",
     "strength": "medium"
+  },
+  "agent_context_portability_as_power": {
+    "description": "NVIDIA, Microsoft, OpenAI and Notion launched the Interoperable Context working group to make agent skills, memories and plugins portable, framing context portability as a precondition for enterprise adoption; Anthropic's MCP and Google's A2A are absent from the founding roster, so this may consolidate into two competing standard webs rather than one.",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "status": "emerging",
+    "strength": "critical"
+  },
+  "agent_generated_data_crossover": {
+    "description": "Notion reported that in November 2026 agents generated more data than human users on its platform, with Microsoft expecting the same crossover by the end of the decade; the milestone is what turned context interoperability from an abstract concern into a vendor coalition.",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "open_weight_asr_parity": {
+    "description": "Cohere Transcribe 2 became the first open-weight model to top the English and multilingual tracks of the Open ASR Leaderboard among open models, and the 450M Nano variant beat the prior 2B generation on 14-language averages, resetting the on-device transcription cost floor.",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "memory_cycle_consensus_breakdown": {
+    "description": "Bernstein cut Micron's target by 42 percent on December 7 on expected NAND (6 months) and DRAM (12 months) price peaks, three days after Goldman Sachs upgraded it; the same week brought CoreWeave's $3.0B equity-plus-warrant offering, indicating both debt and equity legs of AI compute financing are repricing rather than one directional story.",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "status": "emerging",
+    "strength": "critical"
+  },
+  "generative_biomolecular_design_generalizes": {
+    "description": "The Institute for Protein Design extended its protein-design generative loop (RFDpoly structure diffusion plus NA-MPNN sequence inverse folding) to RNA and protein-nucleic acid complexes with experimental validation, moving a decade-validated paradigm onto a new molecule class rather than adding another model.",
+    "first_seen": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "status": "emerging",
+    "strength": "strong"
   }
 }

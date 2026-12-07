@@ -1,7 +1,125 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T23:17:18Z",
+  "generated_at": "2026-12-08T07:30:00Z",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "title": "AI Daily Digest - 2026-12-08",
+      "summary": {
+        "en": "The day's through-line is that agent data sovereignty moved from an abstract worry to a bargaining table: NVIDIA, Microsoft, OpenAI and Notion launched the Interoperable Context working group to make skills, memories and plugins portable across platforms, with Anthropic's MCP and Google's A2A notably absent from the founding roster. On the model side, Cohere shipped Apache 2.0 speech-recognition weights that now top the Open ASR leaderboard among open models. On the compute side, Meta is reported to be negotiating separate multibillion-dollar TPU leases with Crux AI and Google Cloud. Public markets split openly on the memory cycle: Bernstein cut Micron's target by 42 percent, three days after Goldman Sachs upgraded it. On the research side, the generative pipeline behind protein design was lifted wholesale onto RNA and protein-nucleic acid complexes.",
+        "zh": "今日主线是智能体的「数据主权」被摆上牌桌：NVIDIA、微软、OpenAI 与 Notion 成立 Interoperable Context 联盟，要把 skills、记忆与插件做成可跨平台迁移的标准，而 Anthropic 的 MCP 与 Google 的 A2A 都不在首批名单里。模型侧，Cohere 把语音识别做成 Apache 2.0 的开源权重并登顶 Open ASR 榜单开源第一。算力侧，Meta 据报洽谈自 Crux AI 与 Google Cloud 各租数百亿美元的 TPU，继续稀释 NVIDIA 单一依赖。资本市场对内存周期出现公开分裂：Bernstein 把美光目标价砍掉 42%，而高盛三天前刚刚升级。研究侧，蛋白设计的那套生成式流水线被原样搬到了 RNA 与蛋白-核酸复合物上。"
+      },
+      "categories": [
+        "Agents",
+        "Models",
+        "Infrastructure",
+        "Industry",
+        "Research"
+      ],
+      "tags": [
+        "NVIDIA",
+        "Microsoft",
+        "OpenAI",
+        "Notion",
+        "Interoperability",
+        "MCP",
+        "A2A",
+        "Cohere",
+        "ASR",
+        "Speech Recognition",
+        "Open Weights",
+        "Apache 2.0",
+        "Meta",
+        "Google",
+        "Crux AI",
+        "TPU",
+        "Blackstone",
+        "Lease",
+        "Micron",
+        "Bernstein",
+        "Memory",
+        "HBM",
+        "CoreWeave",
+        "IPD",
+        "RNA",
+        "Nature Methods",
+        "Diffusion"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-08.md",
+        "zh": "./content/daily_zh/2026-12-08.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "NVIDIA, Microsoft, OpenAI and Notion Form the Interoperable Context Group",
+          "summary": "On December 7, NVIDIA, Microsoft, OpenAI and productivity software maker Notion published an open letter announcing the Interoperable Context working group.",
+          "category": "Agents",
+          "tags": [
+            "NVIDIA",
+            "Microsoft",
+            "OpenAI",
+            "Notion",
+            "Interoperability",
+            "MCP",
+            "A2A"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Cohere Releases Transcribe 2 and Transcribe 2 Nano as Open-Weight ASR Models",
+          "summary": "On December 7, Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight automatic speech recognition models under Apache 2.0 covering 14 languages: Arabic, Chinese, Dutch, English, French, German, Greek, Itali",
+          "category": "Models",
+          "tags": [
+            "Cohere",
+            "ASR",
+            "Speech Recognition",
+            "Open Weights",
+            "Apache 2.0"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Meta Reported to Be Negotiating Separate Multibillion-Dollar TPU Leases With Crux AI and Google Cloud",
+          "summary": "Bloomberg reported on December 2 that Meta is close to securing two compute lease agreements, each potentially worth tens of billions of dollars: one to rent roughly 375 megawatts of Google TPU capacity from Crux AI on a",
+          "category": "Infrastructure",
+          "tags": [
+            "Meta",
+            "Google",
+            "Crux AI",
+            "TPU",
+            "Blackstone",
+            "Lease"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Bernstein Cuts Micron's Price Target by 42 Percent, Three Days After Goldman Upgraded It",
+          "summary": "On December 7, Bernstein analyst Mark Li downgraded Micron from Outperform to Market Perform and slashed the price target from $1,300 to $760, a cut of roughly 42 percent.",
+          "category": "Industry",
+          "tags": [
+            "Micron",
+            "Bernstein",
+            "Memory",
+            "HBM",
+            "CoreWeave"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Institute for Protein Design Lifts Its Generative Pipeline Onto RNA and Protein-Nucleic Acid Complexes",
+          "summary": "On December 7, the Institute for Protein Design (IPD) at the University of Washington published two methods papers in Nature Methods.",
+          "category": "Research",
+          "tags": [
+            "IPD",
+            "RNA",
+            "Nature Methods",
+            "Diffusion"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "title": "AI Daily Digest - 2026-12-07",
