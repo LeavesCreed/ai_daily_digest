@@ -204,16 +204,17 @@
     "last_seen": "2026-08-26"
   },
   "AMD": {
-    "appearances": 4,
+    "appearances": 5,
     "count": 8,
     "dates": [
       "2026-09-22",
       "2026-09-30",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-09"
     ],
-    "last_seen": "2026-11-20",
-    "mention_count": 8,
+    "last_seen": "2026-12-09",
+    "mention_count": 9,
     "mentions": 2,
     "description": "plans equity investment in PsiQuantum for quantum-classical infrastructure",
     "note": "EPYC x86 hosts selected for Google's confidential TPU system over its own Axion Arm cores"
@@ -1002,14 +1003,15 @@
     "note": "Issued its first incident-driven advisory classifying AI agents as an active attack surface"
   },
   "CISA": {
-    "appearances": 2,
+    "appearances": 3,
     "count": 3,
     "dates": [
       "2026-09-29",
-      "2026-10-21"
+      "2026-10-21",
+      "2026-12-09"
     ],
-    "last_seen": "2026-12-04",
-    "mention_count": 3,
+    "last_seen": "2026-12-09",
+    "mention_count": 4,
     "mentions": 1
   },
   "CITIC Securities": {
@@ -3079,13 +3081,14 @@
     "mentions": 1
   },
   "Jensen Huang": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 3,
     "dates": [
-      "2026-09-30"
+      "2026-09-30",
+      "2026-12-09"
     ],
-    "last_seen": "2026-11-13",
-    "mention_count": 2,
+    "last_seen": "2026-12-09",
+    "mention_count": 3,
     "mentions": 2,
     "description": "resigned as president, CEO and director effective immediately; 33 years at company"
   },
@@ -3191,12 +3194,13 @@
     "mention_count": 1
   },
   "Kimi K3.1 Pro": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-24"
+      "2026-10-24",
+      "2026-12-09"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 1,
+    "last_seen": "2026-12-09",
+    "mention_count": 2,
     "mentions": 1,
     "count": 1
   },
@@ -3780,7 +3784,7 @@
     "mentions": 1
   },
   "Microsoft": {
-    "appearances": 10,
+    "appearances": 11,
     "count": 11,
     "dates": [
       "2026-09-20",
@@ -3792,11 +3796,12 @@
       "2026-10-19",
       "2026-10-24",
       "2026-10-25",
-      "2026-10-28"
+      "2026-10-28",
+      "2026-12-09"
     ],
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-08",
-    "mention_count": 12,
+    "last_seen": "2026-12-09",
+    "mention_count": 13,
     "mentions": 12,
     "note": "Withdrew as anchor tenant from Nscale Loughton after grid power slipped to the 2030s.",
     "description": "Offered voluntary buyouts to about 60,000 employees, 27% of its workforce, as fiscal 2026 capex reached $116B"
@@ -4129,7 +4134,7 @@
     "mentions": 1
   },
   "NVIDIA": {
-    "appearances": 15,
+    "appearances": 16,
     "dates": [
       "2026-09-19",
       "2026-09-24",
@@ -4145,10 +4150,11 @@
       "2026-10-23",
       "2026-10-25",
       "2026-10-27",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-09"
     ],
-    "last_seen": "2026-12-08",
-    "mention_count": 21,
+    "last_seen": "2026-12-09",
+    "mention_count": 22,
     "mentions": 20,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
     "count": 6
@@ -4255,13 +4261,14 @@
     "mentions": 1
   },
   "Nature": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-10-24",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-09"
     ],
-    "last_seen": "2026-12-06",
-    "mention_count": 2,
+    "last_seen": "2026-12-09",
+    "mention_count": 3,
     "mentions": 1
   },
   "Nature Biomedical Engineering": {
@@ -4665,8 +4672,8 @@
     "mention_count": 1
   },
   "OpenRouter": {
-    "count": 5,
-    "last_seen": "2026-11-23",
+    "count": 6,
+    "last_seen": "2026-12-09",
     "description": "Model gateway that off-boarded three inference providers and pulled 125 endpoints from ZDR eligibility"
   },
   "OpenSRE": {
@@ -5192,13 +5199,14 @@
     "mentions": 1
   },
   "Reflection AI": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-10-05",
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-09"
     ],
-    "last_seen": "2026-11-28",
-    "mention_count": 2,
+    "last_seen": "2026-12-09",
+    "mention_count": 3,
     "mentions": 2,
     "count": 2
   },
@@ -7894,9 +7902,9 @@
     "last_seen": "2026-11-18"
   },
   "GPT-6.2 Astra": {
-    "count": 2,
+    "count": 3,
     "description": "announced Nov 17, claimed +5.2 on Agents' Last Exam at under a third of prior cost, +5.5 vs Claude Fable 5.2 at 5% cost",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-09"
   },
   "GPT-6.2 Sol": {
     "count": 2,
@@ -9262,5 +9270,143 @@
     "count": 1,
     "description": "Seen in 2026-12-08 digest",
     "last_seen": "2026-12-08"
+  },
+  "2026-12-09": [
+    "Microsoft",
+    "Brad Smith",
+    "NVIDIA",
+    "Jensen Huang",
+    "SEC",
+    "PwC",
+    "OpenRouter",
+    "Reflection AI",
+    "Beam 2",
+    "Ceres",
+    "Maverick Silicon",
+    "Micron Technology",
+    "Sequoia",
+    "Harvard Medical School",
+    "Marinka Zitnik",
+    "Nature",
+    "BitterSecurity",
+    "CISA",
+    "DeepSeek V4 Pro",
+    "Kimi K3.1 Pro",
+    "GPT-6.2 Astra",
+    "AMD",
+    "SK hynix",
+    "AI Safety Can't Wait"
+  ],
+  "Brad Smith": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "SEC": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "PwC": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Beam 2": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Ceres": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Maverick Silicon": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Micron Technology": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Sequoia": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Harvard Medical School": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "Marinka Zitnik": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "BitterSecurity": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "DeepSeek V4 Pro": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "SK hynix": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "AI Safety Can't Wait": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-09"
+    ],
+    "last_seen": "2026-12-09",
+    "description": "Tracked entity appearing in the 2026-12-09 digest."
   }
 }

@@ -1,7 +1,129 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T07:30:00Z",
+  "generated_at": "2026-12-09T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "title": "AI Daily Digest - 2026-12-09",
+      "summary": {
+        "en": "Microsoft, itself a frontier developer, asked Congress for the legal authority to halt dangerous model releases. NVIDIA disclosed material weaknesses at the top of its control environment and faced a December 9 deadline to file its delayed 10-Q. OpenRouter's annual data showed agents now send 79% of tokens while open-weight models take 78% of volume but a quarter of spend, with blended prices down 84%. Reflection AI finished pretraining Beam 2, an 839B-parameter MoE it says is 2.03x more compute-efficient than its predecessor, and Ceres raised $65M to compute inference in light.",
+        "zh": "微软自己作为前沿开发者，反向请求国会立法授予政府叫停危险模型发布的权限。NVIDIA 披露内部控制在高层基调层面存在重大缺陷，被延期的 10-Q 面临 12 月 9 日当日的补交截止。OpenRouter 年度数据显示智能体已占 79% 的 token，开源权重模型占 78% 的用量却只占约四分之一支出，混合单价下降 84%。Reflection AI 完成 Beam 2 预训练，839B 参数 MoE 称算力效率较上一代提升 2.03 倍；Ceres 融资 6500 万美元，用光做推理计算。"
+      },
+      "categories": [
+        "AI Safety",
+        "Industry",
+        "Models",
+        "Infrastructure"
+      ],
+      "tags": [
+        "Microsoft",
+        "Brad Smith",
+        "AI Regulation",
+        "Frontier Models",
+        "US Congress",
+        "Cloud KYC",
+        "NVIDIA",
+        "SEC Filing",
+        "Internal Controls",
+        "Jensen Huang",
+        "Corporate Governance",
+        "Export Controls",
+        "OpenRouter",
+        "AI Agents",
+        "Token Economics",
+        "Open Weights",
+        "Prompt Caching",
+        "Market Data",
+        "Reflection AI",
+        "Beam 2",
+        "MoE",
+        "Pretraining",
+        "Compute Efficiency",
+        "Ceres",
+        "Photonic Computing",
+        "AI Inference",
+        "Analog Compute",
+        "Energy Efficiency",
+        "Series A"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-09.md",
+        "zh": "./content/daily_zh/2026-12-09.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Microsoft Asks Congress for Authority to Halt Dangerous Model Releases",
+          "summary": "On December 8, Microsoft vice chair and president Brad Smith published a blog post and a white paper titled AI Safety Can't Wait, and convened leaders in Washington, D.C., asking Congress to pass comprehensive bipartisan AI safety legislation in the...",
+          "category": "AI Safety",
+          "tags": [
+            "Microsoft",
+            "Brad Smith",
+            "AI Regulation",
+            "Frontier Models",
+            "US Congress",
+            "Cloud KYC"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "NVIDIA Discloses Material Weaknesses and Runs Out the Clock on Its 10-Q",
+          "summary": "In a Form 12b-25 notice filed December 4, 2026, NVIDIA told the SEC it could not file its quarterly report for the quarter ended October 25 on time, and disclosed material weaknesses in internal control over financial reporting. The notice says...",
+          "category": "Industry",
+          "tags": [
+            "NVIDIA",
+            "SEC Filing",
+            "Internal Controls",
+            "Jensen Huang",
+            "Corporate Governance",
+            "Export Controls"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "OpenRouter's State of AI 2026: Agents Are 79% of Tokens, Open Weights 78%, Price Down 84%",
+          "summary": "OpenRouter published its State of AI 2026 report on December 8, covering 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. Weekly volume grew from 5.4 trillion tokens in the first week of December 2025 to 250...",
+          "category": "Industry",
+          "tags": [
+            "OpenRouter",
+            "AI Agents",
+            "Token Economics",
+            "Open Weights",
+            "Prompt Caching",
+            "Market Data"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Reflection AI Finishes Beam 2 Pretraining at 839B Parameters and 2.03x Compute Efficiency",
+          "summary": "Reflection AI published Pretraining Beam 2 on December 7, reporting completion of pretraining for a sparse mixture-of-experts base model with 839 billion total and 39 billion active parameters, trained on 30.7 trillion tokens at 32K context on an...",
+          "category": "Models",
+          "tags": [
+            "Reflection AI",
+            "Beam 2",
+            "MoE",
+            "Pretraining",
+            "Compute Efficiency",
+            "Open Weights"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Ceres Leaves Stealth with $65M to Do Inference in Light",
+          "summary": "Ceres exited stealth on December 8 with a 65 million dollar Series A led by Maverick Silicon, with Sequoia, Micron Technology and J&M Copper Beech also participating. The company built a 256x256 photonic matrix processor that it describes as the...",
+          "category": "Infrastructure",
+          "tags": [
+            "Ceres",
+            "Photonic Computing",
+            "AI Inference",
+            "Analog Compute",
+            "Energy Efficiency",
+            "Series A"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "AI Daily Digest - 2026-12-08",

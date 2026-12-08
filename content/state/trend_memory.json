@@ -3452,5 +3452,54 @@
     "last_updated": "2026-12-08",
     "status": "emerging",
     "strength": "strong"
+  },
+  "governance_gate_requested_by_vendor": {
+    "description": "Dec 8: Microsoft, itself now training frontier-scale models (MAI-Base-2), asked Congress for explicit statutory authority for government to halt or delay release of a model deemed too dangerous, plus pre-release government evaluation and cloud-customer identity checks. The vendor-asks-for-gating position, previously held by safety advocates outside the labs, is now being advanced by a frontier developer that would be subject to it.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "critical"
+  },
+  "control_failure_at_top_of_ai_supply_chain": {
+    "description": "Dec 4: NVIDIA filed a late 10-Q notice disclosing material weaknesses in financial-reporting controls at the level of tone at the top and unreported senior-management relationships, withdrew reliance on its own ICFR conclusion and the related PwC opinion, and folded a review of controlled-product shipments in Taiwan and a post-congressional-hearing disclosure review into the same filing. Governance and export compliance have become entangled at the most important AI bellwether.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "critical"
+  },
+  "agent_token_dominance": {
+    "description": "OpenRouter's State of AI 2026: agentic API keys reached 79% of tokens and 54% of spend in November on only 21% of requests, up from 19% of tokens a year earlier, with the agent-human token gap at 8.3x and the first crossover on Feb 6. The unit of AI consumption is now the agent loop rather than the human prompt.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "cache_hit_rate_as_primary_cost_lever": {
+    "description": "With agentic requests averaging 86,200 tokens over 112 turns and rereading their own context, cached input reads rose from 55% to 91% and blended price per paid token fell 84% to $0.14/M without proportional list-price cuts. An uncached input token costs ~8x a cached one and output ~28x, so cache-aware routing rather than posted pricing is the dominant cost variable.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "recipe_over_scale_in_pretraining": {
+    "description": "Reflection AI's Beam 2: 839B/39B MoE on 30.7T tokens claims 2.03x compute-efficiency over Beam, with the gain attributed to architectural and optimisation choices (four norm-pinned residual streams, MuonH, exact quantile balancing, GLAD-MTP) rather than parameter count, alongside a published call for an independent cross-lab perplexity standard.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "strong"
+  },
+  "photonic_inference_compute_bets": {
+    "description": "Ceres raised a $65M Series A with Sequoia and Micron for a 256x256 photonic matrix processor performing multiply-and-accumulates in the analog optical domain, claiming up to 100x energy efficiency, with a live LLM demo targeted for March 2027 and volume production in late 2028. A second supply curve is being funded ahead of an inference-bound decade.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "medium"
+  },
+  "deployment_monitoring_as_first_class_artifact": {
+    "description": "Harvard Medical School's MedLog, published in Nature, is a reusable protocol that logs every interaction of a medical AI tool in live care settings so real-world safety can be assessed after deployment, directly attacking the gap between pre-release benchmarks and post-release behaviour.",
+    "first_seen": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "status": "emerging",
+    "strength": "strong"
   }
 }
