@@ -412,9 +412,9 @@
     "strength": "emerging"
   },
   "ai_frontier_model_price_war": {
-    "description": "Gemini 4 Neon shifts the fight from per-token rates to cost per completed task, explicitly claiming 32 percent lower cost than Carbon at default high thinking while undercutting the flagship tiers by 25 percent once promotional pricing ends.",
+    "description": "Gemini 4 Neon shifts the fight from per-token rates to cost per completed task, explicitly claiming 32 percent lower cost than Carbon at default high thinking while undercutting the flagship tiers by 25 percent once promotional pricing ends. Meta's Muse Ember 1.1 (8 December) cut list prices 30% to $0.07/$0.35 per million and removed the 200K-token surcharge entirely, moving the small-model tier from discounting toward a flat rate at any context length.",
     "first_seen": "2026-10-20",
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-12-10",
     "status": "critical",
     "strength": "critical"
   },
@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report. Schiff's MONITOR Act adds a licensing layer to the embedded-evaluator model, putting assignment of monitors in Commerce's hands rather than the labs'.",
+    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report. Schiff's MONITOR Act adds a licensing layer to the embedded-evaluator model, putting assignment of monitors in Commerce's hands rather than the labs'. The UK opened a consultation (CP 1706, 8 December) to bolt a dedicated AI chatbot category onto the Online Safety Act using the Crime and Policing Act 2026 power, handing Ofcom its full enforcement toolkit without new primary legislation.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-10",
     "status": "critical",
     "strength": "critical"
   },
@@ -2057,7 +2057,7 @@
   },
   "verification_capacity_as_bottleneck": {
     "description": "Verification, not generation, keeps setting the ceiling: closed-loop agents cannot explore, consumer retention is thin, and the cryptography findings cannot be externally checked because methods remain restricted.",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-10",
     "strength": "high",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3500,6 +3500,41 @@
     "first_seen": "2026-12-09",
     "last_updated": "2026-12-09",
     "status": "emerging",
+    "strength": "strong"
+  },
+  "capacity_booked_versus_equity_priced": {
+    "description": "Booked AI capacity and equity pricing are diverging: Broadcom reported Q4 AI semiconductor revenue of $22.3B (+245% YoY) and guided the January quarter to $26.0B on a $58B FY2026 AI base, while its shares sat about 35% below the June record with options pricing a 9% post-earnings move, the largest implied move since 2015. Contracted future compute is being valued as a liability rather than an asset even as shipments accelerate.",
+    "first_seen": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "agent_layer_as_distribution_surface": {
+    "description": "The first-party agent is becoming a distribution and control surface rather than a thin front end over one vendor's model: Google's Gemini agent began a phased global rollout on 9 December with Anthropic's Claude Opus 5.5 and Sonnet 5.5 selectable inside Google Cloud from day one and OpenAI models entering preview the following week, all under one security perimeter with 200+ models reachable through Model Garden, and the stated billing unit is cost per completed outcome rather than price per token.",
+    "first_seen": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "long_context_tax_abolished": {
+    "description": "The long-context premium is being removed rather than reduced: Muse Ember 1.1 charges one rate at any prompt length where 1.0 charged $0.30 input and $1.50 output per million above 200K tokens, and halves cached reads to $0.002 per million, so Meta says per-token cost at 256K context now matches 1.0 at 48K. For agents that resend large contexts hundreds of times per session, history stops being a metered resource and the execution-layer price floor drops again.",
+    "first_seen": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "capability_gating_without_legislation": {
+    "description": "A frontier lab wrote a capability-based prohibition into public policy for the first time: Anthropic's usage policy, effective 8 December, bars developing new or improved attacks on widely used cryptography or solving the underlying mathematics, enforced through live safeguards on three models while implementation and published research stay allowed. Enforcement arrived without statute, the boundary is mathematical rather than content-based, and the stated under-0.006% session impact is an aggregate that says little about teams working near number theory.",
+    "first_seen": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "state_verification_over_preservation": {
+    "description": "Long-horizon agents hold state without checking it: across four frontier models and four harnesses in a controlled Vendor Onboarding testbed, one model misses required actions as context grows while others act on wrong values from records and programs they wrote themselves; compaction fixes the first pattern but not the second, and agents keep following their own records even after those records are silently edited. The implication is that harnesses should verify held state against its source rather than only preserve it.",
+    "first_seen": "2026-12-10",
+    "last_updated": "2026-12-10",
+    "status": "strong",
     "strength": "strong"
   }
 }

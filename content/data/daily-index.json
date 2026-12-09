@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T07:20:00Z",
+  "generated_at": "2026-12-10T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-10",
+      "title": "AI Daily Digest - 2026-12-10",
+      "summary": {
+        "en": "Broadcom's Q4 AI semiconductor revenue reached $22.3 billion, up 245% year over year, and it guided Q1 fiscal 2027 to $26.0 billion even as its stock sits about 35% below its June record. Google began a phased global rollout of the Gemini agent with Anthropic's Claude Opus 5.5 and Sonnet 5.5 available inside it today and OpenAI models in preview next week. Meta shipped Muse Ember 1.1 with a 30% price cut and, more consequentially, no long-context surcharge. Anthropic barred Claude from developing new attacks on widely used cryptography, and the UK published a consultation to bring unregulated AI chatbots inside the Online Safety Act.",
+        "zh": "Broadcom 第四财季 AI 半导体收入 223 亿美元、同比增长 245%，并指引 2027 财年第一季 260 亿美元，而股价仍比 6 月高点低约 35%。Google 启动 Gemini agent 的分阶段全球铺开，Anthropic 的 Claude Opus 5.5 与 Sonnet 5.5 当日即可在其内部调用，OpenAI 模型下周进入预览。Meta 发布 Muse Ember 1.1，价格降 30%，更关键的是取消了长上下文加价。Anthropic 修订使用政策，禁止用 Claude 研发针对广泛使用密码学的新攻击；英国发布咨询文件，把此前不受监管的 AI 聊天机器人纳入《在线安全法》。"
+      },
+      "categories": [
+        "Infrastructure",
+        "Agents",
+        "Models",
+        "AI Safety"
+      ],
+      "tags": [
+        "Broadcom",
+        "Custom XPU",
+        "AI Semiconductors",
+        "Earnings",
+        "Hock Tan",
+        "AI Capex",
+        "Google Cloud",
+        "Gemini Agent",
+        "Enterprise Agents",
+        "Multi-Model",
+        "Anthropic",
+        "Claude Opus 5.5",
+        "OpenAI",
+        "Agent Runtime",
+        "Meta",
+        "Muse Ember 1.1",
+        "Subagent",
+        "Token Pricing",
+        "Long Context",
+        "Prompt Caching",
+        "Cryptography",
+        "Usage Policy",
+        "Capability Gating",
+        "UK",
+        "Online Safety Act",
+        "Ofcom",
+        "AI Chatbots",
+        "Regulation"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-10.md",
+        "zh": "./content/daily_zh/2026-12-10.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Broadcom Posts $22.3B of AI Semiconductor Revenue and Guides Q1 to $26B",
+          "summary": "AI semiconductor revenue rose 245% year over year and the Q1 fiscal 2027 guide of $26B cleared expectations, while the shares sit 35% below their June record.",
+          "category": "Infrastructure",
+          "tags": [
+            "Broadcom",
+            "Custom XPU",
+            "AI Semiconductors",
+            "Earnings",
+            "Hock Tan",
+            "AI Capex"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Google Starts Global Rollout of the Gemini Agent, With Claude Inside and OpenAI Next",
+          "summary": "A first-party enterprise agent now executes Anthropic's Claude inside Google Cloud, with OpenAI models in preview next week, all under one security perimeter.",
+          "category": "Agents",
+          "tags": [
+            "Google Cloud",
+            "Gemini Agent",
+            "Enterprise Agents",
+            "Multi-Model",
+            "Anthropic",
+            "Claude Opus 5.5",
+            "OpenAI",
+            "Agent Runtime"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Meta Ships Muse Ember 1.1 and Deletes the Long-Context Surcharge",
+          "summary": "Prices fall 30% and the $0.30/$1.50 premium above 200K tokens is gone, so long agent histories stop being a metered resource.",
+          "category": "Models",
+          "tags": [
+            "Meta",
+            "Muse Ember 1.1",
+            "Subagent",
+            "Token Pricing",
+            "Long Context",
+            "Prompt Caching"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Anthropic Bars Claude From Developing New Attacks on Widely Used Cryptography",
+          "summary": "A usage-policy rule effective December 8 blocks new cryptanalysis work while still allowing implementation, published research and new scheme design.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Cryptography",
+            "Usage Policy",
+            "Capability Gating"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "UK Moves to Put Unregulated AI Chatbots Under the Online Safety Act",
+          "summary": "A consultation proposes a dedicated AI chatbot category under the 2023 Act, handing Ofcom its full investigatory and enforcement powers.",
+          "category": "AI Safety",
+          "tags": [
+            "UK",
+            "Online Safety Act",
+            "Ofcom",
+            "AI Chatbots",
+            "Regulation"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "title": "AI Daily Digest - 2026-12-09",

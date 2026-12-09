@@ -531,7 +531,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 17,
+    "appearances": 18,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -549,14 +549,15 @@
       "2026-10-28",
       "2026-11-10",
       "2026-11-19",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "mention_count": 32,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 11
+    "count": 12
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -935,17 +936,18 @@
     "mentions": 1
   },
   "Broadcom": {
-    "appearances": 6,
-    "count": 7,
+    "appearances": 7,
+    "count": 8,
     "dates": [
       "2026-09-22",
       "2026-10-02",
       "2026-10-03",
       "2026-10-07",
       "2026-10-27",
-      "2026-10-28"
+      "2026-10-28",
+      "2026-12-10"
     ],
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-10",
     "mention_count": 4,
     "mentions": 2,
     "description": "co-designs Google TPUs and OpenAI Jalapeno accelerator"
@@ -1265,14 +1267,15 @@
     "last_seen": "2026-08-19"
   },
   "Claude Opus 5.5": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-09-22",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
     "mention_count": 2,
-    "count": 3
+    "count": 4
   },
   "Claude Science": {
     "dates": [
@@ -1306,15 +1309,16 @@
     "last_seen": "2026-07-31"
   },
   "Cloudflare": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
       "2026-09-19",
-      "2026-10-03"
+      "2026-10-03",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-10",
     "mention_count": 1,
     "mentions": 1,
-    "count": 2
+    "count": 3
   },
   "Cloudflare Kitesurf": {
     "count": 1,
@@ -2523,14 +2527,15 @@
     "note": "Added TPU 8tx with hardware-enforced confidential computing and dual-chip TPU 8i Max"
   },
   "Google Cloud": {
-    "appearances": 5,
-    "count": 2,
+    "appearances": 6,
+    "count": 3,
     "dates": [
       "2026-10-07",
       "2026-10-09",
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-10"
     ],
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-10",
     "mention_count": 5,
     "mentions": 4
   },
@@ -3696,7 +3701,7 @@
     "mentions": 1
   },
   "Meta": {
-    "appearances": 10,
+    "appearances": 11,
     "dates": [
       "2026-09-19",
       "2026-09-21",
@@ -3707,13 +3712,14 @@
       "2026-10-06",
       "2026-10-09",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "mention_count": 14,
     "mentions": 12,
     "description": "raising up to $97.5B; deploying Vera Rubin, Vera CPU, Spectrum-X and BlueField-4",
-    "count": 4,
+    "count": 5,
     "note": "Released Muse Ember, its lightest model, at $0.10 per million input tokens"
   },
   "Meta (Cloud)": {
@@ -3865,14 +3871,15 @@
     "mentions": 1
   },
   "MiniMax": {
-    "appearances": 3,
-    "count": 2,
+    "appearances": 4,
+    "count": 3,
     "dates": [
       "2026-09-28",
       "2026-10-10",
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-10",
     "mention_count": 4,
     "mentions": 4
   },
@@ -4103,14 +4110,15 @@
     "last_seen": "2026-07-20"
   },
   "NIST": {
-    "appearances": 4,
-    "count": 3,
+    "appearances": 5,
+    "count": 4,
     "dates": [
       "2026-09-29",
       "2026-10-18",
-      "2026-10-21"
+      "2026-10-21",
+      "2026-12-10"
     ],
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-10",
     "mention_count": 4,
     "mentions": 1,
     "note": "ECDSA curve seeds for P-192 through P-521 traced to lrand48 output seeded with Unix timestamps"
@@ -4578,7 +4586,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 15,
+    "appearances": 16,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4594,12 +4602,13 @@
       "2026-10-23",
       "2026-10-24",
       "2026-10-25",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10"
     ],
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "mention_count": 31,
     "mentions": 30,
-    "count": 11,
+    "count": 12,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -4709,15 +4718,16 @@
     "last_seen": "2026-07-31"
   },
   "Oracle": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-02"
+      "2026-10-02",
+      "2026-12-10"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-10",
     "mention_count": 1,
     "mentions": 1,
-    "count": 3
+    "count": 4
   },
   "Oracle Stargate": {
     "count": 1,
@@ -6623,14 +6633,15 @@
     "type": "project"
   },
   "arXiv": {
-    "appearances": 4,
-    "count": 2,
+    "appearances": 5,
+    "count": 3,
     "dates": [
       "2026-09-20",
       "2026-10-10",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-10"
     ],
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-10",
     "mention_count": 4,
     "mentions": 2,
     "note": "Preprint server; hosted the formally verified quantum program paper and the AlphaProof-style follow-ups"
@@ -9408,5 +9419,50 @@
     ],
     "last_seen": "2026-12-09",
     "description": "Tracked entity appearing in the 2026-12-09 digest."
+  },
+  "2026-12-10": [
+    "Broadcom",
+    "Hock Tan",
+    "Google Cloud",
+    "Thomas Kurian",
+    "Gemini Agent",
+    "Anthropic",
+    "Claude Opus 5.5",
+    "Claude Sonnet 5.5",
+    "OpenAI",
+    "Gemini 4 Neon",
+    "Model Garden",
+    "Meta",
+    "Muse Ember 1.1",
+    "Muse Wonder",
+    "NIST",
+    "NSA",
+    "Cloudflare",
+    "Ofcom",
+    "DSIT",
+    "Ian Murray",
+    "Online Safety Act",
+    "Crime and Policing Act 2026",
+    "Internet Watch Foundation",
+    "Grok",
+    "arXiv",
+    "MiniMax",
+    "MFlashKV",
+    "NVMe",
+    "DOCA GPUNetIO",
+    "Ascend 950",
+    "Open Router",
+    "Vercel",
+    "Box",
+    "Oracle"
+  ],
+  "Ofcom": {
+    "count": 1,
+    "description": "",
+    "last_seen": "2026-12-10",
+    "dates": [
+      "2026-12-10"
+    ],
+    "appearances": 1
   }
 }

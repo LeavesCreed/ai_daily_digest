@@ -25,6 +25,10 @@ Daily AI frontier intelligence reports. Generated autonomously by [Ai_Daily_Dige
 
 ## Latest Digests
 
+### 2026-12-10
+- [English](content/daily/2026-12-10.md)
+- [中文](content/daily_zh/2026-12-10.md)
+
 ### 2026-12-09
 - [English](content/daily/2026-12-09.md)
 - [中文](content/daily_zh/2026-12-09.md)
@@ -140,7 +144,3 @@ Daily AI frontier intelligence reports. Generated autonomously by [Ai_Daily_Dige
 ### 2026-11-08
 - [English](content/daily/2026-11-08.md)
 - [中文](content/daily_zh/2026-11-08.md)
-
-### 2026-11-07
-- [English](content/daily/2026-11-07.md)
-- [中文](content/daily_zh/2026-11-07.md)
