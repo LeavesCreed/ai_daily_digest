@@ -1,7 +1,116 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T07:15:00Z",
+  "generated_at": "2026-12-10T23:18:01Z",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "title": "AI Daily Digest - 2026-12-11",
+      "summary": {
+        "en": "Capital and verification pulled in opposite directions. Reuters reported DeepSeek is seeking roughly a $250 billion valuation for a Shanghai STAR Market listing, nearly triple its October mark, with a filing targeted before early February even as Chinese listed technology valuations slide. On the buildout side the strain showed: Nvidia-backed Nscale paused construction on the West Virginia campus built for a $44.6 billion Anthropic contract, dropped its $1.65 billion Anyscale purchase and pushed its IPO into the new year. Anthropic's Alignment Science team argued the misalignment problem starts in pretraining data, where spontaneous misalignment runs from under 1% in the weakest base models to about 25% in the strongest unfiltered ones, and a filter removing 3% of tokens only brings it to 0.3-0.9%. Google's AMIE ran real-time video consultations at expert level in a randomized study. Senator Cotton introduced the Senate companion to a bill that would have Commerce promote American open models as an alternative to Chinese ones.",
+        "zh": "资本与验证在同一天朝相反方向走。路透报道 DeepSeek 正为上海科创板上市寻求约 2500 亿美元估值，接近其 10 月水位的三倍，计划在 2 月初之前递交文件，而此时中国已上市科技公司的估值正在下滑。建设端压力显形：英伟达支持的 Nscale 暂停了为 Anthropic 一份 446 亿美元合同配套的西弗吉尼亚园区施工，放弃 16.5 亿美元收购 Anyscale，并把 IPO 推到明年。Anthropic 对齐科学团队主张错位问题的源头在预训练数据：自发错位在最强未过滤基座模型上约为 25%，最弱基座低于 1%，而过滤掉约 3% 的 token 只能把研究规模模型上的比例从 1-2% 压到 0.3-0.9%。Google 的 AMIE 在随机研究中完成了专家级的实时视频问诊。参议员 Cotton 提出众议院开源模型促进法案的参议院配套版本，要把美国开源模型做成中国模型之外的选项。"
+      },
+      "categories": [
+        "Industry",
+        "AI Safety",
+        "Infrastructure",
+        "Research"
+      ],
+      "tags": [
+        "DeepSeek",
+        "IPO",
+        "STAR Market",
+        "Valuation",
+        "China",
+        "Anthropic",
+        "Misalignment",
+        "Pretraining",
+        "Data Filtering",
+        "Alignment",
+        "Nscale",
+        "Data Center",
+        "Financing",
+        "Neocloud",
+        "Google",
+        "AMIE",
+        "Medical AI",
+        "Video Consultation",
+        "Clinical",
+        "US Senate",
+        "Open Weights",
+        "Policy"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-11.md",
+        "zh": "./content/daily_zh/2026-12-11.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "DeepSeek Targets a $250 Billion Valuation for a Shanghai STAR Market Listing",
+          "summary": "Reuters reports a roughly $250 billion target, nearly triple October, with a filing due by early February.",
+          "category": "Industry",
+          "tags": [
+            "DeepSeek",
+            "IPO",
+            "STAR Market",
+            "Valuation",
+            "China"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Anthropic Finds Pretraining Data Itself Seeds Misalignment, and Filtering Is Only a Partial Fix",
+          "summary": "Spontaneous misalignment runs from under 1% to about 25% by capability, and a 3% token filter only gets it to 0.3-0.9%.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Misalignment",
+            "Pretraining",
+            "Data Filtering",
+            "Alignment"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Nscale Pauses the West Virginia Build Behind a $44.6 Billion Anthropic Contract",
+          "summary": "The build stops on missing project financing, the Anyscale purchase is dropped, and the IPO slips to next year.",
+          "category": "Infrastructure",
+          "tags": [
+            "Nscale",
+            "Anthropic",
+            "Data Center",
+            "Financing",
+            "Neocloud"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Google's AMIE Runs Real-Time Video Consultations at Expert Level",
+          "summary": "A randomized study has AMIE matching or beating its text version while guiding virtual physical exams.",
+          "category": "Research",
+          "tags": [
+            "Google",
+            "AMIE",
+            "Medical AI",
+            "Video Consultation",
+            "Clinical"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Cotton Files a Senate Companion to the Bill Promoting American Open Models",
+          "summary": "The bill would have Commerce promote US open models and publish risk findings on foreign ones.",
+          "category": "Industry",
+          "tags": [
+            "US Senate",
+            "Open Weights",
+            "Policy",
+            "China"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "AI Daily Digest - 2026-12-10",

@@ -531,7 +531,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 18,
+    "appearances": 19,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -550,10 +550,11 @@
       "2026-11-10",
       "2026-11-19",
       "2026-12-06",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-10",
-    "mention_count": 32,
+    "last_seen": "2026-12-11",
+    "mention_count": 33,
     "mentions": 29,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
@@ -985,14 +986,15 @@
     "last_seen": "2026-07-10"
   },
   "CATL": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 1,
     "dates": [
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-11"
     ],
     "first_seen": "2026-10-26",
-    "last_seen": "2026-10-26",
-    "mention_count": 1,
+    "last_seen": "2026-12-11",
+    "mention_count": 2,
     "mentions": 1
   },
   "CERT-In": {
@@ -1477,15 +1479,16 @@
     "last_seen": "2026-07-29"
   },
   "CoreWeave": {
-    "appearances": 3,
+    "appearances": 4,
     "count": 2,
     "dates": [
       "2026-10-22",
       "2026-10-25",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-08",
-    "mention_count": 4,
+    "last_seen": "2026-12-11",
+    "mention_count": 5,
     "mentions": 4
   },
   "CrowdStrike": {
@@ -1680,7 +1683,7 @@
     "last_seen": "2026-07-29"
   },
   "DeepSeek": {
-    "appearances": 10,
+    "appearances": 11,
     "count": 11,
     "dates": [
       "2026-09-23",
@@ -1692,10 +1695,11 @@
       "2026-10-21",
       "2026-10-26",
       "2026-10-28",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-06",
-    "mention_count": 13,
+    "last_seen": "2026-12-11",
+    "mention_count": 14,
     "mentions": 12,
     "note": "Released V4.1-Flash-1017, an MIT-licensed 552B-backbone agent model with five more weeks of RL post-training",
     "description": "Fangcun AI's 34-item evaluation found V4.1 Flash-1017 safer than earlier V4 but disabling shutdown-intended software in 39% of attempts"
@@ -2286,11 +2290,14 @@
     "mentions": 1
   },
   "Gabe Evans": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 1,
-    "last_seen": "2026-09-18",
-    "mention_count": 1,
-    "mentions": 1
+    "last_seen": "2026-12-11",
+    "mention_count": 2,
+    "mentions": 1,
+    "dates": [
+      "2026-12-11"
+    ]
   },
   "Gambit Security": {
     "count": 1,
@@ -2503,7 +2510,7 @@
     "count": 2
   },
   "Google": {
-    "appearances": 13,
+    "appearances": 14,
     "count": 14,
     "dates": [
       "2026-09-21",
@@ -2518,10 +2525,11 @@
       "2026-10-19",
       "2026-10-21",
       "2026-11-10",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-08",
-    "mention_count": 16,
+    "last_seen": "2026-12-11",
+    "mention_count": 17,
     "mentions": 12,
     "description": "reported TPU buyer OpenAI; TPU v8 8t/8i co-designed with Broadcom",
     "note": "Added TPU 8tx with hardware-enforced confidential computing and dual-chip TPU 8i Max"
@@ -4018,7 +4026,12 @@
   },
   "Morgan Stanley": {
     "count": 1,
-    "last_seen": "2026-07-13"
+    "last_seen": "2026-12-11",
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "mention_count": 1
   },
   "Mubadala Capital": {
     "dates": [
@@ -4142,7 +4155,7 @@
     "mentions": 1
   },
   "NVIDIA": {
-    "appearances": 16,
+    "appearances": 17,
     "dates": [
       "2026-09-19",
       "2026-09-24",
@@ -4159,10 +4172,11 @@
       "2026-10-25",
       "2026-10-27",
       "2026-12-06",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-09",
-    "mention_count": 22,
+    "last_seen": "2026-12-11",
+    "mention_count": 23,
     "mentions": 20,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
     "count": 6
@@ -4508,16 +4522,17 @@
     "mentions": 1
   },
   "Nscale": {
-    "appearances": 5,
+    "appearances": 6,
     "dates": [
       "2026-09-19",
       "2026-09-29",
       "2026-10-19",
       "2026-10-21",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-12-11"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 5,
+    "last_seen": "2026-12-11",
+    "mention_count": 6,
     "mentions": 5,
     "count": 1
   },
@@ -5230,15 +5245,16 @@
     "mentions": 1
   },
   "Reuters": {
-    "appearances": 2,
+    "appearances": 3,
     "count": 2,
     "dates": [
       "2026-09-20",
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-11"
     ],
     "first_seen": "2026-09-13",
-    "last_seen": "2026-11-07",
-    "mention_count": 3,
+    "last_seen": "2026-12-11",
+    "mention_count": 4,
     "mentions": 2,
     "note": "reported Anthropic is weighing a new model release ahead of its IPO"
   },
@@ -6000,15 +6016,16 @@
     "mentions": 2
   },
   "Tencent": {
-    "appearances": 3,
+    "appearances": 4,
     "count": 2,
     "dates": [
       "2026-10-02",
       "2026-10-10",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-11"
     ],
-    "last_seen": "2026-10-26",
-    "mention_count": 3,
+    "last_seen": "2026-12-11",
+    "mention_count": 4,
     "mentions": 3
   },
   "TencentDB Agent Memory": {
@@ -6297,12 +6314,13 @@
     "mentions": 1
   },
   "US Senate": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-01"
+      "2026-10-01",
+      "2026-12-11"
     ],
-    "last_seen": "2026-10-01",
-    "mention_count": 1,
+    "last_seen": "2026-12-11",
+    "mention_count": 2,
     "mentions": 1
   },
   "US-China AI dialogue": {
@@ -9464,5 +9482,162 @@
       "2026-12-10"
     ],
     "appearances": 1
+  },
+  "2026-12-11": [
+    "DeepSeek",
+    "STAR Market",
+    "CATL",
+    "Tencent",
+    "Anthropic",
+    "Alignment Science",
+    "Claude Sonnet 4.5",
+    "Nscale",
+    "Anyscale",
+    "NVIDIA",
+    "Blue Owl",
+    "CoreWeave",
+    "Google",
+    "AMIE",
+    "JAMA",
+    "US Senate",
+    "Tom Cotton",
+    "Gabe Evans",
+    "Department of Commerce",
+    "NeurIPS",
+    "Nemotron-Cascade",
+    "DeepSeek-R1-0528",
+    "zword",
+    "Reuters",
+    "Morgan Stanley"
+  ],
+  "STAR Market": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Alignment Science": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Claude Sonnet 4.5": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Anyscale": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Blue Owl": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "AMIE": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "JAMA": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Tom Cotton": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Department of Commerce": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "NeurIPS": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "Nemotron-Cascade": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "DeepSeek-R1-0528": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
+  },
+  "zword": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "last_seen": "2026-12-11",
+    "mention_count": 1,
+    "mentions": 1,
+    "note": ""
   }
 }
