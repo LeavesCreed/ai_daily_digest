@@ -1,7 +1,123 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T23:18:01Z",
+  "generated_at": "2026-12-12T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "title": "AI Daily Digest - 2026-12-12",
+      "summary": {
+        "en": "Control migrated from promises to custody. California's governor issued an executive order directing agencies to build the machinery for a cap on recursive self-improvement, an emergency shut-off procedure for rogue models and AI-resilient encryption, converting a November expert report into operational capacity ahead of legislation. The Future of Life Institute's Winter 2026 AI Safety Index downgraded all three frontier leaders for the first time, with Anthropic falling from C+ to C and Google DeepMind and OpenAI from C to D+, and Existential Safety at D- for all three. NVIDIA told the House Intelligence Committee it will supply complete systems to cloud providers and retain ownership for their entire useful life, adding inspections, location tracking and end-user licensing. Grafana Labs released an Apache 2.0 observability model and a decision-model family, and Google DeepMind's AlphaFold Kinome mapped 150 million kinase-to-site links across six species.",
+        "zh": "控制权正从承诺转向保管。加州州长签署行政令，要求州机构为递归自我改进上限、失控模型的紧急关停程序、以及能抵御 AI 与量子攻击的加密标准建立执行能力，等于在立法成行之前先把机器造好。未来生命研究所发布 2026 冬季 AI 安全指数，三家前沿实验室首次同时降级，Anthropic 由 C+ 降至 C，Google DeepMind 与 OpenAI 由 C 降至 D+，三家在存在性安全域均只得 D-。英伟达向众议院情报委员会表示，将向云厂商提供完整系统并在整个可用寿命内保留所有权，配套实地检查、位置追踪与最终用户许可。Grafana 发布 Apache 2.0 开源权重的可观测性模型与决策模型系列，Google DeepMind 的 AlphaFold Kinome 为六个物种给出 1.5 亿条激酶-位点关联预测。"
+      },
+      "categories": [
+        "AI Safety",
+        "Infrastructure",
+        "Models",
+        "Research"
+      ],
+      "tags": [
+        "California",
+        "Gavin Newsom",
+        "RSI",
+        "Shutdown Authority",
+        "Encryption",
+        "Future of Life Institute",
+        "Evaluation",
+        "Existential Risk",
+        "Anthropic",
+        "OpenAI",
+        "Google DeepMind",
+        "SpaceXSI",
+        "NVIDIA",
+        "Jensen Huang",
+        "Export Controls",
+        "Fleet Intelligence",
+        "Data Center",
+        "Grafana Labs",
+        "Open Weights",
+        "Observability",
+        "Decision Models",
+        "AlphaFold",
+        "Kinase",
+        "Biology",
+        "EMBL-EBI",
+        "Apache 2.0"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-12.md",
+        "zh": "./content/daily_zh/2026-12-12.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "California Orders Agencies to Build RSI Caps, Shutdown Authority and AI-Resilient Encryption",
+          "summary": "Governor Gavin Newsom issued a new executive order on December 11 directing state agencies to prepare the capacity to implement the sweeping recommendations from his September executive order and the November expert report that followed it. The order sets five tasks. Agencies must prioritize technical assistance for rapid implementation of new laws, survey academic research and consult outside experts, and identify roadblocks. They must define the metrics AI developers should disclose to the state about recursive self-improvement (RSI). They must establish guidelines for strong risk-containment protocols, including an emergency shut-off procedure for rogue AI. Through the California Cybersecurity Integration Center they must retrofit state systems and retire outdated encryption in favor of methods robust to AI- and quantum-enabled attack. And they must update hiring classifications and pay scales to build in-house expertise for assessing AI risk. Newsom framed the order as preparing for legislation still in progress rather than substituting for it.",
+          "category": "AI Safety",
+          "tags": [
+            "California",
+            "Gavin Newsom",
+            "RSI",
+            "Shutdown Authority",
+            "Encryption"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "FLI Winter 2026 Safety Index Downgrades All Three Frontier Leaders",
+          "summary": "The Future of Life Institute published the Winter 2026 edition of its AI Safety Index on December 11, scoring eleven companies on 38 indicators across six domains with an independent panel of seven researchers and governance experts. For the first time all three frontier leaders lost ground: Anthropic fell from C+ to C, and both Google DeepMind and OpenAI fell from C to D+, with OpenAI recording the steepest decline of any company and dropping to third place behind Google DeepMind. Z.ai rose from D- to D and moved into fourth; DeepSeek and Mistral moved from F to D-; SpaceXSI remained the only company with an F overall. In the Existential Safety domain no company scored above a D-, and seven of eleven received an F. The index collected evidence through November 3, 2026.",
+          "category": "AI Safety",
+          "tags": [
+            "Future of Life Institute",
+            "Evaluation",
+            "Existential Risk",
+            "Anthropic",
+            "OpenAI",
+            "Google DeepMind",
+            "SpaceXSI"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "NVIDIA Will Lease Complete Systems and Keep Ownership for Their Whole Life",
+          "summary": "Jensen Huang told the House Permanent Select Committee on Intelligence in a closed-door hearing on December 10 — his third congressional appearance in ten days — that Nvidia will stop simply selling AI chips to equipment makers and instead supply complete, integrated computer systems to cloud providers while retaining ownership of them for their entire useful life. The prepared statement adds a regime of physical inspections and location monitoring through Fleet Intelligence, which already covers more than 100,000 data-centre GPUs and is mandatory for non-US neocloud providers, plus a requirement that cloud providers identify end users and obtain the necessary US export licenses. Huang tied the change directly to the Megaspeed allegations: \"A cloud provider cannot resell systems it does not own.\" He denied providing classified or confidential information to former Megaspeed executive Alice Huang and said he did not believe Nvidia had sold restricted chips to customers it believed were diverting them. Two days earlier the Justice Department had charged another Chinese executive over the same alleged diversion.",
+          "category": "Infrastructure",
+          "tags": [
+            "NVIDIA",
+            "Jensen Huang",
+            "Export Controls",
+            "Fleet Intelligence",
+            "Data Center"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Grafana Ships an Open-Weight Observability Model and a Decision-Model Family",
+          "summary": "Grafana Labs released two specialized models on December 10. Grafana O11y-1 Flash is an open-weight model built for observability work — constructing dashboards, writing queries, investigating incidents — that runs on a team's own infrastructure under Apache 2.0, so telemetry does not have to be sent to a third-party model API. Grafana says that on o11y-bench, its own public benchmark for observability agents, the model answered 52 of 64 tasks correctly in all three attempts (81.3%), against 41 of 64 (64.1%) for the best Qwen3.8-27B entry on the official o11y-bench 1.1 leaderboard. Grafana Gavel-1 is a family of decision models trained to read an agent's conversation and judge whether the agent did what the user asked. Training data was generated and curated using Fireworks' inference platform. Because the benchmark is public and the weights are open, the comparison can be re-run by anyone.",
+          "category": "Models",
+          "tags": [
+            "Grafana Labs",
+            "Open Weights",
+            "Observability",
+            "Decision Models",
+            "Apache 2.0"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "AlphaFold Kinome Predicts 150 Million Kinase-to-Site Links Across Six Species",
+          "summary": "Google DeepMind unveiled AlphaFold Kinome on December 10, a model built on AlphaFold 3 that predicts which kinase enzyme phosphorylates which site on which protein — the \"wiring diagram\" of cellular signalling. With EMBL-EBI it released more than 150 million predictions across six species into the AlphaFold Database, free for non-commercial research. On unseen human sites tested against all 372 active human serine and threonine kinases, which together add more than 90% of the cell's phosphate tags, the true kinase typically ranked in the model's top 12 candidates, against a top 33 for wet-lab peptide screens — roughly a two-thirds shorter shortlist. Each prediction carries a site trust score in five tiers; the top four cover about 80% of catalogued human sites, and in the Very High tier the true kinase has a median rank of 5. Trained only on human and mouse data, the model still placed the true kinase at a median rank of 4 across 109 kinases in fission yeast, which diverged from mammals more than a billion years ago. Researchers in Paul Nurse's lab at the Francis Crick Institute tested predictions in live cells: switching off the cell-division kinase Ark1 caused the model's predicted targets to lose their phosphate tags within minutes. DeepMind's own scientist notes that the responsible kinase is unknown for about 95% of phosphorylation sites.",
+          "category": "Research",
+          "tags": [
+            "AlphaFold",
+            "Kinase",
+            "Biology",
+            "EMBL-EBI",
+            "Google DeepMind"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "AI Daily Digest - 2026-12-11",

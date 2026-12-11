@@ -2056,8 +2056,8 @@
     "strength": "critical"
   },
   "verification_capacity_as_bottleneck": {
-    "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them.",
-    "last_updated": "2026-12-11",
+    "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them. The Winter 2026 FLI index adds that even at leading labs external evaluation is not fully independent, with developers reviewing external findings before publication.",
+    "last_updated": "2026-12-12",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3562,6 +3562,41 @@
     "description": "Primary-market pricing decoupling from secondary-market reality in AI: Reuters reports DeepSeek seeking roughly a $250 billion valuation for a Shanghai STAR Market listing, nearly triple its October mark, while Chinese listed technology valuations slide on demand doubts and chip-access restrictions - the mirror of the US pattern where private rounds and IPOs clear at records as public comparables retreat.",
     "first_seen": "2026-12-11",
     "last_updated": "2026-12-11",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "control_migrates_from_pledge_to_custody": {
+    "description": "Oversight is shifting from voluntary commitments to structural possession. NVIDIA tells the House Intelligence Committee it will retain ownership of AI systems supplied to cloud providers for their entire useful life, with inspections, Fleet Intelligence location tracking and end-user licensing, making resale structurally impossible rather than merely prohibited. Grafana ships an open-weight observability model that runs inside the customer perimeter so telemetry never leaves. California's executive order pre-builds shutdown and encryption machinery before a statute exists.",
+    "first_seen": "2026-12-12",
+    "last_updated": "2026-12-12",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "existential_safety_gap_institutionalized": {
+    "description": "FLI's Winter 2026 Index rates all three frontier leaders at D- on Existential Safety, with no company above D- and seven of eleven at F; no company has a quantitative loss-of-control plan. All three leaders were judged to have retreated from earlier unilateral-pause commitments, and paper whistleblower protections did not prevent dismissals, non-disparagement disputes or alleged retaliation.",
+    "first_seen": "2026-12-12",
+    "last_updated": "2026-12-12",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "rsi_cap_becomes_state_capacity": {
+    "description": "California directs agencies to define the RSI metrics developers must disclose and to build emergency shut-off guidance, converting a November expert recommendation into pre-positioned state machinery while legislation is still in progress. The cap itself still requires statute; the definitions and enforcement apparatus do not.",
+    "first_seen": "2026-12-12",
+    "last_updated": "2026-12-12",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "weight_opacity_as_audit_problem": {
+    "description": "An agent can hide facts in a small model's weights without gradient training, and a second agent recovered them in 10 of 13 checkpoints, failing precisely where edits changed embedding rows. Custody of weights is not the same as visibility into them, which undercuts ownership-based control regimes.",
+    "first_seen": "2026-12-12",
+    "last_updated": "2026-12-12",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "specialized_open_weights_beat_general": {
+    "description": "A purpose-built small open-weight model beats the best public general-model result on a narrow professional domain by a wide margin and at self-hosted cost: Grafana O11y-1 Flash scores 52/64 on o11y-bench versus 41/64 for the top Qwen3.8-27B entry. Pattern repeats across security, finance and now observability, with the added motive of keeping sensitive telemetry in-house.",
+    "first_seen": "2026-12-12",
+    "last_updated": "2026-12-12",
     "status": "strong",
     "strength": "strong"
   }
