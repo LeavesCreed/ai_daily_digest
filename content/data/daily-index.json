@@ -1,7 +1,139 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T07:20:00Z",
+  "generated_at": "2026-12-12T23:17:56Z",
   "entries": [
+    {
+      "date": "2026-12-13",
+      "title": "AI Daily Digest - 2026-12-13",
+      "summary": {
+        "en": "OpenAI shipped GPT-6.3 Astra three weeks after a model it now publicly apologises for, adding native audio and video perception plus a Persistent mode that runs a single task for up to 24 hours; the same day the Wall Street Journal published leaked financials showing the previous model's weak reception cost OpenAI its fourth-quarter targets, with its business product 42% behind plan. Anthropic crossed its own automated-R&D threshold with internal Model 7, reclassifying that risk from low to uncertain and pushing its next frontier pretraining to January 2027. US national-security officials and labs are privately discussing a \"soft nationalization\" of frontier AI, but most non-US-citizen researchers cannot obtain the clearances such a regime would require. Off the chips, Samsung agreed to buy data-center cooling specialist Modexus for $14.5 billion.",
+        "zh": "OpenAI 在为一个刚刚公开致歉的模型收尾三周后发布 GPT-6.3 Astra，补上原生音视频理解，并加入最长 24 小时的持久模式；同一天《华尔街日报》披露的内部财务显示，上一代模型反响不佳让 OpenAI 四季度目标几乎全线落空，商业产品缺口达 42%。Anthropic 以内部 Model 7 越过自身的自动化研发门槛，把该风险从 low 上调为 uncertain，并把下一代前沿预训练推迟到 2027 年 1 月。美国国安官员与实验室正私下讨论前沿 AI 的「软国有化」，但大多数非美籍研究员拿不到这套制度所需的安全许可。在芯片之外，三星同意以 145 亿美元收购数据中心冷却厂商 Modexus。"
+      },
+      "categories": [
+        "Models",
+        "Industry",
+        "AI Safety",
+        "Infrastructure"
+      ],
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Multimodal",
+        "Audio",
+        "Video",
+        "Persistent Mode",
+        "Reasoning",
+        "API Pricing",
+        "Revenue",
+        "Enterprise",
+        "ARR",
+        "IPO",
+        "GPT-6.2 Astra",
+        "Model Launch",
+        "Anthropic",
+        "Model 7",
+        "Responsible Scaling Policy",
+        "Automated R&D",
+        "Misalignment",
+        "Risk Assessment",
+        "Pretraining Delay",
+        "US Government",
+        "National Security",
+        "Security Clearance",
+        "Frontier AI",
+        "Policy",
+        "Export Controls",
+        "Axios",
+        "Samsung",
+        "Modexus",
+        "Data Center Cooling",
+        "HVAC",
+        "Acquisition",
+        "AI Infrastructure"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-13.md",
+        "zh": "./content/daily_zh/2026-12-13.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "OpenAI Ships GPT-6.3 Astra With Native Audio and Video and a 24-Hour Persistent Mode",
+          "summary": "On December 11 OpenAI released GPT-6.3 Astra as its new flagship, roughly three weeks after GPT-6.2 Astra. The model perceives sound directly rather than through transcripts and encodes multiple video frames...",
+          "category": "Models",
+          "tags": [
+            "OpenAI",
+            "GPT-6.3 Astra",
+            "Multimodal",
+            "Audio",
+            "Video",
+            "Persistent Mode",
+            "Reasoning",
+            "API Pricing"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "WSJ: OpenAI Missed Q4 Targets Almost Everywhere as GPT-6.2 Astra Underdelivered",
+          "summary": "The Wall Street Journal reported on December 11 that internal OpenAI figures show the company behind its fourth-quarter revenue targets in nearly every segment through November, including a 42% gap on an internal Q4...",
+          "category": "Industry",
+          "tags": [
+            "OpenAI",
+            "Revenue",
+            "Enterprise",
+            "ARR",
+            "IPO",
+            "GPT-6.2 Astra",
+            "Model Launch"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Anthropic's Internal Model 7 Crosses Its Automated R&D Threshold and Pushes Pretraining to January",
+          "summary": "On December 10 Anthropic published two off-cycle updates to its August 2026 Risk Report covering Model 7, an internal frontier system it does not plan to release. Model 7 is the first model to cross the \"automated...",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Model 7",
+            "Responsible Scaling Policy",
+            "Automated R&D",
+            "Misalignment",
+            "Risk Assessment",
+            "Pretraining Delay"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Washington Discusses a \"Soft Nationalization\" of Frontier AI and Hits a Clearance Wall",
+          "summary": "Axios reported on December 11 that US national-security officials and leading AI companies are privately discussing a modified form of nationalization for frontier AI. The options on the table include classifying...",
+          "category": "AI Safety",
+          "tags": [
+            "US Government",
+            "National Security",
+            "Security Clearance",
+            "Frontier AI",
+            "Policy",
+            "Export Controls",
+            "Axios"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Samsung Pays $14.5 Billion for Data-Center Cooling Specialist Modexus",
+          "summary": "Samsung Electronics signed a definitive agreement on December 8 to acquire Modexus Solutions, the Racine, Wisconsin thermal-management and commercial HVAC company formerly known as Modine Manufacturing, for $267.35...",
+          "category": "Infrastructure",
+          "tags": [
+            "Samsung",
+            "Modexus",
+            "Data Center Cooling",
+            "HVAC",
+            "Acquisition",
+            "AI Infrastructure"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "title": "AI Daily Digest - 2026-12-12",

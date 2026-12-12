@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "California escalates from disclosure to capability control, proposing emergency shutdown authority and an RSI cap while the federal government argues states should not regulate; enforcement now runs through state agencies, verification bodies and pre-IPO disclosure. Japan draft adds provider duties and penalties; UK committee demands unredacted METR report. Schiff's MONITOR Act adds a licensing layer to the embedded-evaluator model, putting assignment of monitors in Commerce's hands rather than the labs'. The UK opened a consultation (CP 1706, 8 December) to bolt a dedicated AI chatbot category onto the Online Safety Act using the Crime and Policing Act 2026 power, handing Ofcom its full enforcement toolkit without new primary legislation.",
+    "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-13",
     "status": "critical",
     "strength": "critical"
   },
@@ -2789,10 +2789,10 @@
     "strength": "strong"
   },
   "per_task_cost_replaces_per_token_price": {
-    "description": "Vendor price competition shifting unit from dollars per million tokens to dollars per finished task: OpenAI framed GPT-6.2 Astra as a 5.2-point gain at under one third of GPT-6 Astra's cost per task, and Microsoft framed MAI Cyber 2 Flash as beating GPT-6 Astra at under 2 percent of cost per task. On agentic workloads harness, reasoning budget and retry policy dominate the bill, so per-token and per-task rankings can invert.",
+    "description": "List price per million tokens increasingly misleads because token compression and reasoning effort dominate real spend. GPT-6.3 Astra holds $8/$40 while beating Claude Fable 5.2 on Terminal-Bench 4.1 at about $4.40 versus $49.98 per task, and cuts hour-long video QA from $5.11 to $0.26 per answer. Buyers now compare dollars per solved task, which is also why a cheaper-per-token model can lose a deal and why OpenAI's flat pricing failed to protect premium revenue.",
     "first_seen": "2026-11-18",
-    "last_updated": "2026-11-18",
-    "status": "medium",
+    "last_updated": "2026-12-13",
+    "status": "strong",
     "strength": "strong"
   },
   "disclosure_count_as_enforcement_hook": {
@@ -3258,9 +3258,9 @@
     "strength": "emerging"
   },
   "harness_minimalism_scales_with_model_strength": {
-    "description": "Freehand shows the bitter lesson reaching the agent shell: a harness restricted to a shell, self-edited memory and a context/cost/time meter beats the first-party harness of Codex, Claude Code and Gemini CLI in all 11 settings, by 5.1 points at 49% lower cost and 17 to 62% faster, while lower-tier models still win under their official harnesses. The implication is that hard-coded prompts, tool suites and compaction thresholds are crutches that turn into cages, so platform value in the harness layer depreciates on the frontier model cadence.",
+    "description": "Agent harness design is converging on minimalism for frontier models and scaffolding for weaker ones: Microsoft's FreeHand (about 200-word prompt, one bash tool, model-managed transcript) reports the top score and lowest cost in all 11 benchmark settings against Codex, Claude Code, Gemini CLI and open harnesses, yet loses by 5.1 to 6.7 points to first-party harnesses on lower-tier models. Harness choice is now a model-strength-dependent decision measured on dollars per solved task, not a fixed best practice.",
     "first_seen": "2026-12-03",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-13",
     "status": "strong",
     "strength": "strong"
   },
@@ -3597,6 +3597,41 @@
     "description": "A purpose-built small open-weight model beats the best public general-model result on a narrow professional domain by a wide margin and at self-hosted cost: Grafana O11y-1 Flash scores 52/64 on o11y-bench versus 41/64 for the top Qwen3.8-27B entry. Pattern repeats across security, finance and now observability, with the added motive of keeping sensitive telemetry in-house.",
     "first_seen": "2026-12-12",
     "last_updated": "2026-12-12",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "capability_gain_without_pricing_power": {
+    "description": "A flagship model ships on schedule with unchanged list pricing and still loses premium demand: after GPT-6.2 Astra, GitHub, Jane Street and OpenRouter spent 95% less on its premium tier within two weeks, roughly half the product's revenue shortfall, and OpenAI finished November ~20% below internal Q4 expectations with ARR near $50B flat for two months. Incremental capability stopped converting into willingness to pay, which shifts competition onto price, distribution and switching cost - exactly where cheap open-weight models and bundled cloud offers sit.",
+    "first_seen": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "self_improvement_alarm_binds_schedule": {
+    "description": "Anthropic moved automated-AI-R&D catastrophic risk from low to uncertain and delayed its next frontier pretraining from November 2026 to at least January 2027 after internal Model 7 crossed the RSP threshold on its own merits. First case where a self-imposed self-improvement alarm changed a schedule rather than a document; the disclosure redacts the most informative evidence and the 14-day pre-research waiting rule did not apply to the model that triggered the review.",
+    "first_seen": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "clearance_gate_as_oversight_bottleneck": {
+    "description": "US oversight of frontier AI is being constrained by who can be cleared rather than by what the rules say: the soft-nationalization discussion (classified research, embedded federal staff, pre-deployment approval, financial backstops) runs into the fact that many senior lab researchers are foreign-born, many from Tsinghua, and most non-citizens cannot obtain standard clearances. Every oversight design that depends on cleared reviewers inherits a staffing bottleneck and gives labs leverage, pushing the likely outcome toward a small cleared cadre rather than a uniform federal gate.",
+    "first_seen": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "cooling_as_first_order_ai_constraint": {
+    "description": "Thermal management is repricing as a first-order AI infrastructure constraint rather than a facilities afterthought: Samsung paid $14.5B in cash for Modexus, a Racine cooling and commercial HVAC maker whose data-center cooling sales grew 95% YoY to $439.7M per quarter, its largest acquisition ever. The 2025 bottleneck was memory; the 2026-2027 bottleneck is heat, power delivery and grid interconnection, and the buyers are now conglomerates acquiring supply chain rather than investors buying compute.",
+    "first_seen": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "persistent_mode_as_work_unit": {
+    "description": "A single API request that runs for up to 24 hours turns the unit of work from a conversation into an overnight autonomous run: GPT-6.3 Astra's Persistent mode lifts difficult open research problems from 67.3% to 78.5% and custom-hardware kernel generation from 60.8% to 76.5% purely by granting time. This changes compute budgeting, makes per-solved-task cost the meaningful price, and forces safety cases to cover unsupervised multi-hour execution rather than single turns.",
+    "first_seen": "2026-12-13",
+    "last_updated": "2026-12-13",
     "status": "strong",
     "strength": "strong"
   }
