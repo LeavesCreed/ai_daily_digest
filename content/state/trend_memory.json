@@ -1258,8 +1258,8 @@
     "strength": "strong"
   },
   "grid_interconnection_as_binding_constraint": {
-    "description": "Power delivery, not accelerator supply, decides when AI capacity exists: the Loughton 50 MW site lost its only anchor tenant after the grid operator pushed connection into the 2030s, extending a pattern that includes behind-the-meter gas, nuclear PPAs and utility-scale deferrals.",
-    "last_updated": "2026-10-19",
+    "description": "Power delivery, not accelerator supply, decides when AI capacity exists: the Loughton 50 MW site lost its only anchor tenant after the grid operator pushed connection into the 2030s, extending a pattern that includes behind-the-meter gas, nuclear PPAs and utility-scale deferrals. ERCOT's Batch Zero audit converted this from a queue problem into an evidentiary one, disqualifying 18 projects totalling 11.2 GW for failing to prove land, equipment, customers or financial security.",
+    "last_updated": "2026-12-14",
     "status": "critical",
     "strength": "critical"
   },
@@ -2866,11 +2866,11 @@
     "strength": "critical"
   },
   "memory_as_contracted_bottleneck": {
-    "description": "HBM is now sold years forward (75% of Micron's 2027 volume committed) while Google moves to buy memory directly for MediaTek-built TPUs, shifting design partners from turnkey suppliers to IP vendors and making memory access, not GPU allocation, the gating item.",
+    "description": "HBM is now sold years forward (75% of Micron's 2027 volume committed) while Google moves to buy memory directly for MediaTek-built TPUs, shifting design partners from turnkey suppliers to IP vendors and making memory access, not GPU allocation, the gating item. On 13 December that allocation story reached consumer prices: US computer and peripheral prices rose a record 10.5% year over year in November.",
     "first_seen": "2026-11-20",
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-12-14",
     "status": "strong",
-    "strength": "strong"
+    "strength": "critical"
   },
   "open_weight_services_absorbed_by_security": {
     "description": "Palo Alto Networks paying $4.5 billion in stock for Applied Compute, a former OpenAI team doing post-training and inference on Qwen, Kimi, GLM and DeepSeek, prices the layer that turns downloadable weights into governed enterprise systems and moves a security vendor into owning inference capacity.",
@@ -3265,9 +3265,9 @@
     "strength": "strong"
   },
   "cryptographic_threat_attributed_to_ai": {
-    "description": "The US government now attributes a live cryptographic threat to AI discovery rather than quantum hardware: the NSA told national security systems to immediately accelerate post-quantum migration, and an ONCD/NSA/CISA joint statement said frontier AI labs disclosed discoveries affecting the security of some cryptography in use, while naming no company, citing no paper and declaring no algorithm broken. Eight companies endorsed accelerated migration and Cloudflare pulled its fully-post-quantum deadline from 2029 to 2027, so a disclosure that regulators call significant but unverifiable has already changed migration schedules.",
+    "description": "The US government now attributes a live cryptographic threat to AI discovery rather than quantum hardware: the NSA told national security systems to immediately accelerate post-quantum migration, and an ONCD/NSA/CISA joint statement said frontier AI labs disclosed discoveries affecting the security of some cryptography in use, while naming no company, citing no paper and declaring no algorithm broken. Eight companies endorsed accelerated migration and Cloudflare pulled its fully-post-quantum deadline from 2029 to 2027, so a disclosure that regulators call significant but unverifiable has already changed migration schedules. NATO's secretary-general has now said publicly that AI could threaten the alliance's encryption sooner than quantum computing, extending the attribution from US agencies to a military alliance.",
     "first_seen": "2026-12-04",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-14",
     "status": "critical",
     "strength": "critical"
   },
@@ -3632,6 +3632,55 @@
     "description": "A single API request that runs for up to 24 hours turns the unit of work from a conversation into an overnight autonomous run: GPT-6.3 Astra's Persistent mode lifts difficult open research problems from 67.3% to 78.5% and custom-hardware kernel generation from 60.8% to 76.5% purely by granting time. This changes compute budgeting, makes per-solved-task cost the meaningful price, and forces safety cases to cover unsupervised multi-hour execution rather than single turns.",
     "first_seen": "2026-12-13",
     "last_updated": "2026-12-13",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "memory_cost_passthrough_to_device_prices": {
+    "description": "The memory squeeze leaves the data center and lands in consumer hardware: US 'computers, peripherals and smart home assistants' prices rose 10.5% year over year in November, the largest annual increase on record for that index line, which the FT attributes to AI data-center purchasing of memory and storage chips. It converts an allocation story into a macro and political variable.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "grid_interconnection_evidence_gate": {
+    "description": "Grid access is now allocated on evidence rather than intent: ERCOT disqualified 18 large-load projects totalling 11,237 MW from Batch Zero for missing site control, equipment orders, binding customer agreements or financial security, while 344 projects holding about 180.1 GW passed. Because disqualification is evidentiary, capacity moves to developers who can produce contracts and deposits, favouring hyperscalers over speculative site assemblers, with PUCT review on 17 December.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "encryption_timeline_compression": {
+    "description": "A military alliance has publicly shortened its cryptographic threat timeline: NATO secretary-general Mark Rutte said AI could threaten the alliance's encrypted communications 'even sooner' than quantum computing, moving the trigger from a post-quantum milestone to a present risk while an NSA advisory urges immediate migration and the labs that disclosed the weaknesses say there is no immediate public threat. Migrations that historically take 10 to 20 years now run against a threat clock measured in years.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "long_horizon_agent_reliability_gap": {
+    "description": "The gap between doing something once and doing it every time is the operative metric for personal agents: on Meta's PSIVal, 37 scenarios simulating weeks to months with up to 38 context compactions, Muse Wonder Full clears 51.4% of scenarios at least once but all five rollouts in only 5.4%, at about $23 per run. Benchmarks that fold user attention, compute cost and authority boundaries into a single utility make overreach a failure rather than a footnote.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "attribution_free_cryptographic_risk": {
+    "description": "Risk being underwritten without a citable defect: the NATO statement and the NSA advisory both describe AI-driven cryptographic risk in aggregate terms, with no named system, paper or broken algorithm, while the House adds $2 billion for NSA cybersecurity and AI to a stopgap funding bill. The practical effect is that budget and migration decisions are being justified against a threat that no external party can independently verify or reproduce.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "benchmark_filter_by_failure_leak": {
+    "description": "Hard benchmarks built by keeping only problems a reference model failed are statistically leaky: on four open-weight models over up to 2,400 math problems, residual accuracy on the kept set is still 15-24% with fresh attempts (34% on MATH-500 for one model), and 4-5% after four failures. Filtering below the evaluation token budget inflates the artefact, with thinking models hitting 41-45% at 8k after failing once at 4k.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "vibe_coding_wrapper_consolidation": {
+    "description": "The application layer is being priced out from above: Anything, valued at $100 million in September 2025, turned off its editor on 11 December with hosting ending 4 January, and Rocket.new closes 31 December, two closures in two weeks as Anthropic, OpenAI and Google ship first-party agentic coding tools. Thin wrappers without data, distribution or model ownership fail first, and export deadlines become the vendor-risk checklist for buyers.",
+    "first_seen": "2026-12-14",
+    "last_updated": "2026-12-14",
     "status": "strong",
     "strength": "strong"
   }

@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T23:17:56Z",
+  "generated_at": "2026-12-14T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-14",
+      "title": "AI Daily Digest - 2026-12-14",
+      "summary": {
+        "en": "The buildout's costs now surface in three places at once. The FT reports US computer prices rose a record 10.5% year over year in November as AI data-center operators bought up memory and storage, pushing component costs into consumer hardware. ERCOT disqualified 18 large data-center projects totalling about 11.2 GW from its first interconnection batch for failing to show land control, equipment orders, binding customers or financial security, while 344 projects holding roughly 180 GW passed. NATO secretary-general Mark Rutte said AI could threaten the alliance's encrypted communications sooner than quantum computing, shifting the timeline from a post-quantum milestone to a present risk. Meta's PSIVal benchmark puts long-horizon personal agents in simulated months of life and its strongest model clears 27.6% of runs, passing all five attempts in only 5.4% of scenarios. Two vibe-coding startups, Anything and Rocket, announced shutdowns within two weeks as frontier labs sold their own coding tools.",
+        "zh": "建设成本今天在三个地方同时显形。FT 报道美国 11 月电脑类价格同比涨 10.5%，创该分项年度涨幅纪录，原因是 AI 数据中心大量吃下内存与存储芯片，把元器件成本推进了消费硬件。ERCOT 在首批并网审查中取消 18 个大型数据中心项目资格，合计约 11.2 GW，理由是拿不出土地控制权、设备订单、有约束力的客户合同或保证金；另有 344 个项目、约 180 GW 通过。北约秘书长吕特称 AI 可能比量子计算更早威胁北约加密通信，把时间线从\"量子成熟\"提前到\"眼下就有风险\"。Meta 的 PSIVal 把个人智能体放进数月的模拟生活，最强模型 27.6% 的运行达标，五次全过只有 5.4%。两家 vibe coding 初创 Anything 与 Rocket 在两周内先后宣布关停，直接原因是前沿实验室把同类编码工具自己做成了第一方产品。"
+      },
+      "categories": [
+        "Industry",
+        "AI Safety",
+        "Infrastructure",
+        "Research"
+      ],
+      "tags": [
+        "FT",
+        "Computer Prices",
+        "Memory",
+        "DRAM",
+        "NAND",
+        "Inflation",
+        "Supply Chain",
+        "Data Centers",
+        "ERCOT",
+        "Texas",
+        "Grid Interconnection",
+        "Data Center Audit",
+        "Batch Zero",
+        "PUCT",
+        "Capacity",
+        "NATO",
+        "Mark Rutte",
+        "Encryption",
+        "Post-Quantum",
+        "NSA",
+        "Cryptography",
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "PSIVal",
+        "Personal Agents",
+        "Long-Horizon",
+        "Compaction",
+        "Benchmarks",
+        "Muse",
+        "Anything",
+        "Rocket",
+        "Vibe Coding",
+        "Shutdown",
+        "Startup"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-14.md",
+        "zh": "./content/daily_zh/2026-12-14.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "US Computer Prices Post the Largest Annual Rise on Record as AI Data Centers Buy Up Memory",
+          "summary": "The Financial Times reported on 13 December that US prices for computers, peripherals and smart home assistants rose 10.5% year over year in November, the largest annual increase recorded for the category. The FT attributes the jump to AI data-center operators purchasing enormous volumes of memory and storage chips, which tightened supply and raised input costs for hardware makers. Trading firms quoted by the report described post-disclosure moves consistent with expectations that operating costs for AI and cloud services will rise.",
+          "category": "Industry",
+          "tags": [
+            "FT",
+            "Computer Prices",
+            "Memory",
+            "DRAM",
+            "NAND",
+            "Inflation",
+            "Supply Chain",
+            "Data Centers"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "ERCOT Disqualifies 18 Data-Center Projects Worth 11.2 GW, and 180 GW Passes",
+          "summary": "ERCOT said on 10 December that it disqualified 18 large-load projects from Batch Zero, its first interconnection study batch, totalling 11,237 MW, or about 11.2 GW. The 69-page filing and market notice followed an audit ordered by Governor Greg Abbott in August. Of 362 projects screened, 344 passed, representing about 180.1 GW of requested demand, roughly 94% of what was reviewed and close to twice the highest demand the Texas grid has ever recorded. Twelve of the 18 failures were projects still in development, worth about 7.6 GW, and six had completed their studies, worth about 3.6 GW. ERCOT's stated grounds were missing site control, unproven equipment orders, no binding customer agreement, and unposted financial security. Disqualification took effect on written notice and ERCOT waived its alternative dispute resolution process; developers were to be told by 17:00 on Monday 14 December, with the Texas Public Utility Commission reviewing the reports on 17 December. Bloomberg described the action as a postponement of 18 AI projects, while Reuters used ERCOT's word, disqualified. Neither ERCOT nor Bloomberg named the projects, and about 12 appeals had been filed, including from Rowan Digital Infrastructure, which said it was pausing a 400 MW Texas project.",
+          "category": "Infrastructure",
+          "tags": [
+            "ERCOT",
+            "Texas",
+            "Grid Interconnection",
+            "Data Center Audit",
+            "Batch Zero",
+            "PUCT",
+            "Capacity"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "NATO's Chief Says AI Could Break Alliance Encryption Sooner Than Quantum Computing",
+          "summary": "NATO secretary-general Mark Rutte told reporters in Brussels that the alliance takes the threat of AI breaking its encryption \"extremely seriously\", and that the expected timeline had moved. \"People thought [breaking encryption] would happen only if the whole quantum technology was online, and they are basically saying there is this risk now that things might happen even sooner,\" he said, adding that this was \"an extra impetus to make sure we stay ahead\". The remarks were reported on 13 December by the Financial Times and picked up by Fortune, Anadolu and others. NATO depends on encrypted networks to command forces and protect intelligence across all 32 members, and Rutte said the alliance keeps \"humans in the loop\" on AI. The statement follows an NSA advisory on 2 December urging an immediate transition to post-quantum cryptography, and a 5 December joint statement from OpenAI and Anthropic saying their models had found weaknesses in parts of internet cryptography, that there was no immediate threat to the public, that NIST post-quantum standards were unaffected, and that both companies would migrate their own systems in the first half of 2027.",
+          "category": "AI Safety",
+          "tags": [
+            "NATO",
+            "Mark Rutte",
+            "Encryption",
+            "Post-Quantum",
+            "NSA",
+            "Cryptography"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Meta's PSIVal Puts Personal Agents Through Simulated Months of Life and Its Best Model Clears 27.6%",
+          "summary": "Meta introduced PSIVal on 11 December, a benchmark for personal agents that runs 37 event-driven scenarios over simulated weeks or months rather than a single task. Examples include thirteen weeks of elder care, coordinating fourteen soccer households, and a month-long London heating scenario that begins with \"keep the house comfortable\" and no target temperature. Runs push a 256K-token context through up to 38 compactions while simulated relatives and off-screen conversations change the situation. Scoring folds task completion, outcomes such as comfort versus energy saved, user attention and compute costs, and hard trust boundaries including privacy and authority into one utility score; a run passes only if it clears the scenario bar. In v0.2.5 with five rollouts per model, Muse Wonder Full at max effort averaged 27.6% pass rate at about $23 per rollout, with Pass@5 at 51.4% but Pass^5 at only 5.4%. Muse Wonder scored 17.8%, Muse Spark 1.3 at max 16.8%, and Muse Ember 1.1 10.9% at about $0.25 per rollout. Meta tested only its own Muse models, held the scenarios, graders and rollout logs out even from its own training teams, and states the results do not establish real-world reliability.",
+          "category": "Research",
+          "tags": [
+            "Meta",
+            "PSIVal",
+            "Personal Agents",
+            "Long-Horizon",
+            "Compaction",
+            "Benchmarks",
+            "Muse"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Two Vibe-Coding Startups Shut Down in Two Weeks as Labs Sell Their Own Coding Tools",
+          "summary": "Fortune reported on 12 December that Anything, valued at $100 million a little over a year ago after an $11 million round led by Footwork, is exiting the AI app-building business. Its editor was turned off on 11 December, hosting ends on 4 January 2027, and projects not exported by 4 March will be deleted; its separate Skydive agent product also winds down on 4 January, and the closure notice points users to Replit. It is the second such shutdown in two weeks: Rocket.new, a Gujarat-based company founded in 2021 as DhiWise, said in late November it would close on 31 December after a funding round collapsed following a serious heart condition suffered by co-founder and CEO Vishal Virani in late September. Rocket had raised $25.2 million in equity in total, including a $15 million seed led by Salesforce Ventures, and claimed more than 400,000 users. \"The easy money is gone,\" said Rodney Yesep, a partner at Hack VC, adding that thin wrappers with no real ownership, data or distribution get wiped out first.",
+          "category": "Industry",
+          "tags": [
+            "Anything",
+            "Rocket",
+            "Vibe Coding",
+            "Shutdown",
+            "Startup"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "title": "AI Daily Digest - 2026-12-13",
