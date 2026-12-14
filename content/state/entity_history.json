@@ -531,7 +531,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 19,
+    "appearances": 20,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -551,14 +551,15 @@
       "2026-11-19",
       "2026-12-06",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-15"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 33,
-    "mentions": 29,
+    "last_seen": "2026-12-15",
+    "mention_count": 34,
+    "mentions": 30,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 12
+    "count": 13
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -666,8 +667,8 @@
     "mentions": 1
   },
   "Artificial Analysis": {
-    "count": 2,
-    "last_seen": "2026-11-08"
+    "count": 3,
+    "last_seen": "2026-12-15"
   },
   "Ascend": {
     "appearances": 2,
@@ -1394,10 +1395,10 @@
     "mention_count": 1
   },
   "Commerce Department": {
-    "count": 5,
+    "count": 6,
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-04",
-    "mention_count": 1
+    "last_seen": "2026-12-15",
+    "mention_count": 2
   },
   "Congress": {
     "appearances": 1,
@@ -1792,13 +1793,14 @@
     "mentions": 2
   },
   "Deutsche Telekom": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-15"
     ],
-    "last_seen": "2026-10-22",
-    "mention_count": 1,
-    "mentions": 1
+    "last_seen": "2026-12-15",
+    "mention_count": 2,
+    "mentions": 2
   },
   "Devin": {
     "appearances": 1,
@@ -2101,16 +2103,17 @@
     "mentions": 1
   },
   "Financial Times": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-09-20"
+      "2026-09-20",
+      "2026-12-15"
     ],
     "first_seen": "2026-08-05",
-    "last_seen": "2026-11-29",
-    "mention_count": 2,
-    "mentions": 1,
+    "last_seen": "2026-12-15",
+    "mention_count": 3,
+    "mentions": 2,
     "note": "reported OpenAI's $278B projected cumulative negative free cash flow through 2030",
-    "count": 2
+    "count": 3
   },
   "Finn Puklowski": {
     "count": 1,
@@ -4601,7 +4604,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 16,
+    "appearances": 17,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4618,12 +4621,13 @@
       "2026-10-24",
       "2026-10-25",
       "2026-12-06",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-15"
     ],
-    "last_seen": "2026-12-10",
-    "mention_count": 31,
-    "mentions": 30,
-    "count": 12,
+    "last_seen": "2026-12-15",
+    "mention_count": 32,
+    "mentions": 31,
+    "count": 13,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -5377,7 +5381,8 @@
   },
   "SK Telecom": {
     "first_seen": "2026-07-06",
-    "mention_count": 1
+    "mention_count": 2,
+    "last_seen": "2026-12-15"
   },
   "SafeDep": {
     "appearances": 1,
@@ -5704,8 +5709,8 @@
     "last_seen": "2026-08-10"
   },
   "South Korea": {
-    "count": 1,
-    "last_seen": "2026-06-30"
+    "count": 2,
+    "last_seen": "2026-12-15"
   },
   "Space Bunny": {
     "appearances": 1,
@@ -9752,5 +9757,225 @@
     "WildSongBench",
     "Hugging Face",
     "ModelScope"
-  ]
+  ],
+  "2026-12-15": [
+    "South Korea",
+    "AI for All",
+    "SK Telecom",
+    "KT",
+    "Kakao",
+    "LG AI Research",
+    "EXAONE",
+    "Kanana",
+    "Bae Kyung-hoon",
+    "Artificial Analysis",
+    "Anthropic",
+    "Jim Banks",
+    "Andy Kim",
+    "Commerce Department",
+    "Semafor",
+    "Financial Times",
+    "NYU Center on Technology Policy",
+    "California Transparency in Frontier AI Act",
+    "New York Responsible AI Safety and Education Act",
+    "Deutsche Telekom",
+    "Magenta AI Assistant",
+    "OpenAI",
+    "ElevenLabs",
+    "Mavenir",
+    "ElevenAgents",
+    "Deutsche Bank",
+    "Data Centers",
+    "Grid Interconnection",
+    "Power Shortage"
+  ],
+  "AI for All": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "KT": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Kakao": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "LG AI Research": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "EXAONE": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Kanana": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Bae Kyung-hoon": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Jim Banks": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Andy Kim": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Semafor": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "NYU Center on Technology Policy": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "California Transparency in Frontier AI Act": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "New York Responsible AI Safety and Education Act": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Magenta AI Assistant": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "ElevenLabs": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Mavenir": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "ElevenAgents": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Deutsche Bank": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Data Centers": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Grid Interconnection": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Power Shortage": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-15"
+    ],
+    "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  }
 }

@@ -3,6 +3,138 @@
   "generated_at": "2026-12-14T07:20:00Z",
   "entries": [
     {
+      "date": "2026-12-15",
+      "title": "AI Daily Digest - 2026-12-15",
+      "summary": {
+        "en": "Three governments put AI policy into practice on the same day. South Korea opened AI for All, a free national assistant built with SK Telecom, KT and Kakao on domestic models, while its own science ministry conceded the underlying models score 8-11 on Artificial Analysis' intelligence index against 65 for the top model. A bipartisan Senate bill from Jim Banks and Andy Kim would let Commerce examine covered closed-source developers and issue a temporary cease-and-desist order against releases that pose an imminent national-security threat. The FT counted 181 AI laws enacted across 40 US states in 2026. Deutsche Telekom switched on the first in-network call assistant, with OpenAI handling live translation in 17 languages and ElevenLabs powering summaries and in-call questions. Deutsche Bank warned US data-center capacity could fall more than 15 GW short by 2030, with about 7 GW of planned 2026 capacity already delayed or cancelled over power.",
+        "zh": "三个政府在同一天把 AI 政策落成实际动作。韩国上线免费国家级服务 AI for All，由 SK 电讯、KT 与 Kakao 基于国产模型提供，而科学技术部自己承认这些基础模型在 Artificial Analysis 智能指数上只有 8 到 11 分，最高模型是 65 分。参议院两党提案（Banks 与 Kim）将允许商务部审查被覆盖的闭源开发者，并在出现紧迫国家安全威胁时签发临时停办令。FT 统计美国 40 个州在 2026 年共通过 181 部 AI 法。德国电信启用首个网络内通话助手，由 OpenAI 提供 17 种语言的实时翻译，ElevenLabs 负责摘要与通话中问答。德意志银行警告，到 2030 年美国数据中心容量缺口或超 15 GW，2026 年已有约 7 GW 计划容量因电力推迟或取消。"
+      },
+      "categories": [
+        "Applications",
+        "AI Safety",
+        "Infrastructure"
+      ],
+      "tags": [
+        "South Korea",
+        "AI for All",
+        "SK Telecom",
+        "KT",
+        "Kakao",
+        "LG EXAONE",
+        "National AI",
+        "Agent",
+        "US Congress",
+        "Jim Banks",
+        "Andy Kim",
+        "Commerce Department",
+        "National Security",
+        "Closed-Source",
+        "Legislation",
+        "US States",
+        "Regulation",
+        "FT",
+        "NYU Center on Technology Policy",
+        "California",
+        "New York",
+        "Transparency",
+        "Incident Reporting",
+        "Deutsche Telekom",
+        "Magenta AI Assistant",
+        "ElevenLabs",
+        "OpenAI",
+        "Live Translation",
+        "Telecom",
+        "Voice AI",
+        "Deutsche Bank",
+        "Data Centers",
+        "Power Grid",
+        "Capacity Shortfall",
+        "Electricity"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-15.md",
+        "zh": "./content/daily_zh/2026-12-15.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "South Korea Launches AI for All, a Free National Service Built on Domestic Models",
+          "summary": "South Korea's science ministry opened a free national AI service on 15 December, built with SK Telecom, KT and Kakao; its own ministry says the models score 8-11 on Artificial Analysis' index against 65 for the top model.",
+          "category": "Applications",
+          "tags": [
+            "South Korea",
+            "AI for All",
+            "SK Telecom",
+            "KT",
+            "Kakao",
+            "LG EXAONE",
+            "National AI",
+            "Agent"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Bipartisan Senate Bill Would Let Commerce Examine and Temporarily Block Closed-Source AI Releases",
+          "summary": "Sens. Jim Banks and Andy Kim proposed letting Commerce examine closed-source developers and issue a temporary cease-and-desist order when a release poses an imminent national-security threat, for models above $500M revenue or $1B compute spend.",
+          "category": "AI Safety",
+          "tags": [
+            "US Congress",
+            "Jim Banks",
+            "Andy Kim",
+            "Commerce Department",
+            "National Security",
+            "Closed-Source",
+            "Legislation"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "FT Counts 181 AI Laws Across 40 US States in 2026",
+          "summary": "The FT reports 181 AI laws were enacted across 40 US states in 2026, led by California's Transparency in Frontier AI Act and New York's Responsible AI Safety and Education Act.",
+          "category": "AI Safety",
+          "tags": [
+            "US States",
+            "Regulation",
+            "FT",
+            "NYU Center on Technology Policy",
+            "California",
+            "New York",
+            "Transparency",
+            "Incident Reporting"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Deutsche Telekom Turns AI on Inside the Phone Call, With OpenAI and ElevenLabs",
+          "summary": "Deutsche Telekom's Magenta AI Assistant launches 15 December with 17-language live translation from OpenAI and ElevenLabs-powered summaries and Q&A, embedded in the core network with no app required.",
+          "category": "Applications",
+          "tags": [
+            "Deutsche Telekom",
+            "Magenta AI Assistant",
+            "ElevenLabs",
+            "OpenAI",
+            "Live Translation",
+            "Telecom",
+            "Voice AI"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Deutsche Bank Sees a US Data-Center Capacity Gap of More Than 15 GW by 2030",
+          "summary": "Deutsche Bank says about 7 GW of planned US data-center capacity was delayed or cancelled in 2026 and the US could fall more than 15 GW short by 2030, with power and grid interconnection the binding constraint.",
+          "category": "Infrastructure",
+          "tags": [
+            "Deutsche Bank",
+            "Data Centers",
+            "Power Grid",
+            "Capacity Shortfall",
+            "Electricity"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "AI Daily Digest - 2026-12-14",
       "summary": {

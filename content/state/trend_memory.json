@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports.",
+    "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports. December also added a federal track: a bipartisan Senate bill from Banks and Kim would let Commerce examine closed-source developers and issue a temporary cease-and-desist order against imminent national-security threats; the FT counted 181 state AI laws across 40 states in 2026, and South Korea launched its free national AI for All service.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "status": "critical",
     "strength": "critical"
   },
@@ -668,10 +668,10 @@
     "note": "NVIDIA 800 VDC power architecture; power joins capital as infrastructure gate"
   },
   "ai_power_bottleneck": {
-    "description": "Google and Constellation committed 890 MW of new nuclear to the PJM grid with Gemini Enterprise for grid operations.",
+    "description": "Google and Constellation committed 890 MW of new nuclear to the PJM grid with Gemini Enterprise for grid operations. Deutsche Bank now projects a US data-center capacity shortfall above 15 GW by 2030, with about 7 GW already delayed or cancelled over power in 2026.",
     "first_seen": "2026-08-05",
     "last_seen": "2026-08-05",
-    "last_updated": "2026-11-04",
+    "last_updated": "2026-12-15",
     "strength": "strong"
   },
   "ai_power_vertical_integration": {
@@ -3681,6 +3681,41 @@
     "description": "The application layer is being priced out from above: Anything, valued at $100 million in September 2025, turned off its editor on 11 December with hosting ending 4 January, and Rocket.new closes 31 December, two closures in two weeks as Anthropic, OpenAI and Google ship first-party agentic coding tools. Thin wrappers without data, distribution or model ownership fail first, and export deadlines become the vendor-risk checklist for buyers.",
     "first_seen": "2026-12-14",
     "last_updated": "2026-12-14",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "state_as_ai_distribution_channel": {
+    "description": "Governments are becoming AI distribution: South Korea launched AI for All free on 15 December with SK Telecom, KT and Kakao on domestic models, and Deutsche Telekom embedded the Magenta AI Assistant inside its core network so ordinary phone calls get live translation with no app. State channels set consent, identity checks and pricing before any private competitor does.",
+    "first_seen": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "federal_release_blocking_authority": {
+    "description": "A bipartisan Senate bill (Banks and Kim) would let Commerce examine covered closed-source developers and issue a temporary cease-and-desist order when a release creates an imminent or substantial national-security threat, limited to models above $500M revenue or $1B compute spend and subject to judicial review.",
+    "first_seen": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "state_ai_law_patchwork": {
+    "description": "The FT counted 181 AI laws enacted across 40 US states in 2026, led by California's Transparency in Frontier AI Act and New York's Responsible AI Safety and Education Act; OpenAI, Anthropic and Nvidia now adapt to transparency reports, mitigation frameworks and 15-24 hour incident-disclosure windows across a patchwork of state regimes.",
+    "first_seen": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "data_center_power_capacity_gap": {
+    "description": "Deutsche Bank forecasts a US data-center capacity shortfall of more than 15 GW by 2030, with about 7 GW of planned 2026 capacity already delayed or cancelled over power; more than half of US voters say data centers affect their vote and roughly three-quarters oppose local builds, putting electricity and politics at the ceiling.",
+    "first_seen": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "in_network_voice_ai_assistant": {
+    "description": "Deutsche Telekom's Magenta AI Assistant runs inside the core network: live translation in 17 languages via OpenAI full-duplex speech, summaries and in-call Q&A via ElevenLabs ElevenAgents, with both-party consent announcements, no recording and no app.",
+    "first_seen": "2026-12-15",
+    "last_updated": "2026-12-15",
     "status": "strong",
     "strength": "strong"
   }
