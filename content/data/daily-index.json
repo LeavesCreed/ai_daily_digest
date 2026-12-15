@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T07:20:00Z",
+  "generated_at": "2026-12-15T23:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "title": "AI Daily Digest - 2026-12-16",
+      "summary": {
+        "en": "Voice-first computer use became a product category inside 24 hours: OpenAI's Skydive streams live desktop video and audio tokens to operate a Mac in real time at 17-26x the latency advantage of its prior computer-use mode, and open-source clones appeared the same day. DeepSeek shipped V4.1-Flash-1214 with parallel tool calling and MIT weights, lifting Terminal-Bench 4.1 from 39.2 to 61.1 while cutting wall-clock time per task by more than half. Oracle completes OpenAI's Abilene Stargate campus (455,000 GB200 GPUs, 832 MW IT load) ahead of schedule alongside a $24.4B quarterly free-cash-flow deficit, and Cloudflare signs a record $8.6B seven-year AI compute agreement with an unnamed lab. At the G20 summit in Miami, leaders split as Trump rejected a global AI regulatory framework and Britain pushed a 2027 safety pact.",
+        "zh": "语音优先的电脑操作在 24 小时内变成了一个产品品类：OpenAI 的 Skydive 直播桌面画面与音频 token，把 Mac 操作做到比旧版电脑使用快 17 到 26 倍，当天就出现开源复刻。DeepSeek 发布 V4.1-Flash-1214，用并行工具调用把 Terminal-Bench 4.1 从 39.2 提到 61.1，单任务耗时减半以上，权重 MIT 开放。甲骨文提前交付 OpenAI 阿比林 Stargate 园区（45.5 万颗 GB200、832 MW IT 负载），季度自由现金流约 −244 亿美元；Cloudflare 签下 86 亿美元七年算力协议，客户未具名。G20 迈阿密峰会上领导人就 AI 护栏分裂：特朗普拒绝全球监管框架，英国力推 2027 年的全球协定。"
+      },
+      "categories": [
+        "Models",
+        "Agents",
+        "Infrastructure",
+        "AI Safety"
+      ],
+      "tags": [
+        "DeepSeek",
+        "V4.1-Flash",
+        "Open Weights",
+        "MIT",
+        "Parallel Tool Calling",
+        "Agents",
+        "Terminal-Bench",
+        "OSWorld",
+        "Code Arena",
+        "OpenAI",
+        "Skydive",
+        "Computer Use",
+        "Voice",
+        "macOS",
+        "Oracle",
+        "Stargate",
+        "Abilene",
+        "NVIDIA",
+        "GB200",
+        "Data Center",
+        "Free Cash Flow",
+        "Cloudflare",
+        "Compute",
+        "CPU",
+        "Financing",
+        "G20",
+        "AI Safety",
+        "Governance",
+        "Trump",
+        "Xi Jinping",
+        "UK",
+        "AISI"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-16.md",
+        "zh": "./content/daily_zh/2026-12-16.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "DeepSeek Ships V4.1-Flash-1214 With Parallel Tool Calls and MIT Weights",
+          "summary": "DeepSeek's 1214 checkpoint adds parallel tool calling with unchanged pricing and MIT weights; Terminal-Bench 4.1 rises from 39.2 to 61.1, and low-effort runs match the old max-effort score in about a third of the time.",
+          "category": "Models",
+          "tags": [
+            "DeepSeek",
+            "V4.1-Flash",
+            "Open Weights",
+            "MIT",
+            "Parallel Tool Calling",
+            "Agents",
+            "Terminal-Bench",
+            "OSWorld",
+            "Code Arena"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "OpenAI Launches Skydive: Real-Time Voice-and-Video Control of a Mac",
+          "summary": "Skydive streams live desktop video and audio tokens to operate a Mac at 17-26x the speed of prior computer use, completing OSWorld 2.1 tasks in about two minutes; macOS Pro and Business Premium only at launch.",
+          "category": "Agents",
+          "tags": [
+            "OpenAI",
+            "Skydive",
+            "Computer Use",
+            "Voice",
+            "macOS",
+            "Agents"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Oracle Completes OpenAI's Abilene Stargate Campus: 455,000 GB200 GPUs, 832 MW IT Load",
+          "summary": "Oracle delivered all eight Abilene buildings ahead of schedule with 832 MW of GB200 IT load (about 69% of 1.2 GW capacity) while posting -$24.4B free cash flow; FT reports New Mexico and Wisconsin Stargate sites delayed.",
+          "category": "Infrastructure",
+          "tags": [
+            "Oracle",
+            "OpenAI",
+            "Stargate",
+            "Abilene",
+            "NVIDIA",
+            "GB200",
+            "Data Center",
+            "Free Cash Flow"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Cloudflare Signs Record $8.6B Seven-Year AI Compute Deal With an Unnamed Lab",
+          "summary": "Cloudflare will build dedicated CPU infrastructure for an unnamed U.S. AI company in a seven-year deal worth more than $8.6B, with $2.3B in new capex and revenue starting Q3 2027.",
+          "category": "Infrastructure",
+          "tags": [
+            "Cloudflare",
+            "Compute",
+            "CPU",
+            "Data Center",
+            "Financing"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "G20 Miami: Leaders Split on AI Safeguards as Trump Rejects a Global Framework",
+          "summary": "At the G20 summit in Miami, Trump rejected a global AI regulatory framework while Xi urged action on emerging-tech risks and the UK pushed a 2027 safety pact; Trump and Xi were to discuss AI guardrails on 15 December.",
+          "category": "AI Safety",
+          "tags": [
+            "G20",
+            "AI Safety",
+            "Governance",
+            "Trump",
+            "Xi Jinping",
+            "UK",
+            "AISI"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "AI Daily Digest - 2026-12-15",

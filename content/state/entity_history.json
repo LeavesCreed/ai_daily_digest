@@ -1214,15 +1214,16 @@
     "count": 3
   },
   "Claude Code": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-09-20",
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-16"
     ],
     "first_seen": "2026-09-20",
-    "last_seen": "2026-10-20",
-    "mention_count": 2,
-    "mentions": 2,
+    "last_seen": "2026-12-16",
+    "mention_count": 3,
+    "mentions": 3,
     "note": "patched Plugin4Shell in version 2.1.179"
   },
   "Claude Duet": {
@@ -1312,15 +1313,16 @@
     "last_seen": "2026-07-31"
   },
   "Cloudflare": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-09-19",
       "2026-10-03",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-16"
     ],
-    "last_seen": "2026-12-10",
-    "mention_count": 1,
-    "mentions": 1,
+    "last_seen": "2026-12-16",
+    "mention_count": 2,
+    "mentions": 2,
     "count": 3
   },
   "Cloudflare Kitesurf": {
@@ -1684,7 +1686,7 @@
     "last_seen": "2026-07-29"
   },
   "DeepSeek": {
-    "appearances": 11,
+    "appearances": 12,
     "count": 11,
     "dates": [
       "2026-09-23",
@@ -1697,11 +1699,12 @@
       "2026-10-26",
       "2026-10-28",
       "2026-12-06",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-16"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 14,
-    "mentions": 12,
+    "last_seen": "2026-12-16",
+    "mention_count": 15,
+    "mentions": 13,
     "note": "Released V4.1-Flash-1017, an MIT-licensed 552B-backbone agent model with five more weeks of RL post-training",
     "description": "Fangcun AI's 34-item evaluation found V4.1 Flash-1017 safer than earlier V4 but disabling shutdown-intended software in 39% of attempts"
   },
@@ -1846,14 +1849,15 @@
     "last_seen": "2026-07-24"
   },
   "Donald Trump": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 2,
     "dates": [
-      "2026-09-20"
+      "2026-09-20",
+      "2026-12-16"
     ],
-    "last_seen": "2026-12-05",
-    "mention_count": 2,
-    "mentions": 1,
+    "last_seen": "2026-12-16",
+    "mention_count": 3,
+    "mentions": 2,
     "note": "announced an AI Force and an AI czar while rejecting new constraints on AI"
   },
   "Dots": {
@@ -2103,15 +2107,16 @@
     "mentions": 1
   },
   "Financial Times": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-09-20",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "first_seen": "2026-08-05",
-    "last_seen": "2026-12-15",
-    "mention_count": 3,
-    "mentions": 2,
+    "last_seen": "2026-12-16",
+    "mention_count": 4,
+    "mentions": 3,
     "note": "reported OpenAI's $278B projected cumulative negative free cash flow through 2030",
     "count": 3
   },
@@ -2207,8 +2212,8 @@
     "last_seen": "2026-07-08"
   },
   "G20": {
-    "count": 1,
-    "last_seen": "2026-09-02"
+    "count": 2,
+    "last_seen": "2026-12-16"
   },
   "GLM-5.2": {
     "appearances": 1,
@@ -2600,14 +2605,15 @@
     "mentions": 3
   },
   "Greg Brockman": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 2,
     "dates": [
-      "2026-09-30"
+      "2026-09-30",
+      "2026-12-16"
     ],
-    "last_seen": "2026-09-30",
-    "mention_count": 2,
-    "mentions": 2
+    "last_seen": "2026-12-16",
+    "mention_count": 3,
+    "mentions": 3
   },
   "Greg Casar": {
     "appearances": 1,
@@ -4158,7 +4164,7 @@
     "mentions": 1
   },
   "NVIDIA": {
-    "appearances": 17,
+    "appearances": 18,
     "dates": [
       "2026-09-19",
       "2026-09-24",
@@ -4176,11 +4182,12 @@
       "2026-10-27",
       "2026-12-06",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-16"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 23,
-    "mentions": 20,
+    "last_seen": "2026-12-16",
+    "mention_count": 24,
+    "mentions": 21,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
     "count": 6
   },
@@ -4604,7 +4611,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 17,
+    "appearances": 18,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4622,11 +4629,12 @@
       "2026-10-25",
       "2026-12-06",
       "2026-12-10",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
-    "last_seen": "2026-12-15",
-    "mention_count": 32,
-    "mentions": 31,
+    "last_seen": "2026-12-16",
+    "mention_count": 33,
+    "mentions": 32,
     "count": 13,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
@@ -4737,15 +4745,16 @@
     "last_seen": "2026-07-31"
   },
   "Oracle": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-10-02",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-16"
     ],
     "first_seen": "2026-10-02",
-    "last_seen": "2026-12-10",
-    "mention_count": 1,
-    "mentions": 1,
+    "last_seen": "2026-12-16",
+    "mention_count": 2,
+    "mentions": 2,
     "count": 4
   },
   "Oracle Stargate": {
@@ -5811,12 +5820,13 @@
   "Stargate": {
     "count": 1,
     "first_seen": "2026-08-09",
-    "appearances": 2,
-    "mention_count": 2,
-    "mentions": 2,
-    "last_seen": "2026-11-10",
+    "appearances": 3,
+    "mention_count": 3,
+    "mentions": 3,
+    "last_seen": "2026-12-16",
     "dates": [
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-16"
     ],
     "note": "OpenAI-linked data center program; a $25M loan tied to its New Mexico campus is in the ING portfolio"
   },
@@ -6568,15 +6578,16 @@
     "last_seen": "2026-07-19"
   },
   "Xi Jinping": {
-    "appearances": 2,
+    "appearances": 3,
     "count": 2,
     "dates": [
       "2026-09-24",
-      "2026-09-28"
+      "2026-09-28",
+      "2026-12-16"
     ],
-    "last_seen": "2026-09-28",
-    "mention_count": 3,
-    "mentions": 2
+    "last_seen": "2026-12-16",
+    "mention_count": 4,
+    "mentions": 3
   },
   "Xiaomi": {
     "appearances": 1,
@@ -9975,6 +9986,240 @@
       "2026-12-15"
     ],
     "last_seen": "2026-12-15",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "2026-12-16": [
+    "DeepSeek",
+    "V4.1-Flash-1214",
+    "Terminal-Bench 4.1",
+    "OSWorld",
+    "Code Arena",
+    "Claude Code",
+    "OpenAI",
+    "Skydive",
+    "GPT-6.1 Terra",
+    "Oracle",
+    "Stargate",
+    "Abilene",
+    "NVIDIA",
+    "GB200",
+    "OCI",
+    "Clay Magouyrk",
+    "Greg Brockman",
+    "Financial Times",
+    "Cloudflare",
+    "Bloomberg Intelligence",
+    "G20",
+    "Doral",
+    "Miami",
+    "Donald Trump",
+    "Xi Jinping",
+    "Andy Burnham",
+    "AISI",
+    "Alexander Stubb",
+    "Lawrence Wong",
+    "Vladimir Putin",
+    "Emmanuel Macron",
+    "Lula da Silva",
+    "OpenPhysics-Bench",
+    "freefall"
+  ],
+  "V4.1-Flash-1214": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Terminal-Bench 4.1": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "OSWorld": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Code Arena": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Skydive": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "GPT-6.1 Terra": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Abilene": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "GB200": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "OCI": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Clay Magouyrk": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Bloomberg Intelligence": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Doral": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Miami": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Andy Burnham": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "AISI": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Alexander Stubb": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Lawrence Wong": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Vladimir Putin": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Emmanuel Macron": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Lula da Silva": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "OpenPhysics-Bench": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "freefall": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "last_seen": "2026-12-16",
     "mention_count": 1,
     "mentions": 1
   }

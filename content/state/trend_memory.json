@@ -124,7 +124,7 @@
   },
   "agent_sandbox_churn_defines_server_cpu": {
     "description": "Oct 19: Modal, previously an all-Intel/all-AMD cloud, adopted NVIDIA Vera for AI agent hosting because agents create and destroy short-lived sandboxes rather than running few long jobs. If the pattern holds, server CPU competition shifts toward per-sandbox startup cost and core density, favoring Arm.",
-    "last_updated": "2026-11-04",
+    "last_updated": "2026-12-16",
     "status": "emerging",
     "strength": "emerging"
   },
@@ -414,7 +414,7 @@
   "ai_frontier_model_price_war": {
     "description": "Gemini 4 Neon shifts the fight from per-token rates to cost per completed task, explicitly claiming 32 percent lower cost than Carbon at default high thinking while undercutting the flagship tiers by 25 percent once promotional pricing ends. Meta's Muse Ember 1.1 (8 December) cut list prices 30% to $0.07/$0.35 per million and removed the 200K-token surcharge entirely, moving the small-model tier from discounting toward a flat rate at any context length.",
     "first_seen": "2026-10-20",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-16",
     "status": "critical",
     "strength": "critical"
   },
@@ -466,7 +466,7 @@
   "ai_governance_pacing_split": {
     "description": "Zuckerberg backs market forces, liability and independent evaluators, contrasting with Amodei's pacing call; industry remains split between government oversight and self-regulation.",
     "first_seen": "2026-09-21",
-    "last_updated": "2026-09-21",
+    "last_updated": "2026-12-16",
     "status": "emerging",
     "strength": "high"
   },
@@ -962,7 +962,7 @@
   "compute_capital_markets_turn": {
     "description": "AI build-out increasingly financed through balance-sheet instruments rather than operating cash: Anthropic's amended S-1 carries about $895.4B of purchase commitments and leases against $17B of quarterly revenue, Oracle filed for $20B of stock and notes, and Alphabet opened a EUR 6B bond.",
     "first_seen": "2026-10-05",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-16",
     "status": "critical",
     "strength": "high"
   },
@@ -3718,5 +3718,54 @@
     "last_updated": "2026-12-15",
     "status": "strong",
     "strength": "strong"
+  },
+  "voice_first_computer_use_category": {
+    "description": "OpenAI Skydive (14 Dec) streams live desktop video plus audio tokens to operate a Mac at conversational speed (17-26x faster than its prior computer use; OSWorld 2.1 roughly 2 min vs 11), and open-source voice-and-screen agents (walidboulanouar/freefall, 6,208 stars within a day) appeared the same day. The interaction layer becomes a streamed audio-visual channel rather than a screenshot action loop.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "critical",
+    "strength": "high"
+  },
+  "parallel_tool_calls_as_speed_lever": {
+    "description": "DeepSeek V4.1-Flash-1214 (14 Dec) improves agent throughput with scheduling, not more tokens: parallel tool calls with roughly unchanged output tokens cut wall-clock per task to a half or a third, lifting Terminal-Bench 4.1 39.2 to 61.1 and topping SWE-sweep at 13.1, with MIT weights.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "high"
+  },
+  "dedicated_cpu_compute_contract": {
+    "description": "Cloudflare's record $8.6B seven-year deal (14 Dec) bundles about $7.9B of dedicated CPU infrastructure and $750M+ platform services for an unnamed U.S. AI lab, with $2.3B of new capex and revenue from Q3 2027. A neutral edge network becomes a single-tenant compute landlord, and agent sandbox CPU is a real cost line at record scale.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "medium"
+  },
+  "stargate_delivery_divergence": {
+    "description": "Oracle delivered OpenAI's Abilene Stargate campus ahead of schedule (455,000 GB200, 832 MW IT load, about 69% of 1.2 GW capacity) while reporting about -$24.4B free cash flow for the quarter; the FT reports New Mexico and Wisconsin Stargate sites severely delayed and Wisconsin sliding to 2028. Delivered megascale capacity concentrates in the best-capitalised sites.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "high"
+  },
+  "neocloud_capex_forecast_cut": {
+    "description": "Bloomberg Intelligence cut 2027-2030 neocloud capex forecasts by about 40% to $755B (from roughly $1.27T), while Nvidia reportedly extended payment terms to Amazon up to 364 days and Meta 90 days. Vendors are financing the demand they are booking, and the financing signal and the physical build-out point in opposite directions.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "high"
+  },
+  "g20_ai_safeguards_split": {
+    "description": "At G20 Miami (14-15 Dec) Trump rejected a global AI regulatory framework and said the U.S. and China would discuss AI guardrails; Xi called for action on emerging-tech risks; the UK's Burnham is pursuing a 2027 safety pact through Britain's G20 presidency on three voluntary AISI drafts. Multilateral AI rulemaking now runs through the UK track and bilateral channels rather than a U.S.-led process.",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "medium"
+  },
+  "autonomous_physics_research_benchmark": {
+    "description": "OpenPhysics-Bench (arXiv:2612.18501) runs 20 model-harness configurations for 1,200 six-hour autonomous sessions on 50 physics tasks, 41 of them open: agents advanced 30 of 41 past literature references, with 38 of 45 documented results independently verified and 35 new (seven quantum error-correcting code optimal distances, periodic three-body orbits, a five-charge equilibrium beating Maxwell's conjecture).",
+    "first_seen": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "status": "strong",
+    "strength": "medium"
   }
 }
