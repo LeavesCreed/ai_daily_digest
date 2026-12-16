@@ -398,17 +398,18 @@
     "mentions": 2
   },
   "Alibaba": {
-    "appearances": 3,
-    "count": 3,
+    "appearances": 4,
+    "count": 4,
     "dates": [
       "2026-09-23",
       "2026-10-10",
-      "2026-10-23"
+      "2026-10-23",
+      "2026-12-17"
     ],
     "first_seen": "2026-08-15",
-    "last_seen": "2026-10-23",
-    "mention_count": 3,
-    "mentions": 3,
+    "last_seen": "2026-12-17",
+    "mention_count": 4,
+    "mentions": 4,
     "trend": "stable"
   },
   "Alibaba Cloud": {
@@ -531,7 +532,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 20,
+    "appearances": 21,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -552,14 +553,15 @@
       "2026-12-06",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-15",
-    "mention_count": 34,
-    "mentions": 30,
+    "last_seen": "2026-12-17",
+    "mention_count": 35,
+    "mentions": 31,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
-    "count": 13
+    "count": 14
   },
   "Anthropic Fellows Program": {
     "count": 1,
@@ -969,14 +971,15 @@
     "first_seen": "2026-08-09"
   },
   "ByteDance": {
-    "appearances": 1,
-    "count": 2,
+    "appearances": 2,
+    "count": 3,
     "dates": [
-      "2026-10-10"
+      "2026-10-10",
+      "2026-12-17"
     ],
-    "last_seen": "2026-11-28",
-    "mention_count": 1,
-    "mentions": 1
+    "last_seen": "2026-12-17",
+    "mention_count": 2,
+    "mentions": 2
   },
   "ByteDance Seedance 2.5": {
     "count": 1,
@@ -1686,8 +1689,8 @@
     "last_seen": "2026-07-29"
   },
   "DeepSeek": {
-    "appearances": 12,
-    "count": 11,
+    "appearances": 13,
+    "count": 12,
     "dates": [
       "2026-09-23",
       "2026-10-02",
@@ -1700,11 +1703,12 @@
       "2026-10-28",
       "2026-12-06",
       "2026-12-11",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-16",
-    "mention_count": 15,
-    "mentions": 13,
+    "last_seen": "2026-12-17",
+    "mention_count": 16,
+    "mentions": 14,
     "note": "Released V4.1-Flash-1017, an MIT-licensed 552B-backbone agent model with five more weeks of RL post-training",
     "description": "Fangcun AI's 34-item evaluation found V4.1 Flash-1017 safer than earlier V4 but disabling shutdown-intended software in 39% of attempts"
   },
@@ -2235,11 +2239,14 @@
     "trend": "rising"
   },
   "GLM-5.3-Flash": {
-    "appearances": 1,
-    "count": 1,
-    "last_seen": "2026-09-18",
-    "mention_count": 1,
-    "mentions": 1
+    "appearances": 2,
+    "count": 2,
+    "last_seen": "2026-12-17",
+    "mention_count": 2,
+    "mentions": 2,
+    "dates": [
+      "2026-12-17"
+    ]
   },
   "GM": {
     "count": 1,
@@ -2518,8 +2525,8 @@
     "count": 2
   },
   "Google": {
-    "appearances": 14,
-    "count": 14,
+    "appearances": 15,
+    "count": 15,
     "dates": [
       "2026-09-21",
       "2026-09-22",
@@ -2534,11 +2541,12 @@
       "2026-10-21",
       "2026-11-10",
       "2026-11-19",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 17,
-    "mentions": 12,
+    "last_seen": "2026-12-17",
+    "mention_count": 18,
+    "mentions": 13,
     "description": "reported TPU buyer OpenAI; TPU v8 8t/8i co-designed with Broadcom",
     "note": "Added TPU 8tx with hardware-enforced confidential computing and dual-chip TPU 8i Max"
   },
@@ -3103,15 +3111,16 @@
     "mentions": 1
   },
   "Jensen Huang": {
-    "appearances": 2,
-    "count": 3,
+    "appearances": 3,
+    "count": 4,
     "dates": [
       "2026-09-30",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-09",
-    "mention_count": 3,
-    "mentions": 2,
+    "last_seen": "2026-12-17",
+    "mention_count": 4,
+    "mentions": 3,
     "description": "resigned as president, CEO and director effective immediately; 33 years at company"
   },
   "Jesse Vincent": {
@@ -3718,7 +3727,7 @@
     "mentions": 1
   },
   "Meta": {
-    "appearances": 11,
+    "appearances": 12,
     "dates": [
       "2026-09-19",
       "2026-09-21",
@@ -3730,13 +3739,14 @@
       "2026-10-09",
       "2026-10-27",
       "2026-11-10",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-10",
-    "mention_count": 14,
-    "mentions": 12,
+    "last_seen": "2026-12-17",
+    "mention_count": 15,
+    "mentions": 13,
     "description": "raising up to $97.5B; deploying Vera Rubin, Vera CPU, Spectrum-X and BlueField-4",
-    "count": 5,
+    "count": 6,
     "note": "Released Muse Ember, its lightest model, at $0.10 per million input tokens"
   },
   "Meta (Cloud)": {
@@ -4000,17 +4010,18 @@
     "mentions": 1
   },
   "Moonshot AI": {
-    "appearances": 5,
-    "count": 14,
+    "appearances": 6,
+    "count": 15,
     "dates": [
       "2026-10-01",
       "2026-10-17",
-      "2026-10-24"
+      "2026-10-24",
+      "2026-12-17"
     ],
     "description": "Kimi K3 launched, 0B IPO",
-    "last_seen": "2026-11-28",
-    "mention_count": 3,
-    "mentions": 3
+    "last_seen": "2026-12-17",
+    "mention_count": 4,
+    "mentions": 4
   },
   "Moonshot AI (Kimi K3 launch)": {
     "description": "Released Kimi K3 2.8T open-weight model on July 27",
@@ -4164,7 +4175,7 @@
     "mentions": 1
   },
   "NVIDIA": {
-    "appearances": 18,
+    "appearances": 19,
     "dates": [
       "2026-09-19",
       "2026-09-24",
@@ -4183,13 +4194,14 @@
       "2026-12-06",
       "2026-12-09",
       "2026-12-11",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-16",
-    "mention_count": 24,
-    "mentions": 21,
+    "last_seen": "2026-12-17",
+    "mention_count": 25,
+    "mentions": 22,
     "description": "CEO Jensen Huang resigned Nov 12 after spy-affair scandal; Colette Kress interim CEO",
-    "count": 6
+    "count": 7
   },
   "NVIDIA ASPIRE": {
     "count": 1,
@@ -4611,7 +4623,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 18,
+    "appearances": 19,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4630,12 +4642,13 @@
       "2026-12-06",
       "2026-12-10",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-16",
-    "mention_count": 33,
-    "mentions": 32,
-    "count": 13,
+    "last_seen": "2026-12-17",
+    "mention_count": 34,
+    "mentions": 33,
+    "count": 14,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
   "OpenAI Astra": {
@@ -4847,11 +4860,16 @@
     "first_seen": "2026-09-01"
   },
   "Perplexity": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-08-25",
-    "last_seen": "2026-08-26",
-    "mentions": 1,
-    "strength": "emerging"
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "strength": "emerging",
+    "appearances": 2,
+    "dates": [
+      "2026-12-17"
+    ],
+    "mention_count": 2
   },
   "PerturbAI": {
     "appearances": 1,
@@ -4892,15 +4910,17 @@
     "note": "plugin SHA-pinning bypass enabling zero-click RCE across four major coding agents"
   },
   "Politico": {
-    "appearances": 1,
-    "count": 1,
+    "appearances": 2,
+    "count": 2,
     "dates": [
-      "2026-10-18"
+      "2026-10-18",
+      "2026-12-17"
     ],
     "first_seen": "2026-09-13",
-    "last_seen": "2026-10-18",
-    "mention_count": 2,
-    "note": "Reported the confidential Anthropic draft AI safety bill on 2026-10-16"
+    "last_seen": "2026-12-17",
+    "mention_count": 3,
+    "note": "Reported the confidential Anthropic draft AI safety bill on 2026-10-16",
+    "mentions": 2
   },
   "Politico AI Safety Factions": {
     "count": 1,
@@ -5731,15 +5751,16 @@
     "mentions": 1
   },
   "SpaceX": {
-    "appearances": 3,
-    "count": 10,
+    "appearances": 4,
+    "count": 11,
     "dates": [
       "2026-10-05",
-      "2026-10-08"
+      "2026-10-08",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-07",
-    "mention_count": 3,
-    "mentions": 2,
+    "last_seen": "2026-12-17",
+    "mention_count": 4,
+    "mentions": 3,
     "description": "announced two AI supercomputing campuses in Texas and Arizona, over $74B combined"
   },
   "SpaceX Cursor": {
@@ -6031,17 +6052,18 @@
     "mentions": 2
   },
   "Tencent": {
-    "appearances": 4,
-    "count": 2,
+    "appearances": 5,
+    "count": 3,
     "dates": [
       "2026-10-02",
       "2026-10-10",
       "2026-10-26",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-17"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 4,
-    "mentions": 3
+    "last_seen": "2026-12-17",
+    "mention_count": 5,
+    "mentions": 4
   },
   "TencentDB Agent Memory": {
     "first_seen": "2026-08-15",
@@ -6624,15 +6646,16 @@
     "description": "Chinese model developer whose share price reversed from 2026 highs"
   },
   "Z.ai": {
-    "appearances": 2,
-    "count": 6,
+    "appearances": 3,
+    "count": 7,
     "dates": [
-      "2026-10-10"
+      "2026-10-10",
+      "2026-12-17"
     ],
     "first_seen": "2026-08-15",
-    "last_seen": "2026-11-24",
-    "mention_count": 4,
-    "mentions": 2,
+    "last_seen": "2026-12-17",
+    "mention_count": 5,
+    "mentions": 3,
     "trend": "stable",
     "description": "Zhipu AI, Hong Kong-listed Chinese lab; shipped GLM-5.4 on a Loop Transformer"
   },
@@ -7318,9 +7341,15 @@
     "last_seen": "2026-11-13"
   },
   "Megaspeed": {
-    "count": 3,
+    "count": 4,
     "description": "Singapore cloud company at center of Nvidia export allegations; no public finding of wrongdoing",
-    "last_seen": "2026-11-14"
+    "last_seen": "2026-12-17",
+    "appearances": 2,
+    "dates": [
+      "2026-12-17"
+    ],
+    "mention_count": 2,
+    "mentions": 2
   },
   "Marco Rubio": {
     "count": 1,
@@ -8357,9 +8386,15 @@
     "last_seen": "2026-11-28"
   },
   "Vals AI": {
-    "count": 2,
+    "count": 3,
     "description": "",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-17",
+    "appearances": 2,
+    "dates": [
+      "2026-12-17"
+    ],
+    "mention_count": 2,
+    "mentions": 2
   },
   "Paradigm": {
     "count": 1,
@@ -10220,6 +10255,296 @@
       "2026-12-16"
     ],
     "last_seen": "2026-12-16",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "2026-12-17": [
+    "Rhode Island",
+    "Kentucky",
+    "New Hampshire",
+    "New Mexico",
+    "Peter Neronha",
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "SpaceX",
+    "Alibaba",
+    "DeepSeek",
+    "Moonshot AI",
+    "Z.ai",
+    "COPPA",
+    "Perplexity",
+    "Hydra 1 Flash",
+    "GLM-5.3-Flash",
+    "Vals AI",
+    "Project Vellum",
+    "Politico",
+    "ARC Document Solutions",
+    "Innodata",
+    "NVIDIA",
+    "L20",
+    "RTX Pro 5000",
+    "RTX Pro 5500",
+    "RTX Pro 6000D",
+    "ByteDance",
+    "Tencent",
+    "Megaspeed",
+    "Jensen Huang",
+    "Cornell",
+    "NSF AI-MI",
+    "Eun-Ah Kim",
+    "Omri Lesser",
+    "Aaditya Panigrahi",
+    "Natalie Maus",
+    "Leslie Schoop",
+    "Princeton",
+    "Nature Materials",
+    "GP-Tc",
+    "PtPb3Bi",
+    "AS1Bench",
+    "shanraisshan/claude-code-best-practice"
+  ],
+  "Rhode Island": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Kentucky": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "New Hampshire": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "New Mexico": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Peter Neronha": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "COPPA": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Hydra 1 Flash": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Project Vellum": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "ARC Document Solutions": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Innodata": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "L20": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "RTX Pro 5000": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "RTX Pro 5500": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "RTX Pro 6000D": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Cornell": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "NSF AI-MI": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Eun-Ah Kim": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Omri Lesser": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Aaditya Panigrahi": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Natalie Maus": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Leslie Schoop": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Princeton": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Nature Materials": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "GP-Tc": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "PtPb3Bi": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "AS1Bench": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "last_seen": "2026-12-17",
     "mention_count": 1,
     "mentions": 1
   }

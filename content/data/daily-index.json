@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T23:20:00Z",
+  "generated_at": "2026-12-16T23:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "title": "AI Daily Digest - 2026-12-17",
+      "summary": {
+        "en": "Four US states opened a new legal front against frontier labs: the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued sixteen entities tied to OpenAI, Anthropic, Google, SpaceX, Meta and four Chinese companies, then moved for an expedited preliminary injunction to bar training and release of new high-risk AI until independent third-party assessment shows it is reasonably safe. Perplexity released Hydra 1 Flash, a 321B-parameter open-weight research model post-trained from GLM-5.3-Flash with asynchronous multi-agent RL, top of open-weight legal research at $0.09 per task in Vals AI testing. Politico reported Meta's Project Vellum bought and destroyed up to 20 million physical books to train its Muse models. NVIDIA told Chinese customers it is suspending shipments of four export-compliant AI chips, cancelling more than $35 billion of RTX Pro 5500 orders from ByteDance, Alibaba and Tencent. And a Cornell model predicted a platinum-lead-bismuth superconductor at 2.93 K; Princeton measured 2.98 K.",
+        "zh": "美国四州把前沿实验室拉进新的法律战场：罗德岛、肯塔基、新罕布什尔与新墨西哥总检察长起诉与 OpenAI、Anthropic、Google、SpaceX、Meta 及四家中国公司相关的十六个实体，并申请加速初步禁令，要求独立第三方验证「合理安全」前禁止训练与发布新的高风险 AI。Perplexity 发布 Hydra 1 Flash：基于 GLM-5.3-Flash 用异步多智能体强化学习后训练的 321B 开放权重研究模型，Vals AI 独立评测把它排到法律研究开放权重第一、每任务 0.09 美元。Politico 报道 Meta 的 Project Vellum 买下并销毁最多 2,000 万册实体书来训练 Muse 模型。英伟达告知中国客户暂停出货四款合规 AI 芯片，取消字节跳动、阿里和腾讯逾 350 亿美元的 RTX Pro 5500 订单。康奈尔模型预测铂铅铋在 2.93 K 超导，普林斯顿实测 2.98 K。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Industry",
+        "Research"
+      ],
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta",
+        "SpaceX",
+        "DeepSeek",
+        "Alibaba",
+        "Moonshot",
+        "Z.ai",
+        "Lawsuit",
+        "Preliminary Injunction",
+        "Regulation",
+        "Perplexity",
+        "Hydra",
+        "GLM-5.3-Flash",
+        "Multi-Agent RL",
+        "Open Weights",
+        "MIT",
+        "Project Vellum",
+        "Books",
+        "Training Data",
+        "Copyright",
+        "NVIDIA",
+        "China",
+        "Export Controls",
+        "RTX Pro 5500",
+        "L20",
+        "ByteDance",
+        "Tencent",
+        "Cornell",
+        "Superconductors",
+        "Nature Materials",
+        "Materials Discovery"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-17.md",
+        "zh": "./content/daily_zh/2026-12-17.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Four States Sue OpenAI, Anthropic, Google, Meta and SpaceX, Seeking an Expedited Injunction to Halt High-Risk AI Training",
+          "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sue sixteen entities tied to OpenAI, Anthropic, Google, SpaceX and Meta and move for an expedited preliminary injunction against training and releasing new high-risk AI without independent verification.",
+          "category": "AI Safety",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "Google",
+            "Meta",
+            "SpaceX",
+            "DeepSeek",
+            "Alibaba",
+            "Moonshot",
+            "Z.ai",
+            "Lawsuit",
+            "Preliminary Injunction",
+            "Regulation"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Perplexity Releases Hydra 1 Flash, an Open-Weight Research Model Trained With Asynchronous Multi-Agent RL",
+          "summary": "Pre-trained from GLM-5.3-Flash, the 321B-parameter MoE is post-trained with asynchronous multi-agent RL; top open-weight on Vals AI's legal research benchmark at $0.09 per task and half the per-task cost.",
+          "category": "Models",
+          "tags": [
+            "Perplexity",
+            "Hydra",
+            "GLM-5.3-Flash",
+            "Multi-Agent RL",
+            "Open Weights",
+            "MIT"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Politico: Meta's Project Vellum Bought and Destroyed Physical Books to Train Its Muse Models",
+          "summary": "Unsealed court documents show Meta's secret Project Vellum bought, sliced and scanned up to 20 million physical books through ARC Document Solutions and Innodata to train Muse models.",
+          "category": "Industry",
+          "tags": [
+            "Meta",
+            "Project Vellum",
+            "Books",
+            "Training Data",
+            "Copyright"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "NVIDIA Suspends China Shipments of Four Export-Compliant AI Chips and Cancels $35B of RTX Pro 5500 Orders",
+          "summary": "NVIDIA told China customers it is suspending shipments of the L20, RTX Pro 5000, RTX Pro 6000D and RTX Pro 5500 and cancelling a $35B RTX Pro 5500 order book from ByteDance, Alibaba and Tencent.",
+          "category": "Industry",
+          "tags": [
+            "NVIDIA",
+            "China",
+            "Export Controls",
+            "RTX Pro 5500",
+            "L20",
+            "ByteDance",
+            "Alibaba",
+            "Tencent"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "A Machine-Learning Model Predicted a New Superconductor Family at 2.93 K; Princeton Measured 2.98 K",
+          "summary": "Cornell's GP-Tc predicted PtPb3Bi would superconduct at 2.93 K; Princeton chemists measured 2.98 K, the first quantitative agreement between predicted and measured critical temperature.",
+          "category": "Research",
+          "tags": [
+            "Cornell",
+            "Superconductors",
+            "Nature Materials",
+            "Materials Discovery"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "AI Daily Digest - 2026-12-16",

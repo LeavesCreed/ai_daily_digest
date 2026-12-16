@@ -3767,5 +3767,40 @@
     "last_updated": "2026-12-16",
     "status": "strong",
     "strength": "medium"
+  },
+  "court_ordered_pretraining_injunction": {
+    "description": "On 16 Dec the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued sixteen entities tied to OpenAI, Anthropic, Google, SpaceX, Meta and four Chinese companies (1:26-cv-00944) and moved for an expedited preliminary injunction to halt training and release of new high-risk AI until independent third-party assessment shows it is reasonably safe — also seeking court-approved monitors, ≥10% of compute for safety, and strict liability. First attempt to turn pre-release verification into a legal gate without any new statute.",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "status": "critical",
+    "strength": "high"
+  },
+  "multi_agent_rl_becomes_open_weights": {
+    "description": "Perplexity's Hydra 1 Flash (321B MoE, post-trained from GLM-5.3-Flash with asynchronous multi-agent RL over ~212B tokens on 1,000 GB300 GPUs in about five days) ships the weights, the message-board harness and the CLI under MIT. Top open-weight model on Vals AI Legal Research Bench v2 (55.77% at $0.09 vs the 47.60% at $0.23 base) — multi-agent RL now produces a checkpoint, not just a scaffold.",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "status": "strong",
+    "strength": "high"
+  },
+  "book_destruction_as_data_pipeline": {
+    "description": "Politico's 16 Dec report on Meta's secret Project Vellum: buy physical books in bulk, cut off the spines, scan up to 20 million volumes through ARC Document Solutions and Innodata, training the Muse Spark family. Purchase plus destruction is a deliberate copyright posture — lawful origin, no resale market — and parallels Anthropic Project Panama and Apple Project Borders.",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "status": "strong",
+    "strength": "medium"
+  },
+  "export_compliance_as_revocable_status": {
+    "description": "NVIDIA told Chinese customers it is suspending shipments of four export-compliant chips (L20, RTX Pro 5000, RTX Pro 6000D, RTX Pro 5500) and cancelled a $35B RTX Pro 5500 order book from ByteDance, Alibaba and Tencent, days after a 10-Q flagged possible export violations and amid scrutiny of Huang's Megaspeed ties. 'Export-compliant' has become a temporary, revocable status rather than a stable market signal.",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "status": "strong",
+    "strength": "high"
+  },
+  "quantitative_materials_tc_prediction": {
+    "description": "Cornell's GP-Tc (graphlet histograms over a century of superconductivity data) predicted PtPb3Bi would superconduct at 2.93 K; Princeton grew the crystal and measured 2.98 K — the first quantitative match between predicted and measured critical temperature. Four of 67 features (neighbour electron-affinity difference, distance) carried it, and a screen of ~185,000 structures surfaced >1,000 candidates above 10 K with no prior report.",
+    "first_seen": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "status": "strong",
+    "strength": "medium"
   }
 }
