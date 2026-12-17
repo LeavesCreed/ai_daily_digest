@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T23:20:00Z",
+  "generated_at": "2026-12-18T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "title": "AI Daily Digest - 2026-12-18",
+      "summary": {
+        "en": "Google launched Gemini Titanium, a frontier cybersecurity model it will only ship to vetted defenders: five external research groups used 48 hours of access to report more than 100 zero-days, and Google claims 92.2% on SEC-bench Pro and 99.2% on SRE-Bench at $6/$30 per million tokens. Anthropic published Claude Conjectures, a catalog of some 270 biology claims produced by Claude agents through 'genome gazing', backed by up to $100 million in grants, with preliminary lab evidence for four. House Democrats released an 'AI Bill of Rights' that puts mandatory, time-bound pre-deployment review of frontier models first. Anthropic is in early talks to borrow about $17 billion to buy Nvidia chips, the first deal from Nvidia's $500 billion financing platform. And Micron will spend $25 billion on its first US advanced packaging site for HBM in Marcy, New York, alongside a $600 million Wolfspeed agreement.",
+        "zh": "Google 发布 Gemini Titanium，一款只向经过审查的防御方开放的前沿网络安全模型：五家外部研究团队在 48 小时访问中上报了 100 多个零日漏洞，Google 称其在 SEC-bench Pro 得 92.2%、SRE-Bench 得 99.2%，定价每百万输入 6 美元、输出 30 美元。Anthropic 发布 Claude Conjectures：约 270 条由 Claude 智能体通过「genome gazing」产出的生物学猜想，配最高 1 亿美元资助，其中四条已有初步实验证据。众议院民主党发布「AI 权利法案」，把对前沿模型的强制、有时限的部署前审查列为第一条。Anthropic 洽谈借款约 170 亿美元购买英伟达芯片，将是英伟达 5000 亿美元融资平台的首单。美光将投资 250 亿美元在纽约州 Marcy 建其首个美国 HBM 先进封装厂，并签下 6 亿美元的 Wolfspeed 协议。"
+      },
+      "categories": [
+        "Models",
+        "Research",
+        "AI Safety",
+        "Infrastructure"
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Cybersecurity",
+        "Zero-day",
+        "Fairwind Beacon",
+        "CodeMender",
+        "Anthropic",
+        "Claude",
+        "Biology",
+        "Genomics",
+        "Science",
+        "Grants",
+        "US Congress",
+        "Jeffries",
+        "Regulation",
+        "Frontier Models",
+        "Federal Review",
+        "NVIDIA",
+        "Financing",
+        "Debt",
+        "GPU",
+        "Apollo",
+        "Blackstone",
+        "Goldman Sachs",
+        "Micron",
+        "HBM",
+        "Advanced Packaging",
+        "Wolfspeed",
+        "New York",
+        "Manufacturing",
+        "CHIPS"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-18.md",
+        "zh": "./content/daily_zh/2026-12-18.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Google Launches Gemini Titanium, a Frontier Cybersecurity Model Restricted to Vetted Defenders",
+          "summary": "Google's dedicated cyber model reported more than 100 zero-days in 48 hours of external testing and tops its security benchmarks, but is limited to vetted Fairwind Beacon partners.",
+          "category": "Models",
+          "tags": [
+            "Google",
+            "Gemini",
+            "Cybersecurity",
+            "Zero-day",
+            "Fairwind Beacon",
+            "CodeMender"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Anthropic Publishes Claude Conjectures: 270 Biology Claims and Up to $100 Million in Grants",
+          "summary": "An open catalog of about 270 biology conjectures from Claude agents comes with up to $100M in grants and preliminary lab evidence for four of them.",
+          "category": "Research",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Biology",
+            "Genomics",
+            "Science",
+            "Grants"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "House Democrats' \"AI Bill of Rights\" Puts Mandatory Pre-Deployment Review First",
+          "summary": "A ten-pillar framework from the incoming House majority makes mandatory, time-bound pre-deployment review of frontier models its first priority.",
+          "category": "AI Safety",
+          "tags": [
+            "US Congress",
+            "Jeffries",
+            "Regulation",
+            "Frontier Models",
+            "Federal Review"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Anthropic in Talks to Borrow About $17 Billion for Nvidia Chips, the First Deal From Nvidia's $500 Billion Financing Platform",
+          "summary": "Anthropic is in early talks for about $17B in debt to buy Nvidia chips, with Nvidia backstopping up to 25% of residual value — the first deal from its $500B platform.",
+          "category": "Infrastructure",
+          "tags": [
+            "Anthropic",
+            "NVIDIA",
+            "Financing",
+            "Debt",
+            "GPU",
+            "Apollo",
+            "Blackstone",
+            "Goldman Sachs"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Micron to Spend $25 Billion on Its First US Advanced Packaging Site for HBM in Marcy, New York",
+          "summary": "Micron's $25B Marcy site is the first US advanced packaging plant for HBM, paired with a $600M Wolfspeed materials agreement.",
+          "category": "Infrastructure",
+          "tags": [
+            "Micron",
+            "HBM",
+            "Advanced Packaging",
+            "Wolfspeed",
+            "New York",
+            "Manufacturing",
+            "CHIPS"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "AI Daily Digest - 2026-12-17",
