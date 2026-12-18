@@ -1,7 +1,128 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T07:20:00Z",
+  "generated_at": "2026-12-19T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "title": "AI Daily Digest - 2026-12-19",
+      "summary": {
+        "en": "Senate Democratic Leader Chuck Schumer said on Friday that putting guardrails on AI must be the highest priority of the new Democratic-controlled Congress, with legislation in its first six months. Mistral released two open-weight mixture-of-experts models, NemoChonk Nano (95B total, 7B active) and NemoChonk Flash (422B total, 24B active), distributed as magnet links. Meta put Muse Realtime Voice, a speech-to-speech model, on its Model API. Physical Intelligence's π1 robot foundation model, pre-trained with actions as a first-class modality, claims a physical task horizon of 6 min 53 s against 39 s for π0.7. And Trump said Amazon and Microsoft will be allowed to sign the White House Accord on Super Intelligence, joining six original signatories under a voluntary framework.",
+        "zh": "美国参议院民主党领袖舒默周五表示，为 AI 设定护栏必须成为新一届民主党掌控的国会的最高优先事项，并承诺在头六个月内立法。Mistral 通过磁力链接发布两款开源权重 MoE 模型 NemoChonk Nano（总参 95B、激活 7B）与 NemoChonk Flash（总参 422B、激活 24B）。Meta 在 Model API 上推出语音到语音模型 Muse Realtime Voice。Physical Intelligence 的 π1 机器人基础模型以「动作为一等模态」预训练，声称物理任务时长达 6 分 53 秒，上一代 π0.7 为 39 秒。特朗普表示将允许亚马逊与微软签署《Super Intelligence 白宫协议》，加入原有六家签署方，协议为自愿性质。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Multimodal",
+        "Robotics"
+      ],
+      "tags": [
+        "Chuck Schumer",
+        "US Congress",
+        "AI Regulation",
+        "Guardrails",
+        "Frontier Models",
+        "Cantwell",
+        "Mistral",
+        "NemoChonk",
+        "Mixture of Experts",
+        "Open Weights",
+        "MXFP4",
+        "Torrent",
+        "Meta",
+        "Muse Realtime Voice",
+        "Speech-to-Speech",
+        "Voice Agents",
+        "WebSocket",
+        "Physical Intelligence",
+        "π1",
+        "Robot Foundation Model",
+        "Action-Native Pretraining",
+        "Robotics",
+        "Series C",
+        "White House Accord",
+        "Super Intelligence",
+        "Amazon",
+        "Microsoft",
+        "Voluntary Commitments",
+        "US Policy"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-19.md",
+        "zh": "./content/daily_zh/2026-12-19.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Schumer Says AI Guardrails Will Be the New Congress's Highest Priority",
+          "summary": "Senate Democratic Leader Chuck Schumer says AI guardrails must be the highest priority of the new Congress and promises action in its first six months.",
+          "category": "AI Safety",
+          "tags": [
+            "Chuck Schumer",
+            "US Congress",
+            "AI Regulation",
+            "Guardrails",
+            "Frontier Models",
+            "Cantwell"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Mistral Ships NemoChonk Nano and Flash as Open Weights via Magnet Links",
+          "summary": "Two open-weight mixture-of-experts models, 95B/7B and 422B/24B active, released with no launch event and distributed only by magnet links.",
+          "category": "Models",
+          "tags": [
+            "Mistral",
+            "NemoChonk",
+            "Mixture of Experts",
+            "Open Weights",
+            "MXFP4",
+            "Torrent"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Meta Launches Muse Realtime Voice, a Speech-to-Speech Model on Its Model API",
+          "summary": "Meta puts a speech-to-speech model on its Model API over a single WebSocket, letting it hand reasoning and tool calls to the developer's own agent.",
+          "category": "Multimodal",
+          "tags": [
+            "Meta",
+            "Muse Realtime Voice",
+            "Speech-to-Speech",
+            "Voice Agents",
+            "WebSocket"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Physical Intelligence's π1 Robot Model Holds Tasks for Nearly Seven Minutes",
+          "summary": "π1 pretrains robot actions as a first-class modality and claims a 6 min 53 s physical task horizon, up from 39 s for π0.7 eight months ago.",
+          "category": "Robotics",
+          "tags": [
+            "Physical Intelligence",
+            "π1",
+            "Robot Foundation Model",
+            "Action-Native Pretraining",
+            "Robotics",
+            "Series C"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Trump Lets Amazon and Microsoft Sign the White House Accord on Super Intelligence",
+          "summary": "Amazon and Microsoft will join the six original signatories of the voluntary, non-binding White House Accord on Super Intelligence.",
+          "category": "AI Safety",
+          "tags": [
+            "White House Accord",
+            "Super Intelligence",
+            "Amazon",
+            "Microsoft",
+            "Voluntary Commitments",
+            "US Policy"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "AI Daily Digest - 2026-12-18",

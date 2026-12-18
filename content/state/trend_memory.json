@@ -440,9 +440,9 @@
     "note": "AI Kill Switch Act and White House 30-day pre-review framework advancing"
   },
   "ai_governance_enforcement_phase": {
-    "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports. December also added a federal track: a bipartisan Senate bill from Banks and Kim would let Commerce examine closed-source developers and issue a temporary cease-and-desist order against imminent national-security threats; the FT counted 181 state AI laws across 40 states in 2026, and South Korea launched its free national AI for All service.",
+    "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports. December also added a federal track: a bipartisan Senate bill from Banks and Kim would let Commerce examine closed-source developers and issue a temporary cease-and-desist order against imminent national-security threats; the FT counted 181 state AI laws across 40 states in 2026, and South Korea launched its free national AI for All service. Dec 18 adds the incoming Senate majority's stated top priority (AI guardrails, first six months) on top of the voluntary White House Accord expansion to eight firms.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-19",
     "status": "critical",
     "strength": "critical"
   },
@@ -3818,10 +3818,45 @@
     "strength": "strong"
   },
   "mandatory_predeployment_review_as_party_platform": {
-    "description": "The incoming House Democratic majority's 'AI Bill of Rights' puts a mandatory, time-bounded federal review before frontier model deployment as pillar one — covering nuclear, biological, chemical, recursive self-improvement and cyber capabilities, with independent audit, incident disclosure and the power to pause or shut down models — while Warner plans a 60-day Senate intelligence 'AI sprint'. Governing the edge of the frontier is moving from voluntary accord to a contested legislative gate.",
+    "description": "The incoming House Democratic majority's 'AI Bill of Rights' puts a mandatory, time-bounded federal review before frontier model deployment as pillar one — covering nuclear, biological, chemical, recursive self-improvement and cyber capabilities, with independent audit, incident disclosure and the power to pause or shut down models — while Warner plans a 60-day Senate intelligence 'AI sprint'. Governing the edge of the frontier is moving from voluntary accord to a contested legislative gate. Dec 18: Senate Democratic Leader Schumer said AI guardrails must be the new Congress's highest priority, with action in its first six months.",
     "first_seen": "2026-12-18",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "status": "strong",
     "strength": "strong"
+  },
+  "voice_agent_api_race": {
+    "description": "Speech-to-speech is becoming an API primitive across the three frontier vendors: Google shipped Gemini Live 1 and Gemini Live Duplex 1 on Dec 16, and Meta followed on Dec 17 with Muse Realtime Voice on its Model API (single WebSocket, automatic turn-taking, tool calls handed to the developer's agent). The competition is shifting from model quality to orchestration: who owns the turn loop and the tool hand-off.",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "robot_task_horizon_scaling": {
+    "description": "Physical Intelligence's π1 reports a physical task horizon of 6 min 53 s (50% progress threshold) against 39 s for π0.7 eight months earlier — about 10x in eight months. The recipe matters as much as the number: actions are pretrained as a first-class modality rather than attached to a VLM. Company-run eval, no independent replication, weights private.",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "critical",
+    "strength": "strong"
+  },
+  "open_weight_release_channel_divergence": {
+    "description": "Mistral released two open-weight MoE models (NemoChonk Nano 95B/7B, Flash 422B/24B) on Dec 17 with no launch event, no model card, and no benchmark — only magnet links. Release process itself is becoming a signal: hosted model card, API-only, or torrent-only.",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "emerging",
+    "strength": "medium"
+  },
+  "voluntary_accord_widening": {
+    "description": "Trump said Dec 16 that Amazon and Microsoft will sign the White House Accord on Super Intelligence, joining six original signatories (Google, Anthropic, Meta, NVIDIA, OpenAI, SpaceXSI) under a voluntary, non-binding pact with Dec 31 2026 / Jan 31 2027 milestones and external evaluator partnerships. The accord now covers most major US labs while House Democrats push mandatory pre-deployment review.",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "actions_as_first_class_pretraining_modality": {
+    "description": "π1 pre-trains robot actions alongside images, video and language (action-native multimodal pretraining), with an 8B VLM backbone plus a flow-matching generation expert producing actions and predicted frames. An alternative to bolting a controller onto an existing VLM.",
+    "first_seen": "2026-12-19",
+    "last_updated": "2026-12-19",
+    "status": "emerging",
+    "strength": "medium"
   }
 }
