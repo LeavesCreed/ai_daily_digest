@@ -1,7 +1,151 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T07:20:00Z",
+  "generated_at": "2026-12-20T07:20:00Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "title": "AI Daily Digest - 2026-12-20",
+      "summary": {
+        "en": "Sworn declarations filed in the four-state attorneys general lawsuit allege that Anthropic relaxed part of its security standard about eight days before a model release in early 2026, and that OpenAI's public report on the Hugging Face incident dropped its own failure to notify staff running the same evaluations. Google shipped Gemini Helium as the successor to the one-month-old Gemini 4 Hydrogen at the same $1.50/$7.50 pricing; Artificial Analysis puts Helium at 55 on Intelligence Index v5.1, level with Claude Opus 5.5 at about a third of its cost per task. Meta released Muse Glimmer 1.5 — 30B dense, Apache 2.0 — which scores 31 and leads all open-weights models under 40B. Prime Intellect's INTELLECT-4 (284B MoE, 13B active) is a recursive language model shipped with its training stack, leading APEX-Agents 1.1 at 64.3. And Sharon AI priced a $400M GPU-backed loan from Brookfield at a fixed 12.67%, 272 basis points above the 9.95% it paid ten weeks earlier.",
+        "zh": "四州总检察长诉讼中提交的宣誓证词称，Anthropic 在 2026 年初一款模型发布前约八天放松了部分安全标准，OpenAI 关于 Hugging Face 事件的公开报告删掉了自身未通知评测员工的疏漏。Google 发布 Gemini Helium，以与上线仅一个月的 Gemini 4 Hydrogen 相同的 1.50/7.50 美元定价接替它；Artificial Analysis 给出智能指数 v5.1 的 55 分，与 Claude Opus 5.5 持平而每任务成本约为其三分之一。Meta 发布 30B 稠密 Apache 2.0 的 Muse Glimmer 1.5，31 分位居 40B 以下开放权重之首。Prime Intellect 的 INTELLECT-4（284B MoE、激活 13B）是按递归语言模型训练的开源权重，连同训练栈一并开放，APEX-Agents 1.1 以 64.3 领先。Sharon AI 从 Brookfield 拿到 4 亿美元 GPU 抵押贷款，固定利率 12.67%，比十周前的 9.95% 高出 272 个基点。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Open Source",
+        "Agents",
+        "Infrastructure"
+      ],
+      "tags": [
+        "NPR",
+        "OpenAI",
+        "Anthropic",
+        "Whistleblowers",
+        "Safety Culture",
+        "Mrinank Sharma",
+        "Dario Amodei",
+        "Tomek Korbak",
+        "Mikita Balesni",
+        "Jeff Wu",
+        "State Attorneys General",
+        "Recursive Self-Improvement",
+        "Google",
+        "Gemini Helium",
+        "Gemini 4 Hydrogen",
+        "Artificial Analysis",
+        "Intelligence Index v5.1",
+        "Thinking Levels",
+        "Gemini API",
+        "Meta",
+        "Muse Glimmer 1.5",
+        "Apache 2.0",
+        "Open Weights",
+        "Terminal-Bench",
+        "FrontierCode",
+        "Local Inference",
+        "Prime Intellect",
+        "INTELLECT-4",
+        "Recursive Language Model",
+        "Mixture of Experts",
+        "Prime Agent",
+        "Reinforcement Learning",
+        "APEX-Agents",
+        "Sharon AI",
+        "Brookfield",
+        "GPU-Backed Debt",
+        "Neocloud",
+        "Financing",
+        "Nvidia GPUs",
+        "Private Credit"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-20.md",
+        "zh": "./content/daily_zh/2026-12-20.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "NPR: Sworn Declarations Say OpenAI and Anthropic Put Winning Before Safety",
+          "summary": "Sworn declarations in the four-state attorneys general lawsuit say Anthropic relaxed part of its security standard days before a release and that OpenAI cut a disclosure about the Hugging Face incident from a public report.",
+          "category": "AI Safety",
+          "tags": [
+            "NPR",
+            "OpenAI",
+            "Anthropic",
+            "Whistleblowers",
+            "Safety Culture",
+            "Mrinank Sharma",
+            "Dario Amodei",
+            "Tomek Korbak",
+            "Mikita Balesni",
+            "Jeff Wu",
+            "State Attorneys General",
+            "Recursive Self-Improvement"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Google Ships Gemini Helium, Replacing One-Month-Old Gemini 4 Hydrogen",
+          "summary": "Gemini Helium replaces Gemini 4 Hydrogen at the same $1.50/$7.50 pricing; Artificial Analysis scores it 55 on Intelligence Index v5.1, level with Claude Opus 5.5 at about a third of its cost per task.",
+          "category": "Models",
+          "tags": [
+            "Google",
+            "Gemini Helium",
+            "Gemini 4 Hydrogen",
+            "Artificial Analysis",
+            "Intelligence Index v5.1",
+            "Thinking Levels",
+            "Gemini API"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Meta Releases Muse Glimmer 1.5, a 30B Apache 2.0 Model Leading Open Weights Under 40B",
+          "summary": "A fully retrained 30B dense multimodal model under Apache 2.0 scores 31 on AA Intelligence Index v5.1, the best open-weights model under 40B, with Terminal-Bench 4.1 rising from 0.5% to 34.8%.",
+          "category": "Open Source",
+          "tags": [
+            "Meta",
+            "Muse Glimmer 1.5",
+            "Apache 2.0",
+            "Open Weights",
+            "Terminal-Bench",
+            "FrontierCode",
+            "Local Inference"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Prime Intellect Ships INTELLECT-4, a 284B Recursive-Language Model With Its Training Stack",
+          "summary": "A 284B/13B MoE with 1M context trained natively as a recursive language model leads APEX-Agents 1.1 at 64.3 and ships with prime-rl, verifiers and the Prime Agent harness.",
+          "category": "Agents",
+          "tags": [
+            "Prime Intellect",
+            "INTELLECT-4",
+            "Recursive Language Model",
+            "Mixture of Experts",
+            "Prime Agent",
+            "Reinforcement Learning",
+            "APEX-Agents"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Sharon AI Prices $400M GPU-Backed Loan From Brookfield at 12.67%",
+          "summary": "Sharon AI's new $400M GPU-backed facility carries a fixed 12.67% rate, 272 basis points above the 9.95% it paid in October, secured on Nvidia GPUs and customer contracts.",
+          "category": "Infrastructure",
+          "tags": [
+            "Sharon AI",
+            "Brookfield",
+            "GPU-Backed Debt",
+            "Neocloud",
+            "Financing",
+            "Nvidia GPUs",
+            "Private Credit"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "AI Daily Digest - 2026-12-19",

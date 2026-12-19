@@ -2789,9 +2789,9 @@
     "strength": "strong"
   },
   "per_task_cost_replaces_per_token_price": {
-    "description": "List price per million tokens increasingly misleads because token compression and reasoning effort dominate real spend. GPT-6.3 Astra holds $8/$40 while beating Claude Fable 5.2 on Terminal-Bench 4.1 at about $4.40 versus $49.98 per task, and cuts hour-long video QA from $5.11 to $0.26 per answer. Buyers now compare dollars per solved task, which is also why a cheaper-per-token model can lose a deal and why OpenAI's flat pricing failed to protect premium revenue.",
+    "description": "List price per million tokens increasingly misleads because token compression and reasoning effort dominate real spend. GPT-6.3 Astra holds $8/$40 while beating Claude Fable 5.2 on Terminal-Bench 4.1 at about $4.40 versus $49.98 per task, and cuts hour-long video QA from $5.11 to $0.26 per answer. Buyers now compare dollars per solved task, which is also why a cheaper-per-token model can lose a deal and why OpenAI's flat pricing failed to protect premium revenue. On Dec 18 Gemini Helium (xhigh) matched Claude Opus 5.5 on Intelligence Index v5.1 at about 32% of its cost per task, on the same list price as the model it replaced.",
     "first_seen": "2026-11-18",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-20",
     "status": "strong",
     "strength": "strong"
   },
@@ -3858,5 +3858,40 @@
     "last_updated": "2026-12-19",
     "status": "emerging",
     "strength": "medium"
+  },
+  "safety_commitment_as_legal_evidence": {
+    "description": "Sworn declarations in the four-state attorneys general suit put date-stamped internal documents on the record: Anthropic relaxed part of a security standard about eight days before a 2026 model release, Dario Amodei wrote that Opus 4 'barely managed' its security standard and that it was read 'in the direction of easier to meet', and OpenAI's public report on the Hugging Face incident dropped its own failure to notify staff running the same evaluations. Safety commitments become discoverable evidence rather than marketing copy.",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "execution_tier_monthly_turnover": {
+    "description": "Google replaced Gemini 4 Hydrogen with Gemini Helium on Dec 18, one month after Hydrogen's Nov 12 launch, at an identical $1.50/$7.50 rate card; Artificial Analysis puts Helium (xhigh) at 55 on Intelligence Index v5.1, level with Claude Opus 5.5 (max, 55) at about 32% of its cost per task. The everyday execution tier now turns over roughly monthly and is priced flat while capability climbs.",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "small_open_weights_agentic_floor": {
+    "description": "Meta's Muse Glimmer 1.5 (30B dense, Apache 2.0) scores 31 on Intelligence Index v5.1, the best open-weights model under 40B and ahead of 1.02T-1.05T models like MiMo-V2.6-Pro and Mistral Large 4, with Terminal-Bench 4.1 jumping from 0.5% to 34.8%. The trade-off is abstention: it declines 51% of questions (from 5%), cutting hallucination from 84% to 34% while omniscience accuracy falls from 28% to 21%.",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "harness_weights_and_rl_stack_as_one_release": {
+    "description": "Prime Intellect shipped INTELLECT-4 (284B MoE, 13B active, 1M context, recursive language model) with the harness it was co-designed for (Prime Agent), the RL stack (prime-rl, verifiers) and training recipes; it leads APEX-Agents 1.1 at 64.3 while trailing on DeepSWE. Releasing the reproducible stack, not just the weights, is becoming the open-agentic-post-training standard.",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "gpu_backed_debt_repricing_single_borrower": {
+    "description": "Sharon AI priced a $400M Brookfield GPU-backed facility at a fixed 12.67%, 272 bp above the 9.95% it paid on a ~$356M facility announced Oct 1 - same borrower, same collateral type, ten weeks apart. The repricing of GPU collateral now shows up in a single borrower's own term sheet, not only in index-level spreads.",
+    "first_seen": "2026-12-20",
+    "last_updated": "2026-12-20",
+    "status": "strong",
+    "strength": "strong"
   }
 }
