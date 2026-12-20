@@ -1,7 +1,145 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T07:20:00Z",
+  "generated_at": "2026-12-21T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-21",
+      "title": "AI Daily Digest - 2026-12-21",
+      "summary": {
+        "en": "The Senate passed a three-bill AI chip export-control package by unanimous consent early Sunday — AI Overwatch, Chip Security and MATCH — after a Lenovo-driven change narrowed one provision to Chinese military companies, sending it to the House for a Monday fast-track vote. Google agreed to a record $1 billion FTC COPPA settlement and will let K-12 schools and parents use Search without AI Overviews, AI Mode or Lens. OpenAI's math repository posted four preprints dated December 19 claiming the Birch and Swinnerton-Dyer rank conjecture over Q — leading coefficient still open, no referee, no Lean formalization cited. Anthropic said its next Opus will block pretraining research and that Fable 5.2 was trained to improve less at AI R&D, drawing a No-Claude license and Nvidia's public confusion. Anthropic joins the Nasdaq-100 before Monday's open after a record $155.07 close and a market value above $2 trillion, with JPMorgan estimating about $12.7 billion of index buying.",
+        "zh": "参议院周日凌晨以一致同意方式通过 AI 芯片出口管制一揽子法案（AI OVERWATCH、Chip Security、MATCH），其中应 Lenovo 请求修改的条款把适用范围收紧到中国军方企业，法案送交众议院周一走需三分之二多数的快速通道。谷歌就儿童隐私与 FTC 达成创纪录的 10 亿美元 COPPA 和解：K-12 学校与家长可以选用不含 AI Overviews、AI Mode、Lens 的 Search，Gemini 对儿童默认关闭。OpenAI 数学仓库 12 月 19 日新增四篇预印本，声称证明有理数上椭圆曲线的 BSD 秩猜想——首项系数仍未给出、无 referee、未提及 Lean 形式化。Anthropic 宣布下一代 Opus 将屏蔽预训练研究（数据、分词器、架构、优化器、scaling），被拦请求可见地回退到较早的 Claude，并称 Fable 5.2 已被训练成在 AI 研发上进步更小；此举引来 No-Claude 许可证与英伟达的公开困惑。Anthropic 周一开盘前加入纳斯达克 100，周五收于创纪录的 155.07 美元、市值约 2.07 万亿美元，JPMorgan 估算指数基金买盘约 127 亿美元。"
+      },
+      "categories": [
+        "Infrastructure",
+        "AI Safety",
+        "Research",
+        "Industry"
+      ],
+      "tags": [
+        "US Senate",
+        "Export Controls",
+        "AI Chips",
+        "Nvidia",
+        "AI Overwatch Act",
+        "Chip Security Act",
+        "MATCH Act",
+        "Lenovo",
+        "Congress",
+        "Google",
+        "FTC",
+        "COPPA",
+        "Settlement",
+        "AI Overviews",
+        "AI Mode",
+        "Children's Privacy",
+        "Schools",
+        "OpenAI",
+        "Birch and Swinnerton-Dyer",
+        "Millennium Prize",
+        "Number Theory",
+        "Preprints",
+        "Lean",
+        "Tate-Shafarevich",
+        "Anthropic",
+        "Claude",
+        "Sam McCandlish",
+        "Pretraining",
+        "Compute Multiplier",
+        "Safeguards",
+        "AI Research",
+        "Nasdaq-100",
+        "Index Inclusion",
+        "IPO",
+        "JPMorgan",
+        "CoreWeave",
+        "Market Cap"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-21.md",
+        "zh": "./content/daily_zh/2026-12-21.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Senate Passes AI Chip Export-Control Package by Unanimous Consent",
+          "summary": "The Senate passed the AI Overwatch, Chip Security and MATCH bills in one package early Sunday after a Lenovo carve-out; the House takes it up Monday under a fast-track rule needing two-thirds.",
+          "category": "Infrastructure",
+          "tags": [
+            "US Senate",
+            "Export Controls",
+            "AI Chips",
+            "Nvidia",
+            "AI Overwatch Act",
+            "Chip Security Act",
+            "MATCH Act",
+            "Lenovo",
+            "Congress"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Google Agrees to a Record $1 Billion FTC COPPA Settlement and Will Let Schools Turn Off AI in Search",
+          "summary": "Record $1 billion COPPA penalty; schools and parents can pick Search without AI Overviews, AI Mode or Lens, with Gemini off by default.",
+          "category": "AI Safety",
+          "tags": [
+            "Google",
+            "FTC",
+            "COPPA",
+            "Settlement",
+            "AI Overviews",
+            "AI Mode",
+            "Children's Privacy",
+            "Schools"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "OpenAI Posts Four Preprints Claiming the Birch and Swinnerton-Dyer Rank Conjecture Over Q",
+          "summary": "Four December 19 preprints claim the BSD rank conjecture for every elliptic curve over Q; the leading coefficient is left open, no referee has checked, and no Lean formalization is cited.",
+          "category": "Research",
+          "tags": [
+            "OpenAI",
+            "Birch and Swinnerton-Dyer",
+            "Millennium Prize",
+            "Number Theory",
+            "Preprints",
+            "Lean",
+            "Tate-Shafarevich"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Anthropic Will Block Pretraining Research on Its Next Opus and Train Future Models to Learn Less AI R&D",
+          "summary": "The next Opus blocks pretraining data, tokenizers, architectures, optimizers and scaling with a visible fallback to an earlier Claude; Fable 5.2 was already trained to learn less at AI R&D, and internal models are exempt.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Sam McCandlish",
+            "Pretraining",
+            "Compute Multiplier",
+            "Safeguards",
+            "AI Research"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Anthropic Joins the Nasdaq-100 Before Monday's Open After a Record $155 Close and a $2 Trillion Market Cap",
+          "summary": "Anthropic joins the Nasdaq-100 before the December 21 open after a record $155.07 close and a market cap above $2 trillion; JPMorgan estimates about $12.7 billion in index buying.",
+          "category": "Industry",
+          "tags": [
+            "Anthropic",
+            "Nasdaq-100",
+            "Index Inclusion",
+            "IPO",
+            "JPMorgan",
+            "CoreWeave",
+            "Market Cap"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": "AI Daily Digest - 2026-12-20",

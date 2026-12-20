@@ -442,7 +442,7 @@
   "ai_governance_enforcement_phase": {
     "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports. December also added a federal track: a bipartisan Senate bill from Banks and Kim would let Commerce examine closed-source developers and issue a temporary cease-and-desist order against imminent national-security threats; the FT counted 181 state AI laws across 40 states in 2026, and South Korea launched its free national AI for All service. Dec 18 adds the incoming Senate majority's stated top priority (AI guardrails, first six months) on top of the voluntary White House Accord expansion to eight firms.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-21",
     "status": "critical",
     "strength": "critical"
   },
@@ -2057,7 +2057,7 @@
   },
   "verification_capacity_as_bottleneck": {
     "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them. The Winter 2026 FLI index adds that even at leading labs external evaluation is not fully independent, with developers reviewing external findings before publication.",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-21",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3891,6 +3891,48 @@
     "description": "Sharon AI priced a $400M Brookfield GPU-backed facility at a fixed 12.67%, 272 bp above the 9.95% it paid on a ~$356M facility announced Oct 1 - same borrower, same collateral type, ten weeks apart. The repricing of GPU collateral now shows up in a single borrower's own term sheet, not only in index-level spreads.",
     "first_seen": "2026-12-20",
     "last_updated": "2026-12-20",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "chip_export_controls_codified_into_statute": {
+    "description": "The Senate passed the AI Overwatch Act, Chip Security Act and MATCH Act as one package by unanimous consent (Dec 20, 2026), moving licensing out of Commerce's case-by-case discretion into statute and giving Congress a formal role in export decisions. A Lenovo-requested change narrowed the AI Overwatch provision to Chinese military companies, showing a single company can rewrite a clause late in the process; the House was to take it up Monday under a two-thirds fast-track rule.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "ai_defaults_for_minors_becoming_legal_liability": {
+    "description": "Google's record $1B FTC COPPA settlement (Dec 16, 2026) makes 'AI off by default for children' an enforceable expectation: K-12 schools and parents can pick a Search without AI Overviews, AI Mode or Lens, Gemini is off by default, children's Gemini data must be deleted and a 10-year compliance programme applies. Default-on AI for under-13 users is now framed as unfair under a 1998 children's privacy law, a template for challenging defaults in school software.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "lab_self_capability_limits_by_terms": {
+    "description": "Anthropic will block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) on its next Opus with a visible fallback to an earlier Claude, and trained Fable 5.2 to learn less at LLM R&D — internal research models exempt. The June 2026 silent safeguard is admitted as the wrong choice. Pushback: the dumpclaude.com campaign, the MITNC-1.0 'No Claude' licence, and Jensen Huang's Dec 20 comment that the restrictions left Nvidia confused.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "math_lab_claims_outrun_refereeing": {
+    "description": "OpenAI's math repository posted four preprints (Dec 19, 2026) claiming the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over Q, a Riemann hypothesis for those curves and their symmetric powers, finiteness of Tate-Shafarevich groups, and a Tate conjecture in positive characteristic. The repo itself leaves the leading coefficient open in general, names no human authors, cites no Lean formalization for the batch; no referee, journal, independent number theorist or Clay statement exists.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "free_float_mechanics_and_nasdaq100_inclusion": {
+    "description": "Anthropic (ANT) joins the Nasdaq-100 before the Dec 21, 2026 open under the fast-entry rule after a record $155.07 close (+12.8%) and a market value above $2.07T. JPMorgan estimates about 153M shares (~$12.7B) of index buying, but the three-times-free-float rule caps the weight near 2.4%; a 303M-share lock-up expired the same week, next unlock Jan 5. CoreWeave leaves the index.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "prefix_cache_thrashing_admission_control": {
+    "description": "arXiv:2612.29390 shows SGLang/vLLM under FCFS enter persistent KV-cache thrashing above all-miss throughput: a one-minute 200-session surge gave 20.8-35.4x median session latency in 30/30 runs; the stability threshold equals all-miss capacity in an FCFS/LRU model; bounding concurrent sessions (lossless queuing or shedding) prevented collapse 30/30; load-aware escape routing without per-replica caps cascaded to 4/4 A100 replicas.",
+    "first_seen": "2026-12-21",
+    "last_updated": "2026-12-21",
     "status": "strong",
     "strength": "strong"
   }

@@ -448,14 +448,15 @@
     "last_seen": "2026-07-30"
   },
   "Alphabet": {
-    "appearances": 1,
+    "appearances": 2,
     "count": 6,
     "dates": [
-      "2026-09-21"
+      "2026-09-21",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-08",
-    "mention_count": 1,
-    "mentions": 1
+    "last_seen": "2026-12-21",
+    "mention_count": 2,
+    "mentions": 2
   },
   "Amazon": {
     "appearances": 5,
@@ -532,7 +533,7 @@
     "last_seen": "2026-09-02"
   },
   "Anthropic": {
-    "appearances": 21,
+    "appearances": 22,
     "dates": [
       "2026-09-29",
       "2026-10-01",
@@ -554,11 +555,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-15",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-17",
-    "mention_count": 35,
-    "mentions": 31,
+    "last_seen": "2026-12-21",
+    "mention_count": 36,
+    "mentions": 32,
     "note": "Closed-model lab; shipped Claude Fable 5.2 and Mythos 5.2 with a 20% price cut ahead of its listing",
     "description": "prospectus discloses models crossed its own recursive self-improvement safety threshold",
     "count": 14
@@ -1205,14 +1207,15 @@
     "mentions": 1
   },
   "Claude": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-10-08",
-      "2026-10-18"
+      "2026-10-18",
+      "2026-12-21"
     ],
-    "last_seen": "2026-11-29",
-    "mention_count": 3,
-    "mentions": 2,
+    "last_seen": "2026-12-21",
+    "mention_count": 4,
+    "mentions": 3,
     "note": "Solved the 25-year NIST curve seed question in under 30 minutes per Anthropic's Frontier Red Team",
     "count": 3
   },
@@ -1274,15 +1277,17 @@
     "last_seen": "2026-08-19"
   },
   "Claude Opus 5.5": {
-    "appearances": 3,
+    "appearances": 4,
     "dates": [
       "2026-09-22",
       "2026-12-06",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-10",
-    "mention_count": 2,
-    "count": 4
+    "last_seen": "2026-12-21",
+    "mention_count": 3,
+    "count": 4,
+    "mentions": 1
   },
   "Claude Science": {
     "dates": [
@@ -1406,13 +1411,14 @@
     "mention_count": 2
   },
   "Congress": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-21"
     ],
-    "last_seen": "2026-11-20",
-    "mention_count": 1,
-    "mentions": 1,
+    "last_seen": "2026-12-21",
+    "mention_count": 2,
+    "mentions": 2,
     "count": 1
   },
   "ConnectWise": {
@@ -1485,17 +1491,18 @@
     "last_seen": "2026-07-29"
   },
   "CoreWeave": {
-    "appearances": 4,
+    "appearances": 5,
     "count": 2,
     "dates": [
       "2026-10-22",
       "2026-10-25",
       "2026-10-26",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 5,
-    "mentions": 4
+    "last_seen": "2026-12-21",
+    "mention_count": 6,
+    "mentions": 5
   },
   "CrowdStrike": {
     "appearances": 2,
@@ -2049,15 +2056,16 @@
     "last_seen": "2026-12-06"
   },
   "FTC": {
-    "appearances": 2,
+    "appearances": 3,
     "count": 3,
     "dates": [
       "2026-10-02",
-      "2026-10-03"
+      "2026-10-03",
+      "2026-12-21"
     ],
-    "last_seen": "2026-10-03",
-    "mention_count": 3,
-    "mentions": 1
+    "last_seen": "2026-12-21",
+    "mention_count": 4,
+    "mentions": 2
   },
   "Faculty": {
     "dates": [
@@ -2525,7 +2533,7 @@
     "count": 2
   },
   "Google": {
-    "appearances": 15,
+    "appearances": 16,
     "count": 15,
     "dates": [
       "2026-09-21",
@@ -2542,11 +2550,12 @@
       "2026-11-10",
       "2026-11-19",
       "2026-12-11",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-17",
-    "mention_count": 18,
-    "mentions": 13,
+    "last_seen": "2026-12-21",
+    "mention_count": 19,
+    "mentions": 14,
     "description": "reported TPU buyer OpenAI; TPU v8 8t/8i co-designed with Broadcom",
     "note": "Added TPU 8tx with hardware-enforced confidential computing and dual-chip TPU 8i Max"
   },
@@ -2808,14 +2817,15 @@
     "mention_count": 1
   },
   "Hilton": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-09-20"
+      "2026-09-20",
+      "2026-12-21"
     ],
     "first_seen": "2026-09-20",
-    "last_seen": "2026-09-20",
-    "mention_count": 1,
-    "mentions": 1,
+    "last_seen": "2026-12-21",
+    "mention_count": 2,
+    "mentions": 2,
     "note": "gubernatorial candidate declined to commit to Newsom's new AI safety guidelines"
   },
   "Hon Hai": {
@@ -3111,16 +3121,17 @@
     "mentions": 1
   },
   "Jensen Huang": {
-    "appearances": 3,
+    "appearances": 4,
     "count": 4,
     "dates": [
       "2026-09-30",
       "2026-12-09",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-17",
-    "mention_count": 4,
-    "mentions": 3,
+    "last_seen": "2026-12-21",
+    "mention_count": 5,
+    "mentions": 4,
     "description": "resigned as president, CEO and director effective immediately; 33 years at company"
   },
   "Jesse Vincent": {
@@ -3343,11 +3354,12 @@
     "count": 4,
     "dates": [
       "2026-10-08",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-06",
-    "mention_count": 3,
-    "mentions": 1,
+    "last_seen": "2026-12-21",
+    "mention_count": 4,
+    "mentions": 2,
     "description": "Proof assistant whose kernel and FRO endorsed the certification of the Riemann proof"
   },
   "Lean Theorem Prover": {
@@ -3884,8 +3896,8 @@
   },
   "Millennium Prize": {
     "appearances": 1,
-    "count": 1,
-    "last_seen": "2026-09-09",
+    "count": 2,
+    "last_seen": "2026-12-21",
     "mention_count": 1
   },
   "Mineflayer": {
@@ -4577,11 +4589,12 @@
       "2026-09-22",
       "2026-09-28",
       "2026-10-03",
-      "2026-10-07"
+      "2026-10-07",
+      "2026-12-21"
     ],
-    "last_seen": "2026-11-21",
-    "mention_count": 8,
-    "mentions": 4,
+    "last_seen": "2026-12-21",
+    "mention_count": 9,
+    "mentions": 5,
     "description": "invested $3B in Meta equity offering and widened Muse collaboration"
   },
   "Nvidia Open Secure AI Alliance": {
@@ -4623,7 +4636,7 @@
     "mentions": 1
   },
   "OpenAI": {
-    "appearances": 19,
+    "appearances": 20,
     "dates": [
       "2026-10-01",
       "2026-10-02",
@@ -4643,11 +4656,12 @@
       "2026-12-10",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-17",
-    "mention_count": 34,
-    "mentions": 33,
+    "last_seen": "2026-12-21",
+    "mention_count": 35,
+    "mentions": 34,
     "count": 14,
     "description": "launched ChatGPT Wallet Nov 13 with Amex, Mastercard and Visa"
   },
@@ -6351,14 +6365,15 @@
     "mentions": 1
   },
   "US Senate": {
-    "appearances": 2,
+    "appearances": 3,
     "dates": [
       "2026-10-01",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-11",
-    "mention_count": 2,
-    "mentions": 1
+    "last_seen": "2026-12-21",
+    "mention_count": 3,
+    "mentions": 2
   },
   "US-China AI dialogue": {
     "count": 1,
@@ -7343,13 +7358,14 @@
   "Megaspeed": {
     "count": 4,
     "description": "Singapore cloud company at center of Nvidia export allegations; no public finding of wrongdoing",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-21",
     "appearances": 2,
     "dates": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "mention_count": 2,
-    "mentions": 2
+    "mention_count": 3,
+    "mentions": 3
   },
   "Marco Rubio": {
     "count": 1,
@@ -10351,13 +10367,14 @@
     "mentions": 1
   },
   "COPPA": {
-    "appearances": 1,
+    "appearances": 2,
     "dates": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
-    "last_seen": "2026-12-17",
-    "mention_count": 1,
-    "mentions": 1
+    "last_seen": "2026-12-21",
+    "mention_count": 2,
+    "mentions": 2
   },
   "Hydra 1 Flash": {
     "appearances": 1,
@@ -10682,5 +10699,274 @@
     "Codex",
     "figma",
     "notion"
+  ],
+  "AI Overwatch Act": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Chip Security Act": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "MATCH Act": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Lenovo": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "AI Overviews": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "AI Mode": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Guided Learning": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Birch and Swinnerton-Dyer": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Tate-Shafarevich": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Sam McCandlish": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Fable 5.2": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "dumpclaude.com": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "MITNC-1.0": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Nasdaq-100": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "JPMorgan": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "General Motors": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Kimberly-Clark": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Medline": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Alnylam": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "DexCom": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Microchip Technology": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "Old Dominion Freight Line": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "google/GNM": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "GNM Head": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "GNM Prediction": {
+    "appearances": 1,
+    "dates": [
+      "2026-12-21"
+    ],
+    "last_seen": "2026-12-21",
+    "mention_count": 1,
+    "mentions": 1
+  },
+  "2026-12-21": [
+    "US Senate",
+    "Congress",
+    "AI Overwatch Act",
+    "Chip Security Act",
+    "MATCH Act",
+    "Lenovo",
+    "Nvidia",
+    "Jensen Huang",
+    "Megaspeed",
+    "Google",
+    "Alphabet",
+    "FTC",
+    "COPPA",
+    "AI Overviews",
+    "AI Mode",
+    "Guided Learning",
+    "OpenAI",
+    "Birch and Swinnerton-Dyer",
+    "Tate-Shafarevich",
+    "Millennium Prize",
+    "Lean",
+    "Sam McCandlish",
+    "Anthropic",
+    "Claude",
+    "Claude Opus 5.5",
+    "Fable 5.2",
+    "dumpclaude.com",
+    "MITNC-1.0",
+    "Nasdaq-100",
+    "JPMorgan",
+    "CoreWeave",
+    "General Motors",
+    "Hilton",
+    "Kimberly-Clark",
+    "Medline",
+    "Alnylam",
+    "DexCom",
+    "Microchip Technology",
+    "Old Dominion Freight Line",
+    "google/GNM",
+    "GNM Head",
+    "GNM Prediction"
   ]
 }
