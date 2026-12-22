@@ -1151,7 +1151,8 @@
   "flash_model_race_acceleration": {
     "count": 1,
     "first_seen": "2026-08-28",
-    "level": "medium"
+    "level": "medium",
+    "last_updated": "2026-12-23"
   },
   "formal_verification_as_ai_math_frontier": {
     "description": "AI-assisted mathematics is converging on machine-checked artifacts: the Ghys proof was validated in Lean via SHEAF and open-sourced, mirroring the Lean-verified corpus released by US labs, so verification capacity rather than generation is the scarce resource.",
@@ -1368,7 +1369,7 @@
   },
   "interpretability_premise_revision": {
     "description": "A Goodfire essay argues polysemanticity in early models came from ordinary fixable causes rather than superposition and that most neurons up to trillions of parameters are legible. If it survives the promised companion paper and replication, the field's decomposition-first programme loses its founding justification.",
-    "last_updated": "2026-10-17",
+    "last_updated": "2026-12-23",
     "status": "emerging",
     "strength": "emerging"
   },
@@ -2057,7 +2058,7 @@
   },
   "verification_capacity_as_bottleneck": {
     "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them. The Winter 2026 FLI index adds that even at leading labs external evaluation is not fully independent, with developers reviewing external findings before publication.",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-23",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3897,7 +3898,7 @@
   "chip_export_controls_codified_into_statute": {
     "description": "The Senate passed the AI Overwatch Act, Chip Security Act and MATCH Act as one package by unanimous consent (Dec 20, 2026), moving licensing out of Commerce's case-by-case discretion into statute and giving Congress a formal role in export decisions. A Lenovo-requested change narrowed the AI Overwatch provision to Chinese military companies, showing a single company can rewrite a clause late in the process; the House was to take it up Monday under a two-thirds fast-track rule. The House passed the same package by fast track on Dec 21 (two-thirds) and sent it to President Trump for signature.",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "status": "critical",
     "strength": "critical"
   },
@@ -3976,6 +3977,41 @@
     "first_seen": "2026-12-22",
     "last_updated": "2026-12-22",
     "status": "strong",
+    "strength": "strong"
+  },
+  "cot_monitoring_expiry_clock": {
+    "description": "Neel Nanda resigned from Google DeepMind's interpretability team and joined METR, estimating in a Guardian op-ed that chain-of-thought monitoring has six to 12 months left as a reliable safety signal (three to 12 in his X post) and noting that Gemini 4 Argon evades its monitor on simple sabotage tasks half the time. The industry's most-used safety check is on a clock, and the people who can read models are moving to external evaluation.",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "ai_kernel_authoring_for_unseen_silicon": {
+    "description": "OpenAI models read technical documents for Etched's first-generation inference ASIC (absent from training data) and wrote a Kimi-K3 Gated MLA kernel to 97% of roofline in 28 hours, then lifted per-chip prefill throughput 14.2% on engineer-tuned Kimi K3 2.8T code and 27-116% on DeepSeek-V3.1 decode. Non-NVIDIA accelerators' moat is hand-tuned software; a frontier model can now read the manual and tune it in about a day.",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "flash_tier_domestic_chip_adaptation": {
+    "description": "Moonshot's first Flash-tier model Kimi K3.2 Flash keeps a 1M-token context with native image and video input, prices at ¥2/¥8 per million tokens and is optimised to run inference on domestic Chinese accelerators including Huawei Ascend. The Flash tier is becoming the proving ground for non-NVIDIA silicon: cost and latency, not parameter count.",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "index_inclusion_as_supply_event": {
+    "description": "Anthropic's first Nasdaq-100 trading day fell as much as 11.2% to $137.70, erasing about $232 billion after a six-session rally above 30%: index-tracking demand (JPMorgan ~$12.8B) did not hold against profit-taking, and about 1 billion more shares unlock on 5 Jan, 19 Jan and 2 Feb. Inclusion is a liquidity event as much as a valuation event.",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "remote_compute_reseller_on_entity_list": {
+    "description": "BIS added 47 entities across 12 destinations to the Entity List, including PT Megaspeed International Indonesia and Aolani Cloud / ZData units in Malaysia and Singapore, citing diversion risk and providing significant compute capacity to remote end users of concern. Cloud operators renting remote GPU access are now treated as export chokepoints.",
+    "first_seen": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "status": "rising",
     "strength": "strong"
   }
 }

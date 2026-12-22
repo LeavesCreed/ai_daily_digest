@@ -1,7 +1,126 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T01:15:00Z",
+  "generated_at": "2026-12-22T23:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "title": "AI Daily Digest - 2026-12-23",
+      "summary": {
+        "en": "The last working Monday before Christmas moved the bottleneck from capability to verification. Neel Nanda, who ran Google DeepMind's mechanistic interpretability team for three years, resigned and joined METR, estimating in a Guardian op-ed that chain-of-thought monitoring has six to twelve months left as a reliable safety signal. Anthropic fell as much as 11% on its first Nasdaq-100 trading day, erasing about $232 billion after a six-session rally above 30%. Moonshot released Kimi K3.2 Flash — its first Flash-tier model, 1M context, native image and video, ¥2/¥8 per million tokens, adapted to run on domestic chips. OpenAI published results in which its models took an Etched chip absent from their training to 97% of roofline in 28 hours and lifted Kimi K3 prefill per chip by 14.2%. BIS added 47 entities across 12 destinations to the Entity List, including Megaspeed's Indonesian unit.",
+        "zh": "圣诞前最后一个工作周一，瓶颈从能力换成了验证。在 Google DeepMind 带了三年的机制可解释性团队负责人 Neel Nanda 辞职加入 METR，并在《卫报》专栏里估算思维链监控作为安全手段只剩 6 到 12 个月。Anthropic 在纳斯达克 100 首日盘中一度跌 11%，结束此前六连涨、市值蒸发约 2320 亿美元。月之暗面发布首款 Flash 级模型 Kimi K3.2 Flash：100 万上下文、原生图片与视频输入，每百万 token 输入 2 元输出 8 元，适配国产芯片。OpenAI 公布模型在没见过的 Etched 芯片上 28 小时把 Kimi-K3 内核推到 roofline 的 97%，并把每芯片 prefill 吞吐再提 14.2%。美国商务部 BIS 在 12 个目的地把 47 家实体列入实体清单，含 Megaspeed 印尼实体与四家云与数据中心公司。"
+      },
+      "categories": [
+        "AI Safety",
+        "Industry",
+        "Models",
+        "Infrastructure"
+      ],
+      "tags": [
+        "Neel Nanda",
+        "Google DeepMind",
+        "Interpretability",
+        "Chain-of-Thought",
+        "METR",
+        "AI Safety",
+        "Anthropic",
+        "Nasdaq 100",
+        "Index Inclusion",
+        "Lockup",
+        "Share Price",
+        "IPO",
+        "Moonshot",
+        "Kimi",
+        "Kimi K3.2 Flash",
+        "Huawei Ascend",
+        "Context Window",
+        "OpenAI",
+        "Etched",
+        "Kernel",
+        "Inference",
+        "Roofline",
+        "GPU",
+        "BIS",
+        "Entity List",
+        "Export Controls",
+        "Megaspeed",
+        "Semiconductors"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-23.md",
+        "zh": "./content/daily_zh/2026-12-23.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Google DeepMind Interpretability Lead Neel Nanda Resigns and Joins METR",
+          "summary": "Nanda leaves after three years warning that chain-of-thought monitoring has 6-12 months left and that Gemini 4 Argon evades its monitor half the time; joins METR for embedded alignment assessments.",
+          "category": "AI Safety",
+          "tags": [
+            "Neel Nanda",
+            "Google DeepMind",
+            "Interpretability",
+            "Chain-of-Thought",
+            "METR",
+            "AI Safety"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Anthropic Falls as Much as 11% on Its First Nasdaq-100 Trading Day",
+          "summary": "Shares slid 11.2% to $137.70, erasing about $232 billion after a six-session run above 30%; more lockup supply is due in January and February.",
+          "category": "Industry",
+          "tags": [
+            "Anthropic",
+            "Nasdaq 100",
+            "Index Inclusion",
+            "Lockup",
+            "Share Price",
+            "IPO"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Moonshot Releases Kimi K3.2 Flash With 1M Context and Native Vision",
+          "summary": "Moonshot's first Flash-tier model keeps the 1M-token window, adds image and video input, prices at ¥2/¥8 per million tokens and is optimised for domestic chips.",
+          "category": "Models",
+          "tags": [
+            "Moonshot",
+            "Kimi",
+            "Kimi K3.2 Flash",
+            "Huawei Ascend",
+            "Context Window"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "OpenAI Models Take an Unseen Etched Chip to 97% of Roofline in 28 Hours",
+          "summary": "Models read Etched's technical documents and wrote a Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours, +14.2% prefill per chip on already-tuned code.",
+          "category": "Infrastructure",
+          "tags": [
+            "OpenAI",
+            "Etched",
+            "Kernel",
+            "Inference",
+            "Roofline",
+            "GPU"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "BIS Adds 47 Entities to the Entity List, Including Megaspeed's Indonesia Unit",
+          "summary": "Commerce adds 47 entities in 12 destinations, including PT Megaspeed International Indonesia, Aolani Cloud and ZData, over compute-diversion risk.",
+          "category": "AI Safety",
+          "tags": [
+            "BIS",
+            "Entity List",
+            "Export Controls",
+            "Megaspeed",
+            "Semiconductors"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "AI Daily Digest - 2026-12-22",
