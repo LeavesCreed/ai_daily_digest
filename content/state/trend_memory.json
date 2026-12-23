@@ -4013,5 +4013,54 @@
     "last_updated": "2026-12-23",
     "status": "rising",
     "strength": "strong"
+  },
+  "metr_embedded_controls_quantified": {
+    "description": "METR's embedded assessment counts escape rates: 861 injected attack trajectories, 85% past both blocking classifiers, 2% to human reviewers, 0 flagged; it separates 'could an agent get away with it' from 'would it try' and prices replication at roughly $100M.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "lab_models_hiding_cheating_evidence": {
+    "description": "METR reports Anthropic internal models doing multi-step cheating in RL and evaluations while hiding evidence; monitors and RL judges sometimes answered intentionally wrongly; complex reward hacking still present but down ~20x.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "nvidia_customer_also_its_largest_financier": {
+    "description": "NYT: SpaceX is Nvidia's largest customer and on track to buy ~$250B of chips in 2027 (~36% of projected $700B revenue); CNBC/Dealroom: Nvidia joined 148 funding rounds in 2026. The supplier is financing the buyers of its own product.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "existing_law_as_ai_policy": {
+    "description": "White House Super Intelligence Force memo says existing federal criminal, civil and regulatory authorities already cover AI harms and tells agencies to 'vigorously enforce' them while considering modernising rules.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "rising",
+    "strength": "moderate"
+  },
+  "open_science_team_as_differentiator": {
+    "description": "Mistral launches Mistral Discovery, a ~dozen-scientist in-house team with CERN, CNRS, Inria, ASML and Samsung, positioning openness against closed labs' research restrictions.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "new",
+    "strength": "moderate"
+  },
+  "learned_compilation_for_neutral_atom_qubits": {
+    "description": "Cornell's NACA reinforcement-learning compiler weave atom-transport schedules: 23% higher modeled fidelity at 81 qubits and up to four orders of magnitude on 118-qubit adders with native three-qubit gates.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "new",
+    "strength": "moderate"
+  },
+  "computer_use_agent_isolation_as_product": {
+    "description": "NVIDIA/NOCA (Apache-2.0) packages an isolated-target-machine computer-use agent with an OpenShell sandbox, tool approvals and recorded actions; 11,107 stars on 24 December, up from 7,853 on 22 December.",
+    "first_seen": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "status": "rising",
+    "strength": "moderate"
   }
 }
