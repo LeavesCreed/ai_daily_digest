@@ -1,7 +1,128 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T23:15:00Z",
+  "generated_at": "2026-12-25T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "title": "AI Daily Digest - 2026-12-25",
+      "summary": {
+        "en": "Anthropic spent the week publishing numbers on its own safeguards. A two-month report on its free OSS Scanner records 85,077 vulnerability reports sent to 594 open-source projects and 21,337 patched (25%), while mathematicians push back on the cryptanalysis screens in Claude Opus 5.6 and Sonnet 5.6 that refused roughly half of MathArena's questions in a preliminary run. Anthropic also put 222 Claude-credited cryptography notes on GitHub, including a 17-chapter Bitcoin post-quantum upgrade review with Lean 4 proofs. On the supply side, Reuters reports Intel has nonbinding commitments for more than 2 million Crescent Island chips from ByteDance, Alibaba and Tencent, worth $16-22 billion, while Nvidia's China shipments stay paused. India's MeitY published a 26-page AI regulation consultation paper asking whether advanced models should be tested before release and who is liable when an agent moves money.",
+        "zh": "Anthropic 这两天连发三份成绩单：OSS Scanner 两个月内向 594 个开源项目发出 85,077 条漏洞报告、维护者修了 21,337 条（25%）；Claude Opus 5.6 与 Sonnet 5.6 的密码分析护栏把数学家挡在门外，ETH Zurich 的 MathArena 初测约一半问题被拒答；GitHub 上公开 222 篇署名 Claude 的密码学笔记，含 17 章比特币后量子升级评审与 Lean 4 证明。供应链上，路透报道英特尔从字节跳动、阿里、腾讯拿到逾 200 万颗 Crescent Island 芯片的非约束性采购承诺，价值 160 至 220 亿美元。印度 MeitY 12 月 24 日发布 26 页 AI 监管咨询文件，询问是否要求前沿模型发布前做安全测试、AI 代理擅自付款该由谁负责。"
+      },
+      "categories": [
+        "AI Safety",
+        "Research",
+        "Infrastructure"
+      ],
+      "tags": [
+        "Anthropic",
+        "OSS Scanner",
+        "Vulnerability Discovery",
+        "Open Source",
+        "Security",
+        "Patching",
+        "Claude",
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "Refusals",
+        "Safeguards",
+        "Mathematics",
+        "Cryptography",
+        "Lean",
+        "Bitcoin",
+        "Post-Quantum",
+        "Formal Verification",
+        "Intel",
+        "Crescent Island",
+        "China",
+        "AI Chips",
+        "Export Controls",
+        "NVIDIA",
+        "India",
+        "MeitY",
+        "Regulation",
+        "Consultation",
+        "AI Governance"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-25.md",
+        "zh": "./content/daily_zh/2026-12-25.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Anthropic's OSS Scanner: 85,077 Reports in Two Months, 21,337 Patched",
+          "summary": "Anthropic's opt-in OSS Scanner sent 85,077 reports to 594 projects by Dec 15; maintainers patched 21,337 (25%), 36% of high/critical findings, at $8.7M in API capacity.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "OSS Scanner",
+            "Vulnerability Discovery",
+            "Open Source",
+            "Security",
+            "Patching"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Claude Opus 5.6 and Sonnet 5.6 Refuse Broad Swaths of Mathematics; Mathematicians Push Back",
+          "summary": "MathArena preliminary run: Opus 5.6 refused about half the questions; Anthropic calls the cryptanalysis screens conservative by design and reroutes flagged requests to Opus 5.5.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Opus 5.6",
+            "Sonnet 5.6",
+            "Refusals",
+            "Safeguards",
+            "Mathematics"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Anthropic Publishes 222 Claude-Credited Cryptography Notes, Including a Bitcoin Post-Quantum Upgrade Review",
+          "summary": "anthropics/crypto-notes: 222 Claude-credited notes, including a 17-chapter Bitcoin post-quantum upgrade review with Lean 4 proofs and a Zcash Tachyon exploration.",
+          "category": "Research",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Cryptography",
+            "Lean",
+            "Bitcoin",
+            "Post-Quantum",
+            "Formal Verification"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Intel Secures Commitments for More Than 2 Million China AI Chips Worth Up to $22 Billion",
+          "summary": "Reuters: ByteDance, Alibaba and Tencent committed to more than 2 million Crescent Island chips, $16-22B, no firm orders, mass production Q2 2027, as Nvidia's China shipments stay paused.",
+          "category": "Infrastructure",
+          "tags": [
+            "Intel",
+            "Crescent Island",
+            "China",
+            "AI Chips",
+            "Export Controls",
+            "NVIDIA"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "India's MeitY Releases AI Regulation Consultation Paper",
+          "summary": "MeitY consultation of Dec 24: 26 pages, 15 principles, 34 questions on pre-release safety testing, liability when an agent moves money, and AI-influenced hiring.",
+          "category": "AI Safety",
+          "tags": [
+            "India",
+            "MeitY",
+            "Regulation",
+            "Consultation",
+            "AI Governance"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "AI Daily Digest - 2026-12-24",

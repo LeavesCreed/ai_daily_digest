@@ -4062,5 +4062,40 @@
     "last_updated": "2026-12-24",
     "status": "rising",
     "strength": "moderate"
+  },
+  "ai_finds_bugs_faster_than_maintainers_patch": {
+    "description": "Anthropic's OSS Scanner sent 85,077 reports to 594 projects in two months; maintainers patched 21,337 (25%) and 36% of high/critical, for $8.7M in API capacity. The constraint is maintainer triage and patch capacity, not discovery, which is why Project Zero and Anthropic both shortened disclosure windows the same week.",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "safeguard_false_positive_cost_lands_on_research_users": {
+    "description": "Claude Opus 5.6 and Sonnet 5.6 cryptanalysis classifiers refused about half of MathArena's questions in a preliminary run and reroute flagged work to Opus 5.5; Anthropic calls the screens conservative by design with no timeline to narrow them.",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "model_authored_cryptography_notes_ship_as_protocol_reviews": {
+    "description": "Anthropic put 222 Claude-credited cryptography notes on GitHub, including a 17-chapter Bitcoin post-quantum upgrade review with Lean 4 proofs; the delivery format is working notes for protocol developers rather than a paper.",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "rising",
+    "strength": "moderate"
+  },
+  "us_compliant_chip_slot_taken_by_intel": {
+    "description": "With Nvidia's RTX Pro 5500 China shipments paused, Intel has nonbinding commitments for more than 2 million Crescent Island chips from ByteDance, Alibaba and Tencent at $16-22B, mass production Q2 2027.",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "rising",
+    "strength": "moderate"
+  },
+  "india_graded_ai_rule_consultation": {
+    "description": "MeitY's 26-page consultation paper (December 24) asks whether high-risk models need pre-release safety tests, who is liable when an AI agent moves money, and whether probabilistic outputs are a defence; comments close January 31, 2027.",
+    "first_seen": "2026-12-25",
+    "last_updated": "2026-12-25",
+    "status": "rising",
+    "strength": "moderate"
   }
 }
