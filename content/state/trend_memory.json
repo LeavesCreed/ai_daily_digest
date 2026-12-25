@@ -2057,8 +2057,8 @@
     "strength": "critical"
   },
   "verification_capacity_as_bottleneck": {
-    "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them. The Winter 2026 FLI index adds that even at leading labs external evaluation is not fully independent, with developers reviewing external findings before publication.",
-    "last_updated": "2026-12-23",
+    "description": "Verification throughput, not capability, as the binding constraint: the day's papers and policies all route through who can check - pretraining-data filters that only partly remove misalignment, clinical evidence ladders, and NeurIPS best papers about checking models rather than scaling them. The Winter 2026 FLI index adds that even at leading labs external evaluation is not fully independent, with developers reviewing external findings before publication. | 2026-12-26: Anthropic's 77M-line Lean library and its audit of six outside AI math libraries (about 1% critical/major error) put the verification question inside the artifact itself.",
+    "last_updated": "2026-12-26",
     "strength": "critical",
     "status": "critical",
     "first_seen": "2026-11-28"
@@ -3350,9 +3350,9 @@
     "strength": "critical"
   },
   "open_weight_release_becomes_conditional_distribution": {
-    "description": "Openness is splitting into tiered, conditional distribution. DeepSeek's systemic-risk policy sets three tiers across four risk domains and bars open-weight release at the frontier unless a red-line analysis documents a margin of safety, with candidates evaluated with service-layer safeguards disabled because those do not ship with the weights. The UK sovereign AI scheme conditions open-weight access on running in national infrastructure. Open weights stop being a binary attribute and become a set of licence conditions.",
+    "description": "Openness is splitting into tiered, conditional distribution. DeepSeek's systemic-risk policy sets three tiers across four risk domains and bars open-weight release at the frontier unless a red-line analysis documents a margin of safety, with candidates evaluated with service-layer safeguards disabled because those do not ship with the weights. The UK sovereign AI scheme conditions open-weight access on running in national infrastructure. Open weights stop being a binary attribute and become a set of licence conditions. | 2026-12-26: Z.ai released GLM-5.4 weights under a custom licence and cut the MaaS review threshold from $10B to $1B within hours; Tencent's Hy4.1 flash licence gates MaaS above $50M revenue or 100M users.",
     "first_seen": "2026-12-06",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-26",
     "status": "critical",
     "strength": "critical"
   },
@@ -4096,6 +4096,41 @@
     "first_seen": "2026-12-25",
     "last_updated": "2026-12-25",
     "status": "rising",
+    "strength": "moderate"
+  },
+  "open_weight_license_threshold_set_in_hours": {
+    "description": "Open-weight releases now carry a revenue gate that the publisher can move within hours: Z.ai published GLM-5.4 weights on Dec 23 under a custom licence and lowered the model-as-a-service security-review threshold from $10B to $1B the same afternoon (license file 15:32 UTC after an 11:21 UTC commit); Tencent's Hy4.1 flash licence sets its gate at $50M revenue or 100M monthly users.",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "rising",
+    "strength": "critical"
+  },
+  "altman_proposes_federal_capability_agency": {
+    "description": "Sam Altman published five principles on Dec 23 for a US federal AI agency that would set common capability limits, require a safety case to exceed them, inspect development at regulated labs, and eventually cap AI intelligence relative to people — with Congress left to create it.",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "machine_written_math_audited_by_ai": {
+    "description": "Anthropic and David Jordan released a 77M-line Lean 4 quantum topology library written by Claude agents (421 pinnacles, 24,957 definitions) where most auditing was done by AI and no proof was peer-reviewed; a spot check of six outside AI math libraries (13,605 entries) found about 1% with a critical or major error.",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "looped_weight_space_programming": {
+    "description": "Looped architectures land in both weights and papers: Z.ai's GLM-5.4 open weights are its first Loop Transformer flagship, and an arXiv paper writes 20,000 weights directly from an LLM so a looped block solves 100% of Maze-Hard where gradient descent on the same architecture solves 0%.",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "emerging",
+    "strength": "moderate"
+  },
+  "sound_generation_inside_agent_harness": {
+    "description": "OpenAI began rolling out text-prompted sound generation (effects, ambience, instrumental music, speech; stereo, timed, SynthID-watermarked; no API, no vocals) in ChatGPT and Codex on Dec 23-24, putting audio assets inside the coding loop instead of a separate music service.",
+    "first_seen": "2026-12-26",
+    "last_updated": "2026-12-26",
+    "status": "emerging",
     "strength": "moderate"
   }
 }

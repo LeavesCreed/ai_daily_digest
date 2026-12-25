@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T07:15:00Z",
+  "generated_at": "2026-12-26T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "title": "AI Daily Digest - 2026-12-26",
+      "summary": {
+        "en": "Three governing questions landed the same week. Sam Altman published five principles for a US federal AI agency that would set common capability limits, require a safety case to go beyond them and eventually cap how smart AI can be relative to people; only Congress can create it. Z.ai released GLM-5.4's weights - a 754B-parameter Loop Transformer - under a custom licence whose model-as-a-service review threshold it cut from $10 billion to $1 billion within hours of upload. Anthropic and quantum topologist David Jordan published a Lean 4 quantum topology library written by Claude agents: 421 pinnacle entries, 24,957 definitions, roughly 77 million lines, with most auditing done by AI, no proof peer-reviewed, and an audit finding about 1% of entries in six outside AI math libraries carry a critical or major error. Tencent released Hy4.1 flash weights (220B total, 12B active, 1M context, 74.9% on OSWorld 2.1) under a licence with a $50 million MaaS threshold. OpenAI began rolling out text-prompted sound generation in ChatGPT and Codex for paid plans.",
+        "zh": "本周同一天落下了三条治理线索。Sam Altman 公布五条原则，呼吁设立美国联邦 AI 机构——设通用能力上限、超过须交安全论证，并最终给 AI 相对人类的智能设上限；设立须国会立法。Z.ai 放出 GLM-5.4 权重：754B 参数的 Loop Transformer，自定义许可把模型即服务的审查门槛在权重上传数小时内从 100 亿美元下调至 10 亿美元。Anthropic 与量子拓扑学家 David Jordan 发布由 Claude 智能体写的 Lean 4 量子拓扑库：421 个尖顶条目、24,957 个定义、约 7700 万行，大部分审计由 AI 完成、无证明经同行评审，抽查六个外部 AI 数学库发现约 1% 有严重或重大错误。腾讯放出 Hy4.1 flash 开放权重（总参 220B、激活 12B、100 万上下文、OSWorld 2.1 74.9%），许可对年营收超 5000 万美元的 MaaS 商设门槛。OpenAI 在 ChatGPT 与 Codex 面向付费套餐上线文本提示音效生成。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Research",
+        "Multimodal"
+      ],
+      "tags": [
+        "OpenAI",
+        "Sam Altman",
+        "Regulation",
+        "Federal Agency",
+        "Capability Limits",
+        "Safety Case",
+        "AI Governance",
+        "United States",
+        "Z.ai",
+        "GLM-5.4",
+        "Open Weights",
+        "Loop Transformer",
+        "MoE",
+        "License",
+        "Hugging Face",
+        "1M Context",
+        "Anthropic",
+        "Lean",
+        "Formal Verification",
+        "Quantum Topology",
+        "Mathematics",
+        "Claude",
+        "Multi-Agent",
+        "Tencent",
+        "Hunyuan",
+        "Hy4.1 flash",
+        "Engram",
+        "OSWorld",
+        "ChatGPT",
+        "Codex",
+        "Sound Generation",
+        "Audio",
+        "Multimodal",
+        "SynthID"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-26.md",
+        "zh": "./content/daily_zh/2026-12-26.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Sam Altman Proposes a US Federal AI Agency With Capability Limits and Safety Cases",
+          "summary": "Sam Altman posted five principles for a US federal AI agency: common capability limits, safety cases to exceed them, inspections, and eventually a cap on AI intelligence relative to people; Congress would have to create it.",
+          "category": "AI Safety",
+          "tags": [
+            "OpenAI",
+            "Sam Altman",
+            "Regulation",
+            "Federal Agency",
+            "Capability Limits",
+            "Safety Case",
+            "AI Governance",
+            "United States"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Z.ai Releases GLM-5.4 Weights: a 754B Loop Transformer Under a $1B MaaS Licence Gate",
+          "summary": "Z.ai published GLM-5.4 weights (754B Loop Transformer, 1M context) under a custom licence and cut the MaaS security-review threshold from $10B to $1B within hours.",
+          "category": "Models",
+          "tags": [
+            "Z.ai",
+            "GLM-5.4",
+            "Open Weights",
+            "Loop Transformer",
+            "MoE",
+            "License",
+            "Hugging Face",
+            "1M Context"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Anthropic and David Jordan Release a 77-Million-Line Lean 4 Quantum Topology Library",
+          "summary": "Anthropic and David Jordan released a 77M-line Lean 4 quantum topology library written by Claude agents; most auditing was AI-done, no proof peer-reviewed, and a check of six outside AI math libraries found about 1% critical or major error.",
+          "category": "Research",
+          "tags": [
+            "Anthropic",
+            "Lean",
+            "Formal Verification",
+            "Quantum Topology",
+            "Mathematics",
+            "Claude",
+            "Multi-Agent"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Tencent Releases Hy4.1 flash Open Weights: 220B Total, 12B Active, 1M Context, 74.9% on OSWorld 2.1",
+          "summary": "Tencent released Hy4.1 flash weights (220B total, 12B active, 1M context) reporting 74.9% on OSWorld 2.1, under a licence gating MaaS above $50M revenue.",
+          "category": "Models",
+          "tags": [
+            "Tencent",
+            "Hunyuan",
+            "Hy4.1 flash",
+            "Open Weights",
+            "MoE",
+            "Engram",
+            "OSWorld",
+            "License"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "OpenAI Adds Sound Generation to ChatGPT and Codex",
+          "summary": "OpenAI began rolling out text-prompted stereo sound generation (effects, ambience, instrumental music, speech; SynthID-watermarked; no API) in ChatGPT and Codex for paid plans.",
+          "category": "Multimodal",
+          "tags": [
+            "OpenAI",
+            "ChatGPT",
+            "Codex",
+            "Sound Generation",
+            "Audio",
+            "Multimodal",
+            "SynthID"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "title": "AI Daily Digest - 2026-12-25",
