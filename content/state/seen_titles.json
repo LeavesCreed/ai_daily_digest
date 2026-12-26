@@ -1246,5 +1246,12 @@
   "Tencent Releases Hy4.1 flash Open Weights: 220B Total, 12B Active, 1M Context, 74.9% on OSWorld 2.1",
   "OpenAI Adds Sound Generation to ChatGPT and Codex",
   "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-  "yetone/alma"
+  "yetone/alma",
+  "WSJ: North Korean FaceStealer Ring Used Gemini, ChatGPT, Claude and Grok to Steal $400M in Crypto",
+  "S&P Global: AI Pushes 2026 Venture Mega Rounds to a Record $410.24 Billion",
+  "vLLM v0.36.0: Qwen4 MoE Day One, Native FP8 KV-Cache on Hopper and an Anthropic API in Rust",
+  "TechCrunch Names 2026 the Year of 'Pace-Quitting': 16+ Safety Researchers Left OpenAI, Anthropic and DeepMind",
+  "New York's RAISE Act Takes Effect January 1: 72-Hour Critical-Harm Reporting and Up to $3M Penalties",
+  "Omni-Agent: Harnessing Agents for Any Modality",
+  "anomalyco/bloodshot"
 ]

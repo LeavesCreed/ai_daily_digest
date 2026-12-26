@@ -1,7 +1,139 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T07:15:00Z",
+  "generated_at": "2026-12-27T07:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "title": "AI Daily Digest - 2026-12-27",
+      "summary": {
+        "en": "A year-end accounting day. A Wall Street Journal investigation tied more than $400 million in crypto theft to North Korean operatives who used Gemini, ChatGPT, Claude and Grok at nearly every stage of a 1,400-victim campaign, and found a server still active until December 12, a month after the FBI's disruption. S&P Global put 2026 global VC and PE mega rounds at a record $410.24 billion across 82 deals, with OpenAI ($122B) and Anthropic ($65B) near 46 percent of the total and AI infrastructure second at $54.75 billion. vLLM shipped v0.36.0 with 1,055 commits, day-one Qwen4 MoE support, native FP8 KV-cache attention on Hopper and an Anthropic-compatible /v1/messages endpoint in its Rust frontend. TechCrunch's year-ender named the 16-plus safety departures from OpenAI, Anthropic and Google DeepMind 'pace-quitting', while New York's RAISE Act takes effect January 1 with 72-hour critical-harm reporting and $1M/$3M penalties.",
+        "zh": "年终算账的一天。《华尔街日报》的调查把超过 4 亿美元的加密资产盗窃案与朝鲜操作员联系起来——他们在 1400 多名受害者的行动中几乎每一步都用到了 Gemini、ChatGPT、Claude 和 Grok，还发现一台服务器在 FBI 干扰后一直活跃到 12 月 12 日。S&P Global 把 2026 年全球 VC 和 PE 大额交易记为创纪录的 4102.4 亿美元、共 82 笔，OpenAI 1220 亿与 Anthropic 650 亿约占 46%，AI 基础设施以 547.5 亿居次。vLLM 发布 v0.36.0，1055 次提交，首日支持 Qwen4 MoE，在 Hopper 上带来原生 FP8 KV 缓存注意力，Rust 前端还提供了 Anthropic 兼容的 /v1/messages 端点。TechCrunch 年终报道把 OpenAI、Anthropic 和 Google DeepMind 至少 16 名安全研究员离职称为 pace-quitting；纽约的 RAISE 法案元旦生效，要求 72 小时内上报严重事故，罚则最高 300 万美元。"
+      },
+      "categories": [
+        "AI Safety",
+        "Industry",
+        "Infrastructure"
+      ],
+      "tags": [
+        "North Korea",
+        "FaceStealer",
+        "Cybercrime",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "Grok",
+        "Cryptocurrency",
+        "FBI",
+        "Venture Capital",
+        "Funding",
+        "S&P Global",
+        "OpenAI",
+        "Anthropic",
+        "Data Centers",
+        "vLLM",
+        "Inference",
+        "Qwen4",
+        "MoE",
+        "FP8",
+        "KV Cache",
+        "FlashAttention",
+        "Rust",
+        "Safety Researchers",
+        "Departures",
+        "METR",
+        "Google DeepMind",
+        "AI Governance",
+        "New York",
+        "RAISE Act",
+        "Frontier AI",
+        "Regulation",
+        "Transparency",
+        "Incident Reporting"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-27.md",
+        "zh": "./content/daily_zh/2026-12-27.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "WSJ: North Korean FaceStealer Ring Used Gemini, ChatGPT, Claude and Grok to Steal $400M in Crypto",
+          "summary": "A WSJ investigation says North Korean operatives behind the FBI's FaceStealer scheme used four US chatbots at nearly every stage of a $400M crypto theft hitting 1,400+ victims; a server stayed live to Dec 12, a month after the FBI disruption.",
+          "category": "AI Safety",
+          "tags": [
+            "North Korea",
+            "FaceStealer",
+            "Cybercrime",
+            "ChatGPT",
+            "Gemini",
+            "Claude",
+            "Grok",
+            "Cryptocurrency",
+            "FBI"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "S&P Global: AI Pushes 2026 Venture Mega Rounds to a Record $410.24 Billion",
+          "summary": "S&P Global: 2026 global VC/PE mega rounds hit a record $410.24B across 82 deals; OpenAI ($122B) and Anthropic ($65B) took about 46% and AI infrastructure came second at $54.75B.",
+          "category": "Industry",
+          "tags": [
+            "Venture Capital",
+            "Funding",
+            "S&P Global",
+            "OpenAI",
+            "Anthropic",
+            "Data Centers"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "vLLM v0.36.0: Qwen4 MoE Day One, Native FP8 KV-Cache on Hopper and an Anthropic API in Rust",
+          "summary": "vLLM v0.36.0 ships 1,055 commits, day-one Qwen4 MoE on NVIDIA/ROCm/XPU, native FP8 KV-cache attention on Hopper via FlashAttention 4, and Anthropic /v1/messages in the Rust frontend.",
+          "category": "Infrastructure",
+          "tags": [
+            "vLLM",
+            "Inference",
+            "Qwen4",
+            "MoE",
+            "FP8",
+            "KV Cache",
+            "FlashAttention",
+            "Rust"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "TechCrunch Names 2026 the Year of 'Pace-Quitting': 16+ Safety Researchers Left OpenAI, Anthropic and DeepMind",
+          "summary": "TechCrunch counts at least 16 safety researchers and engineers who quit or were pushed out of OpenAI, Anthropic and Google DeepMind since February 2026; many moved to METR and Encode.",
+          "category": "AI Safety",
+          "tags": [
+            "Safety Researchers",
+            "Departures",
+            "METR",
+            "OpenAI",
+            "Anthropic",
+            "Google DeepMind",
+            "AI Governance"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "New York's RAISE Act Takes Effect January 1: 72-Hour Critical-Harm Reporting and Up to $3M Penalties",
+          "summary": "New York's RAISE Act takes effect Jan 1, 2027: frontier developers must publish safety protocols, report critical-harm incidents within 72 hours and disclose ownership, with $1M/$3M penalties.",
+          "category": "AI Safety",
+          "tags": [
+            "New York",
+            "RAISE Act",
+            "Frontier AI",
+            "Regulation",
+            "Transparency",
+            "Incident Reporting"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "title": "AI Daily Digest - 2026-12-26",

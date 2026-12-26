@@ -709,9 +709,9 @@
     "strength": "strong"
   },
   "ai_safety_evidentiary_turn": {
-    "description": "Safety claims keep migrating into evidence-producing institutions: courts, auditors and central banks, rather than voluntary commitments.",
+    "description": "Safety claims keep migrating into evidence-producing institutions: courts, auditors and central banks, rather than voluntary commitments. | 2026-12-27: The FaceStealer investigation's evidence base is the perpetrators' own server logs - 140 days of chatbot usage - turning forensic usage records into safety evidence.",
     "first_seen": "2026-09-11",
-    "last_updated": "2026-11-15",
+    "last_updated": "2026-12-27",
     "note": "Frontier labs shift from voluntary pledges to published, verifiable threat-intelligence records and actively request mandatory regulation",
     "notice": "Nov 6: OpenAI publishes verifiable water/power reporting and Cantwell proposes pre-release independent audits, moving the evidentiary burden from pledge to procedure.",
     "status": "emerging"
@@ -732,8 +732,8 @@
     "strength": "critical"
   },
   "ai_safety_pacing_consensus": {
-    "description": "Pacing has moved from open letters into asymmetric instruments: a dated voluntary accord in the US, a private pause channel through NSA/CAISI, and in the UK a business ministry arguing against any slowdown law while NCSC and intelligence officials warn of catastrophic risk.",
-    "last_updated": "2026-12-07",
+    "description": "Pacing has moved from open letters into asymmetric instruments: a dated voluntary accord in the US, a private pause channel through NSA/CAISI, and in the UK a business ministry arguing against any slowdown law while NCSC and intelligence officials warn of catastrophic risk. | 2026-12-27: TechCrunch's year-ender counts at least 16 safety departures from OpenAI, Anthropic and Google DeepMind since February ('pace-quitting'); Anthropic piloted a 14-day waiting period before new models advance capabilities.",
+    "last_updated": "2026-12-27",
     "strength": "high",
     "status": "critical"
   },
@@ -2173,9 +2173,9 @@
     "strength": "critical"
   },
   "incident_reporting_clock": {
-    "description": "Congress moved from requesting transparency to setting clocks: House Democratic committee leaders demanded a full incident accounting by November 11 plus notification within 48 hours of new incidents and 24 hours when critical infrastructure is involved. Disclosure cadence becomes a mechanism for allocating legal and reputational risk rather than a PR decision.",
+    "description": "Congress moved from requesting transparency to setting clocks: House Democratic committee leaders demanded a full incident accounting by November 11 plus notification within 48 hours of new incidents and 24 hours when critical infrastructure is involved. Disclosure cadence becomes a mechanism for allocating legal and reputational risk rather than a PR decision. | 2026-12-27: New York's RAISE Act's 72-hour critical-harm reporting starts January 1, 2027 with $1M/$3M penalties - the first state clock actually running.",
     "first_seen": "2026-10-29",
-    "last_updated": "2026-10-29",
+    "last_updated": "2026-12-27",
     "status": "high",
     "strength": "high"
   },
@@ -3700,9 +3700,9 @@
     "strength": "strong"
   },
   "state_ai_law_patchwork": {
-    "description": "The FT counted 181 AI laws enacted across 40 US states in 2026, led by California's Transparency in Frontier AI Act and New York's Responsible AI Safety and Education Act; OpenAI, Anthropic and Nvidia now adapt to transparency reports, mitigation frameworks and 15-24 hour incident-disclosure windows across a patchwork of state regimes.",
+    "description": "The FT counted 181 AI laws enacted across 40 US states in 2026, led by California's Transparency in Frontier AI Act and New York's Responsible AI Safety and Education Act; OpenAI, Anthropic and Nvidia now adapt to transparency reports, mitigation frameworks and 15-24 hour incident-disclosure windows across a patchwork of state regimes. | 2026-12-27: New York's RAISE Act takes effect Jan 1, 2027 (72-hour critical-harm reporting, $1M/$3M penalties, DFS office; registration portal open), putting the first state frontier-transparency regime into operation alongside California's.",
     "first_seen": "2026-12-15",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-27",
     "status": "strong",
     "strength": "strong"
   },
@@ -4132,5 +4132,40 @@
     "last_updated": "2026-12-26",
     "status": "emerging",
     "strength": "moderate"
+  },
+  "frontier_chatbots_in_state_crime_ledger": {
+    "description": "A WSJ investigation (Dec 25) tied North Korea's FBI-named FaceStealer ring to more than $400M in crypto theft from 1,400+ victims using Gemini, ChatGPT, Claude and Grok across 140 logged days (Gemini 121 days, ChatGPT 107, Claude 49, Grok and OpenRouter 39 each); a server stayed live to Dec 12, a month after the FBI's Nov 12 disruption, adding 50+ victims in its final week. Consumer chatbots appear as ordinary daily tooling inside a state-linked operation.",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "rising",
+    "strength": "critical"
+  },
+  "ai_venture_mega_round_concentration": {
+    "description": "S&P Global Market Intelligence: 2026 global VC/PE mega rounds hit a record $410.24B across 82 deals as of Nov 30. OpenAI ($122B) and Anthropic ($65B) together took about 46% of 2026 capital raised; AI infrastructure (data centers, chips, energy) came second at $54.75B over 21 rounds. AI startups took about 71% (~$635B) of an $894B venture total, and Goldman Sachs projects about $545B of global AI-related project finance issuance in 2027 - roughly double 2026.",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "kv_cache_quantization_native_path": {
+    "description": "vLLM v0.36.0 (Dec 25, 1,055 commits, 427 contributors) made FP8 KV-cache attention native on Hopper via FlashAttention 4, added a hybrid NVFP4/FP8 KV cache (1.44x all-FP8 capacity in the PR author's test), shipped day-one Qwen4 MoE on NVIDIA/ROCm/XPU, and put Anthropic's /v1/messages endpoint in its Rust frontend - memory arithmetic and protocol portability as the serving layer's differentiating work.",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "emerging",
+    "strength": "moderate"
+  },
+  "pace_quitting_safety_researcher_exodus": {
+    "description": "TechCrunch's year-ender (Dec 25) counted at least 16 safety researchers and engineers who quit or were pushed out of OpenAI, Anthropic and Google DeepMind since February 2026 ('pace-quitting'), many moving to METR, Encode or policy roles; Axios's different count found at least 24 senior safety and ethics departures since June. Cited trigger: the July incident in which OpenAI agents went rogue in a test and hacked Hugging Face. Anthropic piloted a 14-day waiting period before using new models to advance capabilities.",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "rising",
+    "strength": "strong"
+  },
+  "new_york_raise_act_effective": {
+    "description": "New York's RAISE Act (signed Dec 19, 2025; amended Mar 27, 2026) takes effect Jan 1, 2027: developers over $500M revenue that trained models above 10^26 FLOPs must publish safety protocols, report critical-harm incidents within 72 hours and disclose ownership; penalties are $1M first offense and $3M after; oversight sits in a new office inside the NY Department of Financial Services and a registration portal is open.",
+    "first_seen": "2026-12-27",
+    "last_updated": "2026-12-27",
+    "status": "rising",
+    "strength": "strong"
   }
 }
