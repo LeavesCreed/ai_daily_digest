@@ -3,6 +3,144 @@
   "generated_at": "2026-12-27T07:15:00Z",
   "entries": [
     {
+      "date": "2026-12-28",
+      "title": "AI Daily Digest - 2026-12-28",
+      "summary": {
+        "en": "The attack surface moved into the harness. Orlando Health became the first US hospital system to name an AI-enabled hacking tool — Artex — as the cause of a multi-day outage across 28 hospitals, with restoration still waiting on consultants. PaperCut warned that attackers are chaining AI-generated multi-step exploits against internet-facing print servers and that fixes do not ship until 23:00 UTC on 28 December. An arXiv paper shows two components from different carriers can each pass their own security review and still breach a boundary together. Meanwhile Vercel put model selection behind a decision model (vercel/auto) in public beta, inclusionAI open-sourced the 560B/25B multimodal Ling-3.3-flash, and OpenMOSS released the 27B embodied agent ETA-RL-27B.",
+        "zh": "攻击面搬到了 harness 这一层。奥兰多健康首次由医院系统公开点名 AI 赋能的 Artex 入侵，28 家医院系统下线五天、恢复要先等顾问放行；PaperCut 警告攻击者用 AI 生成的多步链打面向公网的打印服务器，补丁要等到 12 月 28 日 23:00 UTC；arXiv 上的 Cross-Carrier Composition Attacks 证明技能、记忆与 MCP 工具两两组合可各自过审却共同越界。同一天 Vercel 把选模型这件事交给一个决策模型（vercel/auto）做公测；蚂蚁 inclusionAI 开源 560B/25B 多模态 MoE 的 Ling-3.3-flash，OpenMOSS 放出 27B 具身智能体 ETA-RL-27B。"
+      },
+      "categories": [
+        "AI Safety",
+        "Models",
+        "Robotics",
+        "Infrastructure"
+      ],
+      "tags": [
+        "ARTEX",
+        "Healthcare",
+        "Orlando Health",
+        "Cyberattack",
+        "Agentic Hacking",
+        "Incident Response",
+        "Class Action",
+        "PaperCut",
+        "Vulnerability",
+        "AI-Generated Exploits",
+        "Print Servers",
+        "Patching",
+        "Anthropic Security",
+        "CVE",
+        "inclusionAI",
+        "Ant Group",
+        "Ling",
+        "MoE",
+        "Open Weights",
+        "Multimodal",
+        "MIT License",
+        "Long Context",
+        "Document AI",
+        "OpenMOSS",
+        "Embodied AI",
+        "Reinforcement Learning",
+        "VLABench",
+        "Qwen",
+        "Apache 2.0",
+        "Robot Agent",
+        "Vercel",
+        "AI Gateway",
+        "Model Routing",
+        "Inference",
+        "Pricing",
+        "Decision Model",
+        "Caching"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-28.md",
+        "zh": "./content/daily_zh/2026-12-28.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Orlando Health Confirms an AI-Enabled ARTEX Attack Took 28 Hospitals' Systems Offline",
+          "summary": "A Florida health system named the AI-enabled hacking tool ARTEX as the cause of an outage across 28 hospitals and 15 freestanding ERs; systems went dark on 20 December and restoration still awaits consultants' clearance.",
+          "category": "AI Safety",
+          "tags": [
+            "ARTEX",
+            "Healthcare",
+            "Orlando Health",
+            "Cyberattack",
+            "Agentic Hacking",
+            "Incident Response",
+            "Class Action"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "PaperCut Warns of AI-Generated Multi-Step Exploit Chains; Fixes Land 23:00 UTC on 28 December",
+          "summary": "PaperCut says attackers are chaining AI-generated multi-step exploits against internet-facing NG/MF servers; fixes 26.0.8 and 25.0.15 ship at 23:00 UTC on 28 December with no early patches.",
+          "category": "AI Safety",
+          "tags": [
+            "PaperCut",
+            "Vulnerability",
+            "AI-Generated Exploits",
+            "Print Servers",
+            "Patching",
+            "Anthropic Security",
+            "CVE"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Ant Group's inclusionAI Open-Sources Ling-3.3-flash: 560B/25B Multimodal MoE, MIT, 1M Context",
+          "summary": "A 560B/25B native multimodal MoE with 1M context claiming the AA index from 30 to 41 and GDP.pdf full-pass from 24.8% to 38.0%, with edited benchmark tasks disclosed.",
+          "category": "Models",
+          "tags": [
+            "inclusionAI",
+            "Ant Group",
+            "Ling",
+            "MoE",
+            "Open Weights",
+            "Multimodal",
+            "MIT License",
+            "Long Context",
+            "Document AI"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "OpenMOSS Releases ETA-RL-27B: a 27B Embodied Agent Trained with Verifiable Reinforcement Learning",
+          "summary": "A 27B multimodal embodied agent fine-tuned from Qwen3.8-27B with end-to-end verifiable RL; 79.27% on its 2,190-episode suite and 76.00% vs 23.89% on held-out VLABench.",
+          "category": "Robotics",
+          "tags": [
+            "OpenMOSS",
+            "Embodied AI",
+            "Reinforcement Learning",
+            "VLABench",
+            "Qwen",
+            "Apache 2.0",
+            "Robot Agent",
+            "Open Weights"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Vercel AI Gateway Ships Auto Routing: One Model ID, a Decision Model Rating Request Difficulty",
+          "summary": "Public beta: vercel/auto rates each request's difficulty across four bands and picks a target model by capability then price, with session affinity and automatic caching.",
+          "category": "Infrastructure",
+          "tags": [
+            "Vercel",
+            "AI Gateway",
+            "Model Routing",
+            "Inference",
+            "Pricing",
+            "Decision Model",
+            "Caching"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "title": "AI Daily Digest - 2026-12-27",
       "summary": {

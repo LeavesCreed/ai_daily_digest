@@ -346,8 +346,8 @@
     "strength": "emerging"
   },
   "ai_cybersecurity_threat_timeline": {
-    "description": "AI-assisted code audit now lands pre-auth RCEs in decade-old code in mature projects; the nginx HTTP/2 pair follows GitHub and Microsoft disclosures within a week, moving discovery from red team to automated scan.",
-    "last_updated": "2026-11-24",
+    "description": "AI-assisted code audit lands pre-auth RCEs in decade-old code, and vendors now warn of AI-generated multi-step exploit chains against internet-facing print servers (PaperCut, 24 December, no fix until 28 December).",
+    "last_updated": "2026-12-28",
     "status": "critical",
     "strength": "critical"
   },
@@ -3112,9 +3112,9 @@
     "strength": "strong"
   },
   "agent_attack_commodity_victim_shift": {
-    "description": "Agent attack tooling is now commodity infrastructure, and the victims have moved from enterprises and government portals to civilian mass-market institutions: College Board attributes a Thanksgiving-week intrusion to a self-hostable open-source framework (ARTEX), pulled the CSS financial-aid portal offline, and the FBI had already warned about the same framework in November.",
+    "description": "Agent attack tooling is now commodity infrastructure, and the victims have moved from enterprises and government portals to civilian mass-market institutions: College Board attributes a Thanksgiving-week intrusion to a self-hostable open-source framework (ARTEX), pulled the CSS financial-aid portal offline, and the FBI had already warned about the same framework in November. Dec 24: Orlando Health names ARTEX in an outage across 28 hospitals and 15 freestanding ERs.",
     "first_seen": "2026-11-30",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-28",
     "status": "critical",
     "strength": "critical"
   },
@@ -4167,5 +4167,40 @@
     "last_updated": "2026-12-27",
     "status": "rising",
     "strength": "strong"
+  },
+  "agent_attack_moves_to_hospital_operations": {
+    "description": "Dec 24–28: Orlando Health publicly names ARTEX, an AI-enabled hacking tool, as the cause of an outage across 28 hospitals and 15 freestanding ERs; systems were taken offline on 20 December, MyChart is only partially back, staff are on paper charts with 400 Epic Chromebooks, and restoration awaits consultants' clearance. First US hospital system to attribute a multi-day outage to an agentic attack tool.",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "cross_carrier_composition_attack_surface": {
+    "description": "Dec 24 preprint: two modified components from different carriers (skills, memory, MCP tools) can each pass their own carrier's security review and cause no violation alone, yet breach a boundary together — 50.8% success on a held-out model, both components evade state-of-the-art carrier detectors, original-task completion drops only 2.8 pp.",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "patch_gap_as_holiday_risk_event": {
+    "description": "PaperCut advises taking internet-facing NG/MF servers offline on 24 December with no fix until 23:00 UTC on 28 December and no early patches; CSA argues 'offline until patched' is a legitimate control and that isolation paths must be pre-authorised, since the release itself lands in a holiday change freeze.",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "routing_decision_model_as_product": {
+    "description": "Dec 27: Vercel opens Auto Routing public beta on AI Gateway — `vercel/auto` lets a decision model rate each request's difficulty across four bands (Light/Standard/Advanced/Frontier) and rank target models by capability then price, with session affinity and automatic caching keeping a conversation on one model.",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "benchmark_edits_disclosed_in_model_cards": {
+    "description": "Ling-3.3-flash's card discloses editing 32 of 87 SkillsBench tasks and 28 of 108 Toolathlon tasks, and running four benchmarks through Anthropic's Claude Code harness, alongside a Training Content Summary PDF for EU AI Act GPAI transparency.",
+    "first_seen": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "status": "medium",
+    "strength": "medium"
   }
 }
