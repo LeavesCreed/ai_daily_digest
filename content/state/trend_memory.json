@@ -442,7 +442,7 @@
   "ai_governance_enforcement_phase": {
     "description": "Enforcement keeps running through states, auditors, courts and pre-IPO disclosure while federal direction stays unresolved. December adds a third track: US national-security officials and labs discussing a 'soft nationalization' - classified frontier research, embedded federal staff, pre-deployment approval and financial backstops - which stalls on security clearances rather than on law. California built shutoff and RSI-cap capability by executive order, the UK opened CP 1706 to fold chatbots into the Online Safety Act, Japan drafted provider duties with penalties, and Congress pressed labs for unredacted evaluation reports. December also added a federal track: a bipartisan Senate bill from Banks and Kim would let Commerce examine closed-source developers and issue a temporary cease-and-desist order against imminent national-security threats; the FT counted 181 state AI laws across 40 states in 2026, and South Korea launched its free national AI for All service. Dec 18 adds the incoming Senate majority's stated top priority (AI guardrails, first six months) on top of the voluntary White House Accord expansion to eight firms.",
     "first_seen": "2026-06-15",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-29",
     "status": "critical",
     "strength": "critical"
   },
@@ -733,7 +733,7 @@
   },
   "ai_safety_pacing_consensus": {
     "description": "Pacing has moved from open letters into asymmetric instruments: a dated voluntary accord in the US, a private pause channel through NSA/CAISI, and in the UK a business ministry arguing against any slowdown law while NCSC and intelligence officials warn of catastrophic risk. | 2026-12-27: TechCrunch's year-ender counts at least 16 safety departures from OpenAI, Anthropic and Google DeepMind since February ('pace-quitting'); Anthropic piloted a 14-day waiting period before new models advance capabilities.",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-29",
     "strength": "high",
     "status": "critical"
   },
@@ -4200,6 +4200,55 @@
     "description": "Ling-3.3-flash's card discloses editing 32 of 87 SkillsBench tasks and 28 of 108 Toolathlon tasks, and running four benchmarks through Anthropic's Claude Code harness, alongside a Training Content Summary PDF for EU AI Act GPAI transparency.",
     "first_seen": "2026-12-28",
     "last_updated": "2026-12-28",
+    "status": "medium",
+    "strength": "medium"
+  },
+  "china_ai_law_first_reading": {
+    "description": "Dec 28: the NPC Standing Committee held the first reading of a comprehensive AI law draft (6 chapters, 81 articles) with full-lifecycle safety risk mechanisms, a national coordination body, legal liability for safety failures, and international cooperation; not adopted, no effective date.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "critical",
+    "strength": "strong"
+  },
+  "hinton_open_weight_ban_call": {
+    "description": "Dec 27: Geoffrey Hinton told ABC This Week that governments should ban releasing weights for powerful models and require FDA-style pre-release safety testing, warning of a Chernobyl-scale event in 2027; AWS CEO Matt Garman called the nuclear analogy dangerous.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "medium",
+    "strength": "medium"
+  },
+  "lab_cryptanalysis_restrictions_complete": {
+    "description": "Dec 27: Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon and promises a prohibited-use policy update, after Anthropic and OpenAI; the policy preview effective Jan 5 does not mention encryption.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "high",
+    "strength": "medium"
+  },
+  "private_capital_ai_trade_fatigue": {
+    "description": "Dec 28: Bloomberg's inaugural Going Private/Markets Pulse survey reports private capital getting burned out by the AI infrastructure trade and priced out of in-demand deals; two days after a Barclays survey found three-quarters expect AI capex to peak by 2028.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "high",
+    "strength": "medium"
+  },
+  "china_models_token_share_62_5": {
+    "description": "OpenRouter 14-20 Dec data: 308T tokens (+23.2%), Chinese models 192.63T = 62.5% of the total vs 26.88T for US models (-22.1%), 34th straight week of Chinese lead; DeepSeek sweeps the top three (V4.1 Flash 1214: 110T tokens in its first week, 35.7%).",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "high",
+    "strength": "strong"
+  },
+  "harness_self_edit_heldout_lift": {
+    "description": "RSIBench (arXiv:2612.41450, Dec 24): with weights frozen, agents revise their own Pi harness; Claude Opus 5 achieves +8.33pp held-out RSI lift while GPT-5.5 gains +0.55pp overall but loses 8.33pp on held-out tasks.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
+    "status": "medium",
+    "strength": "medium"
+  },
+  "mobile_agent_cloud_device": {
+    "description": "lusor-ai/lusor (MIT, TypeScript, 2,561 stars on 29 Dec; #2 on GitHub daily trending 28 Dec) rents real cloud-hosted iPhones and Android devices to agents, with deterministic phone.* scripts, agent fallback and Playwright CDP access.",
+    "first_seen": "2026-12-29",
+    "last_updated": "2026-12-29",
     "status": "medium",
     "strength": "medium"
   }

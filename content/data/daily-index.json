@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T07:15:00Z",
+  "generated_at": "2026-12-29T01:00:00Z",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "title": "AI Daily Digest - 2026-12-29",
+      "summary": {
+        "en": "The last Monday of 2026 pushed the guardrail argument from papers to statute and model policy. China's NPC Standing Committee held the first reading of a draft comprehensive AI law — six chapters and 81 articles — that would write tiered, full-lifecycle safety obligations and legal liability into a basic statute. Geoffrey Hinton told ABC that governments should ban releasing weights for powerful models and require FDA-style pre-release testing, warning of a Chernobyl-scale event in 2027. Google DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon, the third US lab in a month to restrict cryptography help. In markets, Bloomberg's inaugural Markets Pulse survey reported private capital getting burned out by the AI infrastructure trade, while OpenRouter's weekly data showed Chinese models taking 62.5% of the platform's 308 trillion tokens as DeepSeek swept the top three.",
+        "zh": "2026 年的最后一个周一，护栏之争在三处同时换了轨道。全国人大常委会首次审议《人工智能法》草案——六章八十一条，把分级治理、全生命周期安全义务与法律责任写进一部基础性法律。图灵奖得主 Geoffrey Hinton 在 ABC 表示，强能力模型的权重不应发布，应当要求 FDA 式发布前安全测试，并警告 2027 年可能出现切尔诺贝利量级的事件。Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，成为本月第三家限制密码学协助的美国实验室。市场上，Bloomberg 首届 Markets Pulse 调查显示私募资本正被 AI 基础设施交易烧到疲惫；OpenRouter 周榜则显示中国模型拿下平台 308 万亿 token 的 62.5%，DeepSeek 独占前三。"
+      },
+      "categories": [
+        "AI Safety",
+        "Industry"
+      ],
+      "tags": [
+        "China",
+        "NPC",
+        "AI Law",
+        "Legislation",
+        "Tiered Governance",
+        "Xinhua",
+        "Geoffrey Hinton",
+        "Open Weights",
+        "Pre-Release Testing",
+        "Regulation",
+        "AWS",
+        "Debate",
+        "Google DeepMind",
+        "Gemini",
+        "Cryptography",
+        "Cryptanalysis",
+        "Prohibited Use Policy",
+        "Safeguards",
+        "Bloomberg",
+        "Private Capital",
+        "Infrastructure",
+        "Data Centers",
+        "Survey",
+        "Financing",
+        "OpenRouter",
+        "DeepSeek",
+        "Token Usage",
+        "Market Share",
+        "Model Routing"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-29.md",
+        "zh": "./content/daily_zh/2026-12-29.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "China's Legislature Holds First Reading of a Comprehensive AI Law: Six Chapters, 81 Articles",
+          "summary": "China's NPC Standing Committee began the first reading of an 81-article basic AI law that would set full-lifecycle safety duties and legal liability; the text is not yet adopted and has no effective date.",
+          "category": "AI Safety",
+          "tags": [
+            "China",
+            "NPC",
+            "AI Law",
+            "Legislation",
+            "Tiered Governance",
+            "Xinhua"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Hinton Calls for Banning Open Weights and FDA-Style Pre-Release Testing, Warning of an AI Chernobyl in 2027",
+          "summary": "In an ABC News interview aired 27 December, Hinton said governments should ban releasing weights for powerful models and require FDA-style pre-release safety testing.",
+          "category": "AI Safety",
+          "tags": [
+            "Geoffrey Hinton",
+            "Open Weights",
+            "Pre-Release Testing",
+            "Regulation",
+            "AWS",
+            "Debate"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon, Following OpenAI and Anthropic",
+          "summary": "Gemini Carbon and Neon receive dedicated cryptanalysis safeguards plus a promised prohibited-use policy update; defensive work and post-quantum migration remain supported.",
+          "category": "AI Safety",
+          "tags": [
+            "Google DeepMind",
+            "Gemini",
+            "Cryptography",
+            "Cryptanalysis",
+            "Prohibited Use Policy",
+            "Safeguards"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Bloomberg Markets Pulse Survey: Private Capital Is Getting Burned Out by the AI Infrastructure Trade",
+          "summary": "Bloomberg's inaugural Going Private/Bloomberg Markets Pulse survey reports private capital getting burned out by the AI infrastructure trade; details remain behind the paywall.",
+          "category": "Industry",
+          "tags": [
+            "Bloomberg",
+            "Private Capital",
+            "Infrastructure",
+            "Data Centers",
+            "Survey",
+            "Financing"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "OpenRouter Weekly: Chinese Models Take 62.5% of 308 Trillion Tokens as DeepSeek Sweeps the Top Three",
+          "summary": "OpenRouter 14-20 December data: 308T tokens, Chinese models 62.5%, US models 26.88T, and DeepSeek sweeping the top three including V4.1 Flash 1214 with 110T tokens in week one.",
+          "category": "Industry",
+          "tags": [
+            "OpenRouter",
+            "DeepSeek",
+            "Token Usage",
+            "China",
+            "Market Share",
+            "Model Routing"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "AI Daily Digest - 2026-12-28",
