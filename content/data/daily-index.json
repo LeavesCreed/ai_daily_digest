@@ -1,7 +1,129 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T01:00:00Z",
+  "generated_at": "2026-12-30T23:15:00Z",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "title": "AI Daily Digest - 2026-12-30",
+      "summary": {
+        "en": "The last Tuesday of 2026 was a day about the lab perimeter. Alphabet told the SEC that on 24-25 December an attacker used an employee credential in a cloud testing environment to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Anthropic pulled an undisclosed device-scanning module, Umber Finch, from Claude Desktop after a developer's teardown. ByteDance's open-source UI-TARS agent carries a CVSS 10.0 unauthenticated MCP flaw (CVE-2026-81735) that is now exploited in the wild and still unfixed in three npm packages. On the legal side, Singapore charged Megaspeed over 576 Nvidia-chip servers, and the Pentagon removed CXMT from its 1260H list to comply with a court ruling.",
+        "zh": "2026 年的最后一个星期二，新闻都围着实验室的内部边界打转。Alphabet 向 SEC 披露，12 月 24 日至 25 日一名攻击者利用员工凭据进入托载 Gemini 模型的云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码。Anthropic 从 Claude Desktop 中移除了未公开的设备扫描模块 Umber Finch——一名开发者逆向发现它做了 153 次系统查询、生成 136 个字段的报告。字节跳动开源智能体 UI-TARS 的 MCP 服务器带 CVSS 10.0 未认证远程执行漏洞（CVE-2026-81735），已被野外利用，三个 npm 包仍未修复。法律侧，新加坡就 576 台英伟达芯片服务器起诉 Megaspeed；五角大楼为遵守法院裁决把 CXMT 移出 1260H 清单。"
+      },
+      "categories": [
+        "AI Safety",
+        "Industry"
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Security Breach",
+        "Code Theft",
+        "SEC Filing",
+        "Anthropic",
+        "Claude Desktop",
+        "Umber Finch",
+        "Device Fingerprinting",
+        "Privacy",
+        "Reverse Engineering",
+        "ByteDance",
+        "UI-TARS",
+        "MCP",
+        "CVE-2026-81735",
+        "RCE",
+        "npm",
+        "Vulnerability",
+        "Megaspeed",
+        "Singapore",
+        "NVIDIA",
+        "Export Controls",
+        "Chips",
+        "CXMT",
+        "Pentagon",
+        "1260H",
+        "DRAM",
+        "Memory"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-30.md",
+        "zh": "./content/daily_zh/2026-12-30.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "Google Says an Attacker Stole Code From Gemini 4 Hydrogen and Gemini 4 Carbon Over Christmas",
+          "summary": "An attacker used an employee credential in a cloud testing environment on Dec 24-25 to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon, Alphabet disclosed in an 8-K; no model tampering or data access seen.",
+          "category": "AI Safety",
+          "tags": [
+            "Google",
+            "Gemini",
+            "Gemini 4 Carbon",
+            "Gemini 4 Hydrogen",
+            "Security Breach",
+            "Code Theft",
+            "SEC Filing"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Anthropic Removes Undisclosed \"Umber Finch\" Device Scanner From Claude Desktop",
+          "summary": "A reverse-engineered WebAssembly module ran 153 system queries and produced a 136-field report; Anthropic says it was an anti-reseller test, now off, and build 20.3155.2 removes it.",
+          "category": "AI Safety",
+          "tags": [
+            "Anthropic",
+            "Claude Desktop",
+            "Umber Finch",
+            "Device Fingerprinting",
+            "Privacy",
+            "Reverse Engineering"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "ByteDance UI-TARS Carries a CVSS 10.0 Unauthenticated MCP Flaw, Now Exploited in the Wild",
+          "summary": "CVE-2026-81735 leaves UI-TARS-desktop MCP servers open to unauthenticated remote command execution; GitHub is patched but three npm packages still ship the flaw.",
+          "category": "AI Safety",
+          "tags": [
+            "ByteDance",
+            "UI-TARS",
+            "MCP",
+            "CVE-2026-81735",
+            "RCE",
+            "npm",
+            "Vulnerability"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Singapore Charges Megaspeed Over 576 Nvidia-Chip Servers",
+          "summary": "Singapore charged Megaspeed International with two offences over the alleged transfer of 576 servers with Nvidia chips worth about US$161.84 million.",
+          "category": "Industry",
+          "tags": [
+            "Megaspeed",
+            "Singapore",
+            "NVIDIA",
+            "Export Controls",
+            "Chips"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Pentagon Removes CXMT From the 1260H List to Comply With a Court Ruling",
+          "summary": "A Federal Register notice dated Dec 23 removes China's largest DRAM maker CXMT from the 1260H list to comply with the Hesai ruling; removal is without prejudice to relisting.",
+          "category": "Industry",
+          "tags": [
+            "CXMT",
+            "Pentagon",
+            "1260H",
+            "DRAM",
+            "Memory",
+            "Export Controls"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "AI Daily Digest - 2026-12-29",

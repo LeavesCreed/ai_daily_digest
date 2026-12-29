@@ -346,8 +346,8 @@
     "strength": "emerging"
   },
   "ai_cybersecurity_threat_timeline": {
-    "description": "AI-assisted code audit lands pre-auth RCEs in decade-old code, and vendors now warn of AI-generated multi-step exploit chains against internet-facing print servers (PaperCut, 24 December, no fix until 28 December).",
-    "last_updated": "2026-12-28",
+    "description": "Dec 29: CVE-2026-81735 (CVSS 10.0) in ByteDance UI-TARS MCP servers is actively exploited while three npm packages remain unfixed; Google disclosed an attacker used an employee credential to copy Gemini 4 Hydrogen and Carbon code from a cloud testing environment on Dec 24-25; earlier, AI-assisted audits and AI-generated multi-step chains hit PaperCut.",
+    "last_updated": "2026-12-30",
     "status": "critical",
     "strength": "critical"
   },
@@ -3896,9 +3896,9 @@
     "strength": "strong"
   },
   "chip_export_controls_codified_into_statute": {
-    "description": "The Senate passed the AI Overwatch Act, Chip Security Act and MATCH Act as one package by unanimous consent (Dec 20, 2026), moving licensing out of Commerce's case-by-case discretion into statute and giving Congress a formal role in export decisions. A Lenovo-requested change narrowed the AI Overwatch provision to Chinese military companies, showing a single company can rewrite a clause late in the process; the House was to take it up Monday under a two-thirds fast-track rule. The House passed the same package by fast track on Dec 21 (two-thirds) and sent it to President Trump for signature.",
+    "description": "The Senate passed the AI Overwatch Act, Chip Security Act and MATCH Act as one package by unanimous consent (Dec 20, 2026), moving licensing out of Commerce's case-by-case discretion into statute and giving Congress a formal role in export decisions. A Lenovo-requested change narrowed the AI Overwatch provision to Chinese military companies, showing a single company can rewrite a clause late in the process; the House was to take it up Monday under a two-thirds fast-track rule. The House passed the same package by fast track on Dec 21 (two-thirds) and sent it to President Trump for signature. Dec 28-29: Trump said he would let the package become law without his signature (reversing an earlier position), while the Pentagon removed CXMT from the 1260H list for court compliance.",
     "first_seen": "2026-12-21",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-30",
     "status": "critical",
     "strength": "critical"
   },
@@ -4249,6 +4249,34 @@
     "description": "lusor-ai/lusor (MIT, TypeScript, 2,561 stars on 29 Dec; #2 on GitHub daily trending 28 Dec) rents real cloud-hosted iPhones and Android devices to agents, with deterministic phone.* scripts, agent fallback and Playwright CDP access.",
     "first_seen": "2026-12-29",
     "last_updated": "2026-12-29",
+    "status": "medium",
+    "strength": "medium"
+  },
+  "lab_perimeter_as_attack_surface": {
+    "description": "Dec 29: Alphabet disclosed an attacker used an employee credential inside a cloud testing environment hosting Gemini models on Dec 24-25 and copied Gemini 4 Hydrogen and Carbon code; Anthropic pulled an undisclosed Umber Finch device scanner from Claude Desktop; three npm packages still ship an unauthenticated UI-TARS MCP server under active exploitation (CVE-2026-81735). Credentials, binary artifacts and packages are now the same attack surface as the models.",
+    "first_seen": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "patch_distribution_gap_in_agent_tooling": {
+    "description": "CVE-2026-81735 (CVSS 10.0) in ByteDance UI-TARS-desktop MCP servers was fixed on GitHub (repo archived Nov 9) but never ported to npm; mcp-http-server 1.2.4 and two @agent-infra servers 1.2.29 remain vulnerable and were downloaded 11,481 and 12,721 times between Aug 27 and Dec 26. A separate DNS-rebinding flaw (GHSA-h392-jwjc-v348, CVSS 9.6) is unpatched.",
+    "first_seen": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "court_mandated_entity_list_removal": {
+    "description": "A Defense Department notice dated Dec 23 (published Dec 29) removed CXMT from the Section 1260H list to comply with the D.C. Circuit's Aug 18 Hesai Technology v. DoD ruling, explicitly without prejudice to relisting; memory stocks fell 3-4% premarket. Courts, not policy, now shape US entity lists while Congress codifies chip export controls.",
+    "first_seen": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "status": "emerging",
+    "strength": "medium"
+  },
+  "undisclosed_device_telemetry_as_trust_event": {
+    "description": "Anthropic's Umber Finch module in Claude Desktop 20.3155.1 (Windows) ran 153 system queries and produced a 136-field report, triggered by server after sign-in with no opt-out; removed in build 20.3155.2 after a developer's teardown. Anthropic called it an anti-reseller test that did not read chats.",
+    "first_seen": "2026-12-30",
+    "last_updated": "2026-12-30",
     "status": "medium",
     "strength": "medium"
   }
