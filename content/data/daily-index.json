@@ -3,6 +3,147 @@
   "generated_at": "2026-12-30T23:15:00Z",
   "entries": [
     {
+      "date": "2026-12-31",
+      "title": "AI Daily Digest - 2026-12-31",
+      "summary": {
+        "en": "The last day of 2026 tied model, money and policy together. The New York Times reported that SpaceX spent more than a year distilling Anthropic's Claude to improve Grok, prompting Anthropic to cut off Claude access for SpaceX's AI unit and gain audit rights. Incoming House Energy and Commerce chairman Frank Pallone summoned the CEOs of OpenAI, Anthropic, Google, Meta and SpaceX to testify on Feb. 9. Reuters reported Google expects its 2027 TPU production to roughly match Nvidia's, with Meta leasing most of the 2027 TPU capacity of the Google-Blackstone venture Crux AI. China Telecom released Xing4.1-flash, a 285B open-weight MoE with 1M context, and Sand.ai opened the weights of MAGI-2, a 482B audio-video generation model.",
+        "zh": "2026 年的最后一天，模型、钱与政策缠在同一条线上。纽约时报报道 SpaceX 用 Anthropic 的 Claude 蒸馏训练 Grok 一年有余，Anthropic 发现后切断其 Claude 访问并取得审计权。新一届国会的众议院能源与商业委员会候任主席 Frank Pallone 召五家 AI 公司 CEO 于 2 月 9 日作证。路透报道 Google 预期 2027 年 TPU 产量与英伟达大致相当，Meta 又租下 Google 与黑石合资 Crux AI 2027 年的大部分 TPU 产能。中国电信开源 Xing4.1-flash（285B 总参、1M 上下文），Sand.ai 放开 MAGI-2 权重，一款 482B 音视频生成模型。"
+      },
+      "categories": [
+        "Industry",
+        "AI Safety",
+        "Infrastructure",
+        "Models",
+        "Multimodal"
+      ],
+      "tags": [
+        "SpaceX",
+        "Anthropic",
+        "Claude",
+        "Grok",
+        "Distillation",
+        "New York Times",
+        "Elon Musk",
+        "Model Training",
+        "Congress",
+        "House Energy and Commerce",
+        "Frank Pallone",
+        "Sam Altman",
+        "Dario Amodei",
+        "Sundar Pichai",
+        "Mark Zuckerberg",
+        "AI Regulation",
+        "Testimony",
+        "Google",
+        "TPU",
+        "Nvidia",
+        "Meta",
+        "Crux AI",
+        "TSMC",
+        "AI Chips",
+        "Blackstone",
+        "China Telecom",
+        "Xing4.1-flash",
+        "MoE",
+        "Open Weights",
+        "Apache 2.0",
+        "1M Context",
+        "AI Benchmark",
+        "Sand.ai",
+        "MAGI-2",
+        "Video Generation",
+        "Audio-Video",
+        "Non-Commercial License"
+      ],
+      "news_count": 5,
+      "documents": {
+        "en": "./content/daily/2026-12-31.md",
+        "zh": "./content/daily_zh/2026-12-31.md"
+      },
+      "news": [
+        {
+          "index": 1,
+          "title": "New York Times: SpaceX Used Anthropic's Claude to Train Grok for Over a Year",
+          "summary": "NYT reports SpaceX distilled Claude into Grok for over a year; Anthropic cut off access in November, got audit rights, and SpaceX shut projects involving hundreds of workers.",
+          "category": "Industry",
+          "tags": [
+            "SpaceX",
+            "Anthropic",
+            "Claude",
+            "Grok",
+            "Distillation",
+            "New York Times",
+            "Elon Musk",
+            "Model Training"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Congress Calls Five AI CEOs to Testify on Feb. 9",
+          "summary": "House Energy and Commerce chairman Frank Pallone summoned Altman, Amodei, Pichai, Zuckerberg and Musk to testify on Feb. 9, the first big AI hearing of the Democratic-led Congress.",
+          "category": "AI Safety",
+          "tags": [
+            "Congress",
+            "House Energy and Commerce",
+            "Frank Pallone",
+            "Sam Altman",
+            "Dario Amodei",
+            "Sundar Pichai",
+            "Mark Zuckerberg",
+            "Elon Musk",
+            "AI Regulation",
+            "Testimony"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Reuters: Google Expects 2027 TPU Output to Rival Nvidia; Meta Leases Most of Crux AI's 2027 TPU Capacity",
+          "summary": "Google expects 2027 TPU output at TSMC and other foundries to roughly match Nvidia's; Meta agreed to lease most of Crux AI's 2027 TPU capacity, sources said.",
+          "category": "Infrastructure",
+          "tags": [
+            "Google",
+            "TPU",
+            "Nvidia",
+            "Meta",
+            "Crux AI",
+            "TSMC",
+            "AI Chips",
+            "Blackstone"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "China Telecom Releases Xing4.1-flash: 285B Open-Weight MoE With 1M Context",
+          "summary": "China Telecom released Xing4.1-flash under Apache 2.0: 285B parameters, 17B active, 1M context, scoring 33 on the Artificial Analysis Intelligence Index.",
+          "category": "Models",
+          "tags": [
+            "China Telecom",
+            "Xing4.1-flash",
+            "MoE",
+            "Open Weights",
+            "Apache 2.0",
+            "1M Context",
+            "AI Benchmark"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Sand.ai Opens Weights of MAGI-2, a 482B Audio-Video Generation Model",
+          "summary": "Sand.ai released MAGI-2 weights: 482B parameters, ~27B active, one-pass synchronized audio-video generation; non-commercial licence, needs 8 x 240GB GPUs.",
+          "category": "Multimodal",
+          "tags": [
+            "Sand.ai",
+            "MAGI-2",
+            "Video Generation",
+            "Audio-Video",
+            "Open Weights",
+            "MoE",
+            "Non-Commercial License"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "title": "AI Daily Digest - 2026-12-30",
       "summary": {

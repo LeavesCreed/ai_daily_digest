@@ -700,7 +700,9 @@
   },
   "ai_safety_congressional_oversight": {
     "level": "medium",
-    "note": "Congress demanding logs/capabilities from frontier labs after escape incidents"
+    "note": "Congress demanding logs/capabilities from frontier labs after escape incidents",
+    "description": "Congress demands logs, capabilities and testimony from frontier labs: incoming House Energy and Commerce chairman Pallone called the five CEOs (OpenAI, Anthropic, Google, Meta, SpaceX) to testify Feb. 9 as Democrats take control; Sanders wants a Senate HELP hearing on jobs, children's mental health, privacy.",
+    "last_updated": "2026-12-31"
   },
   "ai_safety_enforcement_criminalization": "medium",
   "ai_safety_enforcement_turning_point": {
@@ -1996,10 +1998,10 @@
     "strength": "emerging"
   },
   "tpu_third_party_neocloud": {
-    "description": "Hyperscalers begin selling accelerator capacity to third parties through neocloud wrappers: Crux AI (Google TPU + Blackstone, $5B, ~2GW ambition) applies the vertical-disaggregation play that made NVIDIA silicon an asset class to a hyperscaler's own silicon.",
+    "description": "Hyperscalers sell accelerator capacity through neocloud wrappers: Crux AI (Google TPU + Blackstone) plans 500MW for 2027 and Meta agreed to lease most of that 2027 capacity (Reuters, Dec 29); Google expects 2027 TPU output to roughly match Nvidia's.",
     "first_seen": "2026-09-13",
-    "last_updated": "2026-09-13",
-    "status": "active",
+    "last_updated": "2026-12-31",
+    "status": "strong",
     "strength": "medium"
   },
   "training_environment_isolation_as_commitment": {
@@ -4278,6 +4280,41 @@
     "first_seen": "2026-12-30",
     "last_updated": "2026-12-30",
     "status": "medium",
+    "strength": "medium"
+  },
+  "distillation_enforcement_as_access_control": {
+    "description": "The New York Times reported that SpaceX spent over a year distilling Anthropic's Claude to train Grok; Anthropic cut off Claude access for SpaceX (and briefly Tesla) and gained audit rights — enforcement of model terms at the API layer, between companies that are also landlord and tenant ($1.25B/month compute).",
+    "first_seen": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "status": "critical",
+    "strength": "critical"
+  },
+  "tpu_volume_parity_pressure": {
+    "description": "Reuters: Google expects 2027 TPU production at contract foundries to roughly match Nvidia's; Meta agreed to lease most of Crux AI's 2027 TPU capacity (earlier reported ~375MW/5yrs). Buyers openly evaluating Google and AMD alternatives and distributors reporting more cancellations.",
+    "first_seen": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "status": "strong",
+    "strength": "strong"
+  },
+  "democratic_congress_ai_agenda": {
+    "description": "With Democrats taking the House and Senate, incoming House Energy and Commerce chairman Frank Pallone called the CEOs of OpenAI, Anthropic, Google, Meta and SpaceX to testify on Feb. 9; Pallone promised enforceable guardrails; Sanders separately urges Senate HELP hearings.",
+    "first_seen": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "status": "rising",
+    "strength": "medium"
+  },
+  "state_telecom_open_weights": {
+    "description": "China Telecom AI released Xing4.1-flash (285B total / 17B active, 1M context, Apache 2.0) as open weights on Dec 30 — another state-linked operator shipping an Apache-licensed MoE model in the same week as Tencent's Hy4.1 flash and Ant's Ling-3.3-flash.",
+    "first_seen": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "status": "emerging",
+    "strength": "medium"
+  },
+  "non_commercial_open_weight_video": {
+    "description": "Sand.ai released MAGI-2 base weights (482B total, ~27B active) — one-pass synchronized audio-video generation, the largest open-weight video model yet — under a community licence that is free only for non-commercial use and requires written permission to commercialise; needs 8 GPUs with ~240GB memory each.",
+    "first_seen": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "status": "emerging",
     "strength": "medium"
   }
 }
